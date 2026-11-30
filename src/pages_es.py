@@ -270,23 +270,23 @@ related=["tour-privado-carrito-golf-roma","mejores-tours-carrito-golf-roma","rom
 ),
 dict(
 slug="luces-navidad-roma-carrito-golf", en="rome-christmas-lights-tour", nav="Luces de Navidad 2026",
-modified="2026-11-24",
+modified="2026-11-30",
 title="Luces de Navidad en Roma 2026: fechas, dónde verlas y tour nocturno",
 desc="Navidad 2026 en Roma: el árbol de San Pedro se enciende el 7 de diciembre, el mercadillo de Piazza Navona hasta el 6 de enero, las mejores calles con luces y una ruta fácil en carrito de golf.",
 h1="Luces de Navidad en Roma 2026: fechas, dónde verlas y cómo recorrerlas",
 lead="Las fechas de 2026 que hemos podido confirmar, dónde están las luces y una ruta de tarde para verlas sin caminar kilómetros con frío.",
 img=COLOSSEUM_NIGHT, img_alt="El Coliseo iluminado de noche",
-answer="En 2026 el árbol de Navidad de la Plaza de San Pedro se enciende el lunes 7 de diciembre a las 17:30. El mercadillo de Piazza Navona puede abrir desde el 1 de diciembre y dura hasta la Epifanía, el 6 de enero de 2027. Las luces de Via del Corso se instalaron a principios de noviembre y suelen encenderse a principios de diciembre. Los mejores sitios son Via del Corso, Via dei Condotti y la Plaza de España, Piazza Venezia, Piazza Navona, la Plaza de San Pedro y el Trastevere. Un tour de tarde de 2–3 horas en carrito de golf recorre casi todos.",
+answer="En 2026 el árbol de Navidad de la Plaza de San Pedro se enciende el lunes 7 de diciembre a las 17:30, y el árbol de la ciudad en Piazza del Popolo se enciende junto con las luces de Via del Corso el martes 8 de diciembre a las 18:30. El mercadillo de Piazza Navona va del 1 de diciembre de 2026 al 6 de enero de 2027. Los mejores sitios son Via del Corso, Via dei Condotti y la Plaza de España, Piazza del Popolo, Piazza Navona, la Plaza de San Pedro y el Trastevere. Un tour de tarde de 2–3 horas en carrito de golf recorre casi todos.",
 body="""
 <h2>Navidad 2026 en Roma: las fechas</h2>
-<p>Comprobado el 24 de noviembre de 2026. Roma no suele anunciar con mucha antelación cuándo se encienden las luces, así que solo ponemos lo que ya se ha publicado.</p>
+<p>Comprobado el 30 de noviembre de 2026. Roma no suele anunciar con mucha antelación cuándo se encienden las luces, así que solo ponemos lo que ya se ha publicado.</p>
 <div class="tablewrap"><table>
 <thead><tr><th>Qué</th><th>Cuándo</th><th>Estado</th></tr></thead>
 <tbody>
 <tr><td>Encendido del árbol de San Pedro</td><td>Lunes 7 de diciembre de 2026, 17:30</td><td>Confirmado por el Vaticano</td></tr>
 <tr><td>Belén de la Plaza de San Pedro</td><td>Se está montando en la plaza</td><td>Fecha de inauguración sin anunciar</td></tr>
-<tr><td>Mercadillo de Piazza Navona</td><td>Desde principios de diciembre (no antes del 1) hasta el 6 de enero de 2027</td><td>Periodo confirmado, día de apertura aún sin anunciar</td></tr>
-<tr><td>Luces de Via del Corso y árbol de la ciudad</td><td>Luces instaladas a principios de noviembre. En 2025 se encendieron, junto al árbol de Piazza del Popolo, el 8 de diciembre a las 18:30</td><td>Fecha de 2026 sin anunciar</td></tr>
+<tr><td>Mercadillo de Piazza Navona</td><td>Del martes 1 de diciembre de 2026 al miércoles 6 de enero de 2027</td><td>Periodo oficial fijado por el Ayuntamiento de Roma</td></tr>
+<tr><td>Árbol de Piazza del Popolo y luces de Via del Corso</td><td>Martes 8 de diciembre de 2026, 18:30 (se encienden a la vez)</td><td>Anunciado</td></tr>
 <tr><td>Inmaculada Concepción</td><td>Martes 8 de diciembre de 2026, festivo</td><td>Fecha fija</td></tr>
 <tr><td>Epifanía, fin de la temporada</td><td>Miércoles 6 de enero de 2027</td><td>Fecha fija</td></tr>
 </tbody>
@@ -325,8 +325,8 @@ body="""
 """,
 tours="night",
 faqs=[
-("¿Cuándo se encienden las luces de Navidad en Roma en 2026?","El árbol de la Plaza de San Pedro se enciende el 7 de diciembre de 2026 a las 17:30. Las luces de Via del Corso se instalaron a principios de noviembre; en 2025 se encendieron con el árbol de Piazza del Popolo el 8 de diciembre a las 18:30. Las luces se quedan hasta el 6 de enero."),
-("¿Cuándo abre el mercadillo de Navidad de Piazza Navona en 2026?","Puede abrir desde el 1 de diciembre de 2026 y cierra el 6 de enero de 2027. El día exacto se suele anunciar a finales de noviembre (en 2025 abrió el 6 de diciembre y en 2024 el 8)."),
+("¿Cuándo se encienden las luces de Navidad en Roma en 2026?","El árbol de la Plaza de San Pedro se enciende el lunes 7 de diciembre de 2026 a las 17:30. El árbol de Piazza del Popolo y las luces de Via del Corso se encienden juntos el martes 8 de diciembre de 2026 a las 18:30. Las luces se quedan hasta el 6 de enero de 2027."),
+("¿Cuándo abre el mercadillo de Navidad de Piazza Navona en 2026?","El periodo oficial va del martes 1 de diciembre de 2026 al miércoles 6 de enero de 2027. Los puestos se van llenando los primeros días; el ambiente es mejor a partir del 8 de diciembre y el fin de semana de Reyes."),
 ("¿Dónde están las mejores luces de Navidad de Roma?","Via del Corso, Via dei Condotti y la Plaza de España, Piazza Venezia, Piazza Navona, la Plaza de San Pedro y el Trastevere."),
 ("¿De dónde viene el árbol de Navidad del Vaticano de 2026?","Es un abeto blanco de 24 metros del Parque Nacional del Pollino, regalo del municipio de Terranova di Pollino."),
 ("¿Merece la pena un tour en carrito de golf en diciembre?","Sí, si vas abrigado. Un tour de tarde une las luces en 2–3 horas, en lugar de 6–7 km a pie con frío."),

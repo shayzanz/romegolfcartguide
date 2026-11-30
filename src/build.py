@@ -130,9 +130,9 @@ def nice_date(iso):
 # Remove after 6 January 2027 (set SEASON_ON = False).
 SEASON_ON = True
 SEASON = {
-    "en": '<div class="season"><div class="wrap"><b>Christmas 2026:</b> St. Peter\'s tree is lit on 7 December. <a href="/rome-christmas-lights-tour/">Dates, best spots and evening tours &rarr;</a></div></div>',
-    "es": '<div class="season"><div class="wrap"><b>Navidad 2026:</b> el árbol de San Pedro se enciende el 7 de diciembre. <a href="/es/luces-navidad-roma-carrito-golf/">Fechas, dónde ver las luces y tours de tarde &rarr;</a></div></div>',
-    "de": '<div class="season"><div class="wrap"><b>Weihnachten 2026:</b> Der Baum am Petersplatz leuchtet ab 7. Dezember. <a href="/de/weihnachtsbeleuchtung-rom-golfcart/">Termine, beste Orte und Abendtouren &rarr;</a></div></div>',
+    "en": '<div class="season"><div class="wrap"><b>Christmas 2026:</b> St. Peter\'s tree is lit on 7 December, Via del Corso on 8 December. <a href="/rome-christmas-lights-tour/">Dates, best spots and evening tours &rarr;</a></div></div>',
+    "es": '<div class="season"><div class="wrap"><b>Navidad 2026:</b> San Pedro se ilumina el 7 de diciembre y Via del Corso el 8. <a href="/es/luces-navidad-roma-carrito-golf/">Fechas, dónde ver las luces y tours de tarde &rarr;</a></div></div>',
+    "de": '<div class="season"><div class="wrap"><b>Weihnachten 2026:</b> Petersplatz ab 7. Dezember, Via del Corso ab 8. Dezember. <a href="/de/weihnachtsbeleuchtung-rom-golfcart/">Termine, beste Orte und Abendtouren &rarr;</a></div></div>',
 } if SEASON_ON else {"en": "", "es": "", "de": ""}
 
 def guide(p):

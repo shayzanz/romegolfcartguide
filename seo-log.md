@@ -2,6 +2,34 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-11-30: GO #5, date di Natale ufficiali, pin nuovi, piano link
+**Dati visti:**
+- Search Console, ultimi 7 giorni:
+  - best: 157 impressioni, pos. 24 (era 32);
+  - **/biga-tours-rome-golf-cart/: 17 impressioni a pos. 8.5 dopo 1 settimana**; la query "biga tours" fa 33 impressioni;
+  - prezzi pos. 6.3; worth-it 3.8; bambini 7.7; vs walking 5.5;
+  - Natale DE pos. 7, ES pos. 9 (27 impressioni); query nuove "cuando encienden las luces de navidad en roma 2026";
+  - Fiat EN: 19 impressioni a pos. 18;
+  - query in stile AI Mode ("evaluate the ota company viator on where can i book a golf cart tour in rome?") con noi in pos. 1–3.
+- GA4: 0 eventi in settimana (poche visite e/o consenso negato).
+- Pinterest via Windsor: metriche vuote (null), da ricontrollare i campi.
+
+**Fatto:**
+1. **Natale EN/ES/DE, date ufficiali 2026:**
+   - albero di Piazza del Popolo e luminarie di Via del Corso accesi insieme martedì 8/12 alle 18:30 (SiViaggia, 29/11);
+   - mercatino di Navona dal 1/12 al 6/1, periodo ufficiale del bando di Roma Capitale (RomaRacconta, 28/11).
+   - Aggiornati tabella, risposta in apertura e FAQ; striscia stagionale con "Via del Corso 8 dicembre"; "verificato" al 30/11.
+2. **8 pin nuovi** (pin-11 … pin-18): Natale date, Natale percorso, Biga, anziani, un giorno, golf cart vs a piedi, pickup, Vespa sidecar. Inviati a Shay come PNG con testi.
+3. **Piano link** in `seo/backlink-plan.md`: 10 obiettivi e 3 testi pronti (Reddit Natale, traccia Medium, email ai blog di viaggi accessibili).
+
+**URL toccati:** 3 pagine Natale (solo date) e striscia stagionale (home e best/prezzi/notte nelle 3 lingue, solo testo della striscia).
+
+**Prossimo GO:**
+- Fiat 500 in ES/DE;
+- sezione "golf buggy" sulla best (dopo il 2/12);
+- controllare i campi Pinterest su Windsor;
+- seguire il piano link con Shay.
+
 ## 2026-11-24: GO #4, correzione Natale e Vespa in ES/DE
 **Dati visti:**
 - Search Console, ultimi 7 giorni:
