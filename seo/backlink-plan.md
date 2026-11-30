@@ -10,8 +10,8 @@ Creato il 30/11/2026. Regola base: ogni link deve essere utile a chi legge. Nien
 | 4 | Medium (profilo di Shay) | home + /best-golf-cart-tours-rome/ | Articolo "What I learned comparing every golf cart tour in Rome" | testo pronto, vedi sotto |
 | 5 | LinkedIn (profilo di Shay) | home | Post sul progetto (taglio da media buyer: dati, nicchia, SEO + AI). Versione corta per X | da preparare |
 | 6 | Cruise Critic, forum porto di Civitavecchia | /civitavecchia-cruise-golf-cart-tour-rome/ | Rispondere a chi chiede come vedere Roma in un giorno di scalo. Prima leggere le regole del forum sui link | da fare |
-| 7 | Blog di viaggi accessibili | /golf-cart-tour-rome-seniors/ | Email: segnalare la pagina come risorsa aggiornata (Colosseo, Vaticano) | email pronta, vedi sotto |
-| 8 | Blog "Roma con i bambini" | /golf-cart-tour-rome-with-kids/ | Stessa email adattata | da fare |
+| 7 | ~~Blog di viaggi accessibili~~ (Shay non vuole fare email per ora, 30/11) | /golf-cart-tour-rome-seniors/ | Email: segnalare la pagina come risorsa aggiornata (Colosseo, Vaticano) | email pronta, vedi sotto |
+| 8 | ~~Blog "Roma con i bambini"~~ (in pausa) | /golf-cart-tour-rome-with-kids/ | Stessa email adattata | da fare |
 | 9 | Siti per richieste dei giornalisti (Qwoted, Featured) | home | Iscrizione gratuita come "Rome tours expert" e risposte ai giornalisti di viaggio | da valutare con Shay |
 | 10 | Pinterest | varie | Già attivo: link nofollow, ma porta visite e segnali di brand | in corso |
 
@@ -49,3 +49,6 @@ Oggetto: *A resource for your Rome accessibility page*
 > No worries at all if it doesn't fit. Happy to update anything you think is missing.
 >
 > Shay
+
+## Registro azioni
+- 30/11/2026: risposta su Reddit **senza link** a un post sulla cena della Vigilia vicino al Vaticano (Prati). Scopo: costruire credibilità dell'account. Stile: corto, colloquiale, senza elenchi (Shay vuole testi che non sembrino scritti da un'AI).
