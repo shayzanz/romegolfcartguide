@@ -183,9 +183,9 @@ footer a{color:#fff}
     </div>
   </div>
   <div class="pile" aria-hidden="true">
-    <figure class="snap"><img src="__P1__" alt=""><b>Colosseum, 9:40am</b></figure>
-    <figure class="snap"><img src="__P2__" alt=""><b>Trevi, short walk</b></figure>
-    <figure class="snap"><img src="__P3__" alt=""><b>Gelato stop</b></figure>
+    <figure class="snap"><img src="__P1__" alt=""><b>The Colosseum</b></figure>
+    <figure class="snap"><img src="__P2__" alt=""><b>Trevi Fountain</b></figure>
+    <figure class="snap"><img src="__P3__" alt=""><b>A gelato stop</b></figure>
   </div>
 </div></section>
 
