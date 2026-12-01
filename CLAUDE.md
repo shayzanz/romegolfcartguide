@@ -22,6 +22,8 @@ Claude è il responsabile della crescita SEO + GEO/AEO (traffico da Google e dal
   - DNS su Cloudflare: Namecheap punta ai nameserver Cloudflare. Il TXT `google-site-verification` serve a Search Console: non toccarlo.
   - www: record A `192.0.2.1` proxied + route `www.romegolfcartguide.com/*` sul worker.
   - `netlify.toml` è rimasto solo per storico.
+  - `worker/index.js` espone anche `/api/viator-photos?codes=...`, che restituisce le foto reali dei prodotti Viator tramite Partner API (secret Cloudflare `VIATOR_API_KEY`, cache 24 h). Senza chiave restituisce `{}`.
+  - Regola foto: nella stessa pagina ogni foto compare una sola volta. Per i tour usare foto reali: widget GYG per i tour GetYourGuide, API Viator per i tour Viator.
 - `site/`: il sito pubblicato. Non c'è build lato host: si genera in locale con build.py e si committa `site/`. Cache degli asset in `site/_headers`.
 - `src/build.py`: genera tutto il sito. Si lancia con `python3 src/build.py` dalla root del repo (serve node per `tourpages.py`).
   - `src/pages.py`: guide in inglese (slug, title, desc, h1, body HTML, faqs, tours, related, immagini Unsplash per ID).

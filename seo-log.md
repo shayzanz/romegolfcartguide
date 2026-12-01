@@ -25,6 +25,11 @@ Le voci più recenti stanno in cima.
 
 **URL toccati:** / (nuova), stile di tutte le pagine.
 
+**Aggiornamento 1/12, pomeriggio (richiesta di Shay: niente foto ripetute, foto vere dei tour):**
+- I tour GetYourGuide nella lista della home ora sono card del widget ufficiale GYG, una per tour: foto reali dei cart e voto live. I filtri le mostrano o nascondono.
+- I tour Viator hanno ciascuno una foto diversa. Il worker ha l'endpoint `/api/viator-photos`, che prende la foto reale dalla Viator Partner API appena Shay aggiunge il secret `VIATOR_API_KEY` su Cloudflare.
+- Tolti dalla home il riquadro "Top-rated" e "Before you book" (foto doppie). Le categorie ora sono pillole con icone, le guide un elenco di link: nessuna foto ripetuta (verificato con Playwright, 10 foto tutte diverse).
+
 **Da misurare:**
 - posizione della home (prima pos. 10–11) nelle prossime 2 settimane;
 - clic affiliati da `source=card` e `hero/list` (GA4).
