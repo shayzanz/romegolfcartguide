@@ -199,6 +199,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     </div>
   </div>
 
+  <section class="real" style="margin-top:28px"><div class="wrap">
+    <div class="shead"><div><h2>Top-rated right now</h2><p class="mut">Real photos and live ratings from GetYourGuide travellers.</p></div></div>
+    <div data-gyg-ids="865494,618369,27124,403921" data-gyg-title="" data-gyg-note=""></div>
+  </div></section>
   <section><div class="wrap">
     <div class="shead"><div><h2>What kind of tour?</h2></div></div>
     <div class="cats">__CATS__</div>
@@ -213,10 +217,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     </div>
   </div></section>
 
-  <section class="real"><div class="wrap">
-    <div class="shead"><div><h2>Real photos from the tours</h2><p class="mut">Live ratings and photos from GetYourGuide travellers.</p></div></div>
-    <div data-gyg-ids="865494,618369,27124,403921" data-gyg-title="" data-gyg-note=""></div>
-  </div></section>
 
   <section><div class="wrap">
     <div class="shead"><div><h2>Before you book</h2></div></div>
