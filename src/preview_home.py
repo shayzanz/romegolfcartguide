@@ -178,7 +178,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     <img src="__HERO__" alt="The Colosseum in Rome" fetchpriority="high">
     <div class="wrap">
       <h1>Golf cart tours in Rome that are worth it</h1>
-      <p>We compared 18 tours so you don't have to. Pick what you need and book on GetYourGuide or Viator.</p>
+      <p>We compared 18 tours so you don't have to. Tell us what you need and see the ones that fit.</p>
     </div>
   </section>
 
@@ -194,7 +194,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     </form>
     <div class="trust">
       <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Free cancellation on most tours</span>
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Book safely on GetYourGuide or Viator</span>
       <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Prices checked November 2026</span>
     </div>
   </div>
@@ -266,7 +265,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
       '<div class="ph"><img src="'+U(t.img,700)+'" alt="'+(t.alt||'')+'" loading="lazy">'+(t.badge?'<span class="badge'+(t.rank<=2?' sun':'')+'">'+t.badge+'</span>':'')+'</div>'+
       '<div class="bd"><span class="kind">'+kind+'</span><h3>'+t.name+'</h3>'+
       (feats.length?'<div class="feat">'+feats.map(function(f){return '<span>'+f+'</span>'}).join('')+'</div>':'')+
-      '<div class="price">'+price+'<div class="on">Book on '+(t.gyg?'GetYourGuide':'Viator')+'</div></div></div></a>';
+      '<div class="price">'+price+'<div class="on">on '+(t.gyg?'GetYourGuide':'Viator')+'</div></div></div></a>';
   }
   function render(){
     var r = TOURS.filter(fits).sort(function(a,b){return (a.rank||99)-(b.rank||99)});
@@ -291,6 +290,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 
 out = (HTML.replace("__GYG__", GYG_SEARCH).replace("__WA__", WA).replace("__HERO__", U(P["COLOSSEUM2"], 2000))
        .replace("__CATS__", cats).replace("__GUIDES__", guides))
-os.makedirs(os.path.dirname(OUT), exist_ok=True)
-open(OUT, "w").write(out)
-print("wrote", OUT)
+def build():
+    return out
+
+if __name__ == "__main__":
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    open(OUT, "w").write(out)
+    print("wrote", OUT)

@@ -77,9 +77,9 @@
   });
 
   // ---- banner ----
-  var css = '.cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:999;max-width:560px;margin:0 auto;background:#16181d;color:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:15px/1.45 Figtree,system-ui,sans-serif}' +
+  var css = '.cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:999;max-width:560px;margin:0 auto;background:#16181d;color:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:15px/1.45 Lato,system-ui,sans-serif}' +
     '.cc p{margin:0 0 12px}.cc a{color:#ffcb3d}.cc .b{display:flex;gap:10px}' +
-    '.cc button{flex:1;height:42px;border-radius:10px;border:2px solid #fff;font:700 15px Figtree,system-ui,sans-serif;cursor:pointer}' +
+    '.cc button{flex:1;height:42px;border-radius:10px;border:2px solid #fff;font:700 15px Lato,system-ui,sans-serif;cursor:pointer}' +
     '.cc .ok{background:#ffcb3d;border-color:#ffcb3d;color:#16181d}.cc .no{background:transparent;color:#fff}';
   function banner() {
     if (document.querySelector('.cc')) return;

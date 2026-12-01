@@ -28,7 +28,9 @@ Claude è il responsabile della crescita SEO + GEO/AEO (traffico da Google e dal
   - `src/pages_es.py`, `src/pages_de.py`: guide in spagnolo e tedesco (campo `en` = slug inglese corrispondente, serve per hreflang).
   - `src/tourpages.py`: pagine `/tour/<id>/` con mappa Leaflet e percorso.
   - `src/intl.py`: home e guide ES/DE, hreflang e selettore lingua.
-  - `src/templates/index.html` (home EN) e `src/templates/privacy.html`.
+  - Home EN: layout in `src/preview_home.py` (funzione `build()`, CSS estratto in `site/assets/home.css`); head, meta, JSON-LD e FAQ presi da `src/templates/index.html`. Privacy: `src/templates/privacy.html`.
+  - Stile: carattere Lato, blu `#1f4fd1` per pulsanti e link, giallo `#ffcb3d` solo per piccole etichette, angoli 8–12 px, sfondo bianco. Look da sito di viaggi (Booking/GetYourGuide), niente di vistoso.
+  - Verso GYG/Viator con un "light approach": card cliccabili e pulsanti chiari, ma senza frasi insistenti tipo "book safely on..." e senza redirect automatici.
 - File statici modificati a mano, direttamente in `site/assets/`:
   - `tours.js`: dati dei tour e link affiliati.
   - `i18n.js`: traduzioni dei tour.

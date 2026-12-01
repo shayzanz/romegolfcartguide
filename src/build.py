@@ -37,8 +37,8 @@ def head(title, desc, path, img, extra_ld=()):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261120">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261201">
 {ld}</head>
 <body>
 """
@@ -243,33 +243,55 @@ def not_found():
 """ + footer()
 
 def home():
-    h = open(os.path.join(ROOT, "src", "templates", "index.html")).read()
-    h = re.sub(r"<style>.*?</style>", '<link rel="stylesheet" href="/assets/style.css?v=20261120">', h, flags=re.S)
-    h = re.sub(r"<script>\s*/\* ===== Settings.*?</script>", '<script src="/assets/tours.js?v=20261106"></script>', h, flags=re.S)
-    h = h.replace('<meta name="theme-color" content="#1f4fd1">', '<meta name="theme-color" content="#1f4fd1">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">')
-    h = re.sub(r'<header class="bar">.*?</header>\n', NAV, h, flags=re.S)
-    h = re.sub(r"<footer>.*</html>", footer().strip(), h, flags=re.S)
-    # remove old fab (footer() already adds one)
-    h = h.replace('<a class="fab js-wa"', '<a class="fab js-wa"', 1)
-    # guides section before the FAQ
-    cards = "".join(f'<a class="guide" href="/{p["slug"]}/"><img loading="lazy" src="{U(p["img"],600)}" alt="{html.escape(p["img_alt"])}" width="600" height="400"><b>{html.escape(p["h1"])}</b><span>{html.escape(p["lead"])}</span></a>' for p in PAGES)
-    guides = f"""<section class="section" id="guides" style="padding-top:0">
-  <div class="wrap">
-    <h2>Guides to help you choose</h2>
-    <p class="intro">Short, practical answers to the questions people ask before booking.</p>
-    <div class="guides">{cards}</div>
-  </div>
-</section>
+    """New home (Dec 2026): travel-site layout from src/preview_home.py, with the old template's <head> (meta, schema)
+    and its FAQ kept for SEO."""
+    import preview_home
+    t = open(os.path.join(ROOT, "src", "templates", "index.html")).read()
+    p = preview_home.build()
+    # 1. head: the template's meta and JSON-LD, the new fonts and stylesheet
+    head = t[:t.index("</head>")]
+    head = re.sub(r"<style>.*?</style>", "", head, flags=re.S)
+    head = re.sub(r'<link href="https://fonts.googleapis.com/css2[^>]*>', NEWF_HOME, head)
+    head = head.replace('<meta name="theme-color" content="#1f4fd1">', '<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">')
+    write("assets/home.css", re.search(r"<style>(.*?)</style>", p, re.S).group(1).strip() + "\n" + HOME_EXTRA_CSS)
+    head += '<link rel="stylesheet" href="/assets/home.css?v=20261201">\n</head>\n'
+    # 2. body from the draft
+    body = p[p.index("<body>"):p.index("</body>")]
+    body = body.replace('<nav aria-label="Main"><a href="#tours">Tours</a><a href="/golf-cart-tour-rome-price/">Prices</a><a href="/rome-night-golf-cart-tour/">At night</a><a href="#help">Help</a></nav>',
+        '<nav aria-label="Main"><a href="#tours">Tours</a><a href="/best-golf-cart-tours-rome/">Best tours</a><a href="/golf-cart-tour-rome-price/">Prices</a><a class="phone js-wa" href="#help">Help</a></nav>')
+    body = body.replace("</div></header>", "</div></header>\n" + SEASON["en"], 1)
+    # FAQ from the old template, then every guide (internal links)
+    faq = re.search(r'(<section class="section" id="faq".*?</section>)', t, re.S).group(1)
+    faq = faq.replace('class="section" id="faq" style="padding-top:0"', 'id="faq"')
+    cards = "".join(f'<a class="guide" href="/{q["slug"]}/"><img loading="lazy" src="{U(q["img"],600)}" alt="" width="600" height="400"><span>{html.escape(q["h1"])}</span></a>' for q in PAGES)
+    allg = f'<section id="guides"><div class="wrap"><div class="shead"><div><h2>All our guides</h2></div></div><div class="guides">{cards}</div></div></section>'
+    body = body.replace('  <section id="help"', faq + "\n" + allg + "\n  <section id=\"help\"", 1)
+    body = body.replace('<script src="/assets/tours.js?v=20261106"></script>', '<script src="/assets/i18n.js?v=20261106"></script>\n<script src="/assets/tours.js?v=20261106"></script>')
+    return head + body + "</body>\n</html>\n"
 
-<section class="section" id="faq\""""
-    h = h.replace('<section class="section" id="faq"', guides, 1)
-    # seasonal strip (remove after 6 January 2027)
-    h = h.replace('</section>', '</section>\n' + SEASON["en"], 1)
-    # text links inside home content
-    h = h.replace("<a href=\"#\" class=\"js-wa\" data-msg=\"Hi! I'm interested in a night golf cart tour in Rome. Date: … People: …\">Ask about night tours</a>", '<a href="/rome-night-golf-cart-tour/">Read the night tour guide</a>')
-    h = h.replace("<a href=\"#\" class=\"js-wa\" data-msg=\"Hi! I'm interested in a golf cart tour to the Catacombs and Appian Way. Date: … People: …\">Ask about this tour</a>", '<a href="/catacombs-appian-way-golf-cart-tour/">Read the catacombs guide</a>')
-    h = h.replace('<a href="#tours" data-quick="long">See full-day options</a>', '<a href="/civitavecchia-cruise-golf-cart-tour-rome/">Read the cruise guide</a>')
-    return h
+NEWF_HOME = '<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">'
+HOME_EXTRA_CSS = """
+/* added in build.py: language switcher, seasonal strip, FAQ, WhatsApp fab */
+.top nav{align-items:center}
+.top .phone{color:var(--ink)}
+.langs{display:flex;gap:2px;margin-left:6px}
+.langs a{padding:4px 7px!important;border-radius:6px;font-size:13px!important;color:var(--mut)!important}
+.langs a[aria-current]{background:var(--ink);color:#fff!important}
+@media (max-width:760px){.top nav{display:flex;margin-left:auto}.top nav>a{display:none}}
+.season{background:#fff6d6;border-bottom:1px solid #f1e2a6;font-size:15px}
+.season .wrap{padding-top:10px;padding-bottom:10px;max-width:1200px;margin:0 auto;padding-left:20px;padding-right:20px}
+.season a{font-weight:700;color:var(--blue)}
+#faq .faq{max-width:820px}
+#faq details{border-bottom:1px solid var(--line)}
+#faq summary{cursor:pointer;list-style:none;padding:16px 30px 16px 0;font-weight:700;font-size:17px;position:relative}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary:after{content:"+";position:absolute;right:4px;top:12px;font-size:22px;color:var(--blue)}
+#faq details[open] summary:after{content:"–"}
+#faq details p{color:var(--mut);margin:0 0 16px}
+#faq h2{margin-bottom:8px}
+.fab{display:none}
+@media (max-width:760px){.qz-fab{bottom:86px!important}}
+"""
 
 def write(rel, content):
     path = os.path.join(OUT, rel)
@@ -380,7 +402,7 @@ _cj = os.path.join(OUT, "assets", "consent.js")
 _c = open(_cj).read()
 _c = re.sub(r"var GA_ID = '[^']*';", f"var GA_ID = '{GA_ID}';", _c, count=1)
 open(_cj, "w").write(_c)
-_tag = '<script src="/assets/consent.js?v=20261123" defer></script>'
+_tag = '<script src="/assets/consent.js?v=20261201" defer></script>'
 for _root, _, _files in os.walk(OUT):
     for _f in _files:
         if _f.endswith(".html"):
@@ -388,7 +410,7 @@ for _root, _, _files in os.walk(OUT):
             if "consent.js" not in _h:
                 _h = _h.replace("</body>", _tag + "\n</body>", 1)
             if "tours.js" in _h and "quiz.js" not in _h:
-                _h = _h.replace("</body>", '<script src="/assets/quiz.js?v=20261123" defer></script>\n</body>', 1)
+                _h = _h.replace("</body>", '<script src="/assets/quiz.js?v=20261201" defer></script>\n</body>', 1)
                 open(_p, "w").write(_h)
 
 # ---- seasonal strip on the guides most related to Christmas ----

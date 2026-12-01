@@ -2,6 +2,33 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-01: nuovo design (approvato da Shay)
+**Fatto:**
+- **Nuova home EN** in stile sito di viaggi (Booking/GetYourGuide). Contenuto:
+  - foto grande in alto;
+  - box di ricerca con 3 tendine (persone, durata, cosa serve);
+  - riquadro "Top-rated right now" con il widget GYG (foto reali dei cart);
+  - 6 categorie con foto che filtrano la lista;
+  - card tour interamente cliccabili verso GYG/Viator;
+  - FAQ della vecchia home (SEO) e tutte le guide linkate;
+  - box WhatsApp e barra fissa su mobile.
+  - Generata da `src/preview_home.py` (funzione `build()`) dentro `home()` in build.py; CSS in `site/assets/home.css`. Head, meta e JSON-LD restano quelli del template.
+- **Stile di tutto il sito aggiornato:**
+  - carattere Lato al posto di Bricolage/Figtree;
+  - logo blu, angoli 8–12 px, footer chiaro, ombre leggere;
+  - quiz e banner cookie con lo stesso carattere;
+  - CSS `?v=20261201`.
+- Richiesta di Shay: tono "light" verso GYG/Viator. Tolta la frase "Book safely on GetYourGuide or Viator"; le card dicono solo "on Viator/GetYourGuide" (resta la trasparenza sull'affiliazione).
+- Niente redirect automatico ai siti affiliati quando si usano i filtri (sarebbe cookie stuffing): il clic verso GYG/Viator lo fa sempre l'utente.
+- Home ES/DE: per ora solo il nuovo stile globale; il layout nuovo arriva in un GO successivo.
+- Notizia da seguire: Roma prepara una regolamentazione dei golf cart turistici (percorsi fissi, tetto ai mezzi, selezione degli operatori; Crux/AP 4/9/2026). Idea: pagina "Are golf cart tours allowed in Rome?".
+
+**URL toccati:** / (nuova), stile di tutte le pagine.
+
+**Da misurare:**
+- posizione della home (prima pos. 10–11) nelle prossime 2 settimane;
+- clic affiliati da `source=card` e `hero/list` (GA4).
+
 ## 2026-11-30: GO #5, date di Natale ufficiali, pin nuovi, piano link
 **Dati visti:**
 - Search Console, ultimi 7 giorni:
