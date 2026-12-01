@@ -131,60 +131,32 @@ def guide(p, L, mod, ctx):
 """ + footer(L, mod, ctx["WA_ICON"])
 
 def home(L, mod, ctx):
-    head, U, SITE = ctx["head"], ctx["U"], ctx["SITE"]
+    """ES/DE home: same travel-site layout as the EN home (src/preview_home.py), translated."""
+    import preview_home
+    head, U = ctx["head"], ctx["U"]
     c = L["code"]
     path = f"/{c}/"
     lds = [{"@context":"https://schema.org","@type":"FAQPage","inLanguage":c,"mainEntity":[
         {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in L["home_faqs"]]}]
-    h = localize_head(head(L["home_title"], L["home_desc"], path, "1586102724225-3503518c3b1c", lds), L)
-    points = "".join(f'<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>{html.escape(x)}</span>' for x in L["home_points"])
-    cards = "".join(f'<a class="guide" href="/{c}/{p["slug"]}/"><img loading="lazy" src="{U(p["img"],600)}" alt="{html.escape(p["img_alt"])}" width="600" height="400"><b>{html.escape(p["h1"])}</b><span>{html.escape(p["lead"])}</span></a>' for p in mod.PAGES)
-    return h + nav(L, ctx["CART"], ctx["WA_ICON"]) + f"""
-<main>
-<section class="hero">
-  <img class="bg" src="{U('1758499579274-1de8da3271a6', 2000)}" alt="{'Carrito de golf con turistas en el centro de Roma' if c == 'es' else 'Golfcart mit Touristen in der Altstadt von Rom'}" style="object-position:60% 65%" fetchpriority="high">
-  <div class="wrap" style="padding-bottom:70px">
-    <h1>{html.escape(L['home_h1'])}</h1>
-    <p>{html.escape(L['home_lead'])}</p>
-  </div>
-</section>
-{ctx.get("SEASON", {}).get(c, "")}
-<section class="section" id="tours">
-  <div class="wrap">
-    <div class="points" style="margin:0 0 26px">{points}</div>
-    <h2>{html.escape(L['tours_h'])}</h2>
-    <p class="intro">{html.escape(L['tours_intro'])}</p>
-    <div class="tourlist-wrap" data-tours="all" data-limit="20"></div>
-    <p class="disclose">{html.escape(L['disclose'])}</p>
-  </div>
-</section>
-<section class="section" style="padding-top:0">
-  <div class="wrap">
-    <h2>{html.escape(L['guides_h'])}</h2>
-    <div class="guides">{cards}</div>
-  </div>
-</section>
-<section class="section" style="padding-top:0">
-  <div class="wrap">
-    <h2>{html.escape(L['faq_h'])}</h2>
-    {faq_html(L['home_faqs'])}
-  </div>
-</section>
-<section style="padding:0">
-  <div class="wrap">
-    <div class="help">
-      <div class="txt">
-        <h2>{html.escape(L['help_h'])}</h2>
-        <p>{html.escape(L['help_p'])}</p>
-        <a class="btn btn-wa js-wa" href="#" data-msg="{html.escape(L['wa_msg'])}">WhatsApp</a>
-        <span class="num">+39 393 855 2086</span>
-      </div>
-      <img loading="lazy" src="{U('1569230516306-5a8cb5586399',1000)}" alt="Trastevere">
-    </div>
-  </div>
-</section>
-</main>
-""" + footer(L, mod, ctx["WA_ICON"])
+    h = localize_head(head(L["home_title"], L["home_desc"], path, "1758499579274-1de8da3271a6", lds), L)
+    h = re.sub(r'<link rel="stylesheet" href="/assets/style.css[^"]*">', '<link rel="stylesheet" href="/assets/home.css?v=' + V + '">', h)
+    h = h.replace('<meta name="theme-color" content="#1f4fd1">', '<meta name="theme-color" content="#ffffff">')
+    pv = preview_home.build(c)
+    body = pv[pv.index("<body>") + len("<body>"):pv.index("</body>")]
+    body = body.replace('<a class="logo" href="/">', f'<a class="logo" href="/{c}/">')
+    body = re.sub(r'<nav aria-label="Main">.*?</nav>',
+        f'<nav aria-label="Main"><a href="#tours">{L["nav_tours"]}</a><a href="/{c}/{L_SLUG(L,"best")}/">{L["nav_best"]}</a>'
+        f'<a href="/{c}/{L_SLUG(L,"price")}/">{L["nav_price"]}</a><a class="phone js-wa" href="#help">{"Ayuda" if c == "es" else "Hilfe"}</a></nav>', body, count=1, flags=re.S)
+    body = body.replace("</div></header>", "</div></header>\n" + ctx.get("SEASON", {}).get(c, ""), 1)
+    body = re.sub(r"<h1>.*?</h1>", f"<h1>{html.escape(L['home_h1'])}</h1>", body, count=1, flags=re.S)
+    body = re.sub(r"(</h1>\s*<p>).*?(</p>)", lambda m: m.group(1) + html.escape(L['home_lead']) + m.group(2), body, count=1, flags=re.S)
+    body = re.sub(r'(<section class="hero"[^>]*>\s*<img [^>]*alt=")[^"]*"', lambda m: m.group(1) + ('Carrito de golf con turistas en el centro de Roma' if c == 'es' else 'Golfcart mit Touristen in der Altstadt von Rom') + '"', body, count=1)
+    faq = f'<section id="faq"><div class="wrap"><h2>{html.escape(L["faq_h"])}</h2>{faq_html(L["home_faqs"])}</div></section>'
+    links = "".join(f'<li><a href="/{c}/{p["slug"]}/">{html.escape(p["h1"])}</a></li>' for p in mod.PAGES)
+    allg = f'<section id="guides"><div class="wrap"><div class="shead"><div><h2>{html.escape(L["guides_h"])}</h2></div></div><ul class="glist">{links}</ul></div></section>'
+    body = body.replace('  <section id="help"', faq + "\n" + allg + '\n  <section id="help"', 1)
+    body = re.sub(r'<script src="/assets/tours.js[^"]*"></script>', f'<script src="/assets/i18n.js?v={V}"></script>\n<script src="/assets/tours.js?v={V}"></script>', body, count=1)
+    return h + body + "</body>\n</html>\n"
 
 def build(ctx):
     write = ctx["write"]

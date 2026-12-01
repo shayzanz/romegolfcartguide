@@ -299,8 +299,63 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 
 out = (HTML.replace("__GYG__", GYG_SEARCH).replace("__WA__", WA).replace("__HERO__", U("1758499579274-1de8da3271a6", 2000))
        .replace("__CATS__", cats).replace("__GUIDES__", guides))
-def build():
-    return out
+# ES/DE: same layout, UI strings translated (tour names/durations come from i18n.js)
+TR = {
+ "es": [
+  ("Who's coming","¿Cuántos sois?"),("Any group","Cualquier grupo"),("1–2 people","1–2 personas"),("3–4 people","3–4 personas"),("5–6 people","5–6 personas"),
+  ("7 or more","7 o más"),("How long","Duración"),("Any length","Cualquier duración"),("Under 2 hours","Menos de 2 horas"),("2–3 hours","2–3 horas"),
+  ("Half a day","Medio día"),("Must have","Imprescindible"),("Nothing special","Nada en especial"),("Hotel pickup","Recogida en el hotel"),
+  ("Our own cart","Carrito privado"),("Own cart","Carrito privado"),("After dark","De noche"),("Gelato &amp; food","Helado y comida"),("Gelato & food","Helado y comida"),
+  ("Kids on board","Con niños"),("With kids","Con niños"),("Private carts","Carritos privados"),
+  ("Free cancellation on most tours","Cancelación gratuita en la mayoría de tours"),("Prices checked November 2026","Precios revisados en noviembre de 2026"),
+  ("What kind of tour?","¿Qué tipo de tour?"),('id="tours-h">Golf cart tours in Rome','id="tours-h">Tours en carrito de golf por Roma'),
+  ("See more golf cart tours","Ver más tours en carrito de golf"),("Prices in US dollars, checked in November 2026.","Precios en dólares estadounidenses, revisados en noviembre de 2026."),
+  ("Not sure which tour to pick?","¿No sabes cuál elegir?"),("Send us your dates and who's coming. We reply on WhatsApp the same day.","Envíanos tus fechas y cuántos sois. Te respondemos por WhatsApp el mismo día."),
+  ("Ask on WhatsApp","Pregunta por WhatsApp"),('>Privacy<','>Privacidad<'),('>About<','>Quiénes somos<'),("Photos: Unsplash and tour operators","Fotos: Unsplash y operadores de tours"),
+  ('>Filters<','>Filtros<'),('>See tours<','>Ver tours<'),
+  ("'Private tour'","'Tour privado'"),("'Small group'","'Grupo reducido'"),("'Private or group'","'Privado o en grupo'"),("'Gelato or food'","'Helado o comida'"),
+  ("feats.push('Evening')","feats.push('Al atardecer')"),("feats.push('Free cancellation')","feats.push('Cancelación gratuita')"),
+  ("'From <b>$'+t.price+'</b> per person'","'Desde <b>$'+t.price+'</b> por persona'"),("'<b>See today\\'s price</b>'","'<b>Ver el precio de hoy</b>'"),
+  ("No tour matches all of that. <a href=\"#help\">Ask us on WhatsApp</a> and we\\'ll find one.","Ningún tour cumple todo. <a href=\"#help\">Pregúntanos por WhatsApp</a> y te buscamos uno."),
+  ("n + (n===1?' tour':' tours') + ' match'","n + (n===1?' tour encontrado':' tours encontrados')"),
+  ("'Show ' + n + (n===1?' tour':' tours') : 'No exact match'","'Ver ' + n + (n===1?' tour':' tours') : 'Sin coincidencias'"),
+  ("Show 18 tours","Ver 18 tours"),
+ ],
+ "de": [
+  ("Who's coming","Wer kommt mit?"),("Any group","Beliebige Gruppe"),("1–2 people","1–2 Personen"),("3–4 people","3–4 Personen"),("5–6 people","5–6 Personen"),
+  ("7 or more","7 oder mehr"),("How long","Wie lange"),("Any length","Beliebige Dauer"),("Under 2 hours","Unter 2 Stunden"),("2–3 hours","2–3 Stunden"),
+  ("Half a day","Halber Tag"),("Must have","Wichtig ist"),("Nothing special","Nichts Besonderes"),("Hotel pickup","Abholung am Hotel"),
+  ("Our own cart","Eigenes Cart"),("Own cart","Eigenes Cart"),("After dark","Bei Nacht"),("Gelato &amp; food","Eis &amp; Essen"),("Gelato & food","Eis & Essen"),
+  ("Kids on board","Mit Kindern"),("With kids","Mit Kindern"),("Private carts","Private Carts"),
+  ("Free cancellation on most tours","Kostenlose Stornierung bei den meisten Touren"),("Prices checked November 2026","Preise geprüft im November 2026"),
+  ("What kind of tour?","Welche Art von Tour?"),('id="tours-h">Golf cart tours in Rome','id="tours-h">Golfcart-Touren in Rom'),
+  ("See more golf cart tours","Weitere Golfcart-Touren ansehen"),("Prices in US dollars, checked in November 2026.","Preise in US-Dollar, geprüft im November 2026."),
+  ("Not sure which tour to pick?","Unsicher, welche Tour passt?"),("Send us your dates and who's coming. We reply on WhatsApp the same day.","Schick uns deine Reisedaten und wer mitkommt. Wir antworten am selben Tag auf WhatsApp."),
+  ("Ask on WhatsApp","Auf WhatsApp fragen"),('>Privacy<','>Datenschutz<'),('>About<','>Über uns<'),("Photos: Unsplash and tour operators","Fotos: Unsplash und Touranbieter"),
+  ('>Filters<','>Filter<'),('>See tours<','>Touren ansehen<'),
+  ("'Private tour'","'Private Tour'"),("'Small group'","'Kleine Gruppe'"),("'Private or group'","'Privat oder Gruppe'"),("'Gelato or food'","'Eis oder Essen'"),
+  ("feats.push('Evening')","feats.push('Abends')"),("feats.push('Free cancellation')","feats.push('Kostenlose Stornierung')"),
+  ("'From <b>$'+t.price+'</b> per person'","'ab <b>$'+t.price+'</b> pro Person'"),("'<b>See today\\'s price</b>'","'<b>Heutigen Preis ansehen</b>'"),
+  ("No tour matches all of that. <a href=\"#help\">Ask us on WhatsApp</a> and we\\'ll find one.","Keine Tour passt zu allem. <a href=\"#help\">Frag uns auf WhatsApp</a>, wir finden eine."),
+  ("n + (n===1?' tour':' tours') + ' match'","n + (n===1?' Tour passt':' Touren passen')"),
+  ("'Show ' + n + (n===1?' tour':' tours') : 'No exact match'","n + (n===1?' Tour zeigen':' Touren zeigen') : 'Keine genaue Übereinstimmung'"),
+  ("Show 18 tours","18 Touren zeigen"),
+ ],
+}
+WA_L = {"es": "https://wa.me/393938552086?text=%C2%A1Hola%21%20%C2%BFMe%20ayud%C3%A1is%20a%20elegir%20un%20tour%20en%20carrito%20de%20golf%20por%20Roma%3F",
+        "de": "https://wa.me/393938552086?text=Hallo%21%20K%C3%B6nnt%20ihr%20mir%20helfen%2C%20eine%20Golfcart-Tour%20in%20Rom%20auszuw%C3%A4hlen%3F"}
+GYG_L = {"es": GYG_SEARCH.replace("getyourguide.com/s/", "getyourguide.com/es-es/s/").replace("cmp=rgcg-search", "cmp=rgcg-search-es"),
+         "de": GYG_SEARCH.replace("getyourguide.com/s/", "getyourguide.com/de-de/s/").replace("cmp=rgcg-search", "cmp=rgcg-search-de")}
+
+def build(lang="en"):
+    if lang == "en":
+        return out
+    s = out.replace(WA, WA_L[lang]).replace(GYG_SEARCH, GYG_L[lang])
+    for a, b in TR[lang]:
+        if a not in s:
+            raise ValueError(f"preview_home {lang}: missing {a!r}")
+        s = s.replace(a, b)
+    return s.replace('<html lang="en">', f'<html lang="{lang}">')
 
 if __name__ == "__main__":
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

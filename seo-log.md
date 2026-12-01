@@ -10,6 +10,8 @@ Le voci più recenti stanno in cima.
 - tours.js: foto per tour senza ripetizioni nella pagina. Restano ripetute alcune miniature delle guide nelle home ES/DE (da sistemare con il nuovo layout ES/DE).
 - Pagine toccate: quasi tutte (testi minimi). Le modifiche ai testi delle guide sono piccole e non contano come riscrittura per la regola dei 10–14 giorni.
 - Da misurare: CTR affiliati (GA4 `affiliate_click`) prima/dopo il 1/12.
+- Hero delle home EN/ES/DE: foto Unsplash (licenza gratuita) di un vero golf cart nel centro di Roma, unica trovata. Shay farà foto sue dei cart: da inserire quando le manda.
+- Home ES/DE rifatte con lo stesso layout della home EN (filtri "¿Cuántos sois? / Wer kommt mit?", categorie, card), testi tradotti in `preview_home.TR`; FAQ e guide (lista testuale) mantenute; niente più miniature ripetute.
 
 ## 2026-12-01: nuovo design (approvato da Shay)
 **Fatto:**
