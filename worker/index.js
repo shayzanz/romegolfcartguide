@@ -3,18 +3,20 @@
 // 3) Everything else: the static site.
 async function viatorPhotos(url, env, ctx) {
   const empty = () => new Response("{}", { headers: { "content-type": "application/json", "cache-control": "public, max-age=300" } });
-  if (!env.VIATOR_API_KEY) return empty();
+  const debug = url.searchParams.get("debug") === "1";
+  if (!env.VIATOR_API_KEY) return debug ? new Response(JSON.stringify({ hasKey: false })) : empty();
   const cache = caches.default;
-  const hit = await cache.match(url.toString());
+  const hit = debug ? null : await cache.match(url.toString());
   if (hit) return hit;
   const codes = (url.searchParams.get("codes") || "").split(",").filter(c => /^[0-9A-Za-z]{2,20}$/.test(c)).slice(0, 30);
-  const out = {};
+  const out = {}, status = {};
   await Promise.all(codes.map(async (code) => {
     try {
       const r = await fetch(`https://api.viator.com/partner/products/${code}`, {
         headers: { "exp-api-key": env.VIATOR_API_KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" },
       });
-      if (!r.ok) return;
+      status[code] = r.status;
+      if (!r.ok) { if (debug) status[code] += " " + (await r.text()).slice(0, 200); return; }
       const p = await r.json();
       const imgs = (p.images || []);
       const img = imgs.find(i => i.isCover) || imgs[0];
@@ -23,6 +25,7 @@ async function viatorPhotos(url, env, ctx) {
       if (v && v.url) out[code] = v.url;
     } catch (e) {}
   }));
+  if (debug) return new Response(JSON.stringify({ hasKey: true, status, out }), { headers: { "content-type": "application/json" } });
   const res = new Response(JSON.stringify(out), { headers: { "content-type": "application/json", "cache-control": "public, max-age=86400" } });
   if (Object.keys(out).length) ctx.waitUntil(cache.put(url.toString(), res.clone()));
   return res;
