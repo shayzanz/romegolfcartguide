@@ -5,6 +5,11 @@ async function viatorPhotos(url, env, ctx) {
   const empty = () => new Response("{}", { headers: { "content-type": "application/json", "cache-control": "public, max-age=300" } });
   const debug = url.searchParams.get("debug") === "1";
   if (!env.VIATOR_API_KEY) return debug ? new Response(JSON.stringify({ hasKey: false })) : empty();
+  const KEY = String(env.VIATOR_API_KEY).trim().replace(/^["']|["']$/g, "");
+  if (debug && url.searchParams.get("sandbox") === "1") {
+    const r = await fetch("https://api.sandbox.viator.com/partner/products/tags", { headers: { "exp-api-key": KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" } });
+    return new Response(JSON.stringify({ keyLen: KEY.length, rawLen: String(env.VIATOR_API_KEY).length, sandboxStatus: r.status }), { headers: { "content-type": "application/json" } });
+  }
   const cache = caches.default;
   const hit = debug ? null : await cache.match(url.toString());
   if (hit) return hit;
@@ -13,7 +18,7 @@ async function viatorPhotos(url, env, ctx) {
   await Promise.all(codes.map(async (code) => {
     try {
       const r = await fetch(`https://api.viator.com/partner/products/${code}`, {
-        headers: { "exp-api-key": env.VIATOR_API_KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" },
+        headers: { "exp-api-key": KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" },
       });
       status[code] = r.status;
       if (!r.ok) { if (debug) status[code] += " " + (await r.text()).slice(0, 200); return; }
