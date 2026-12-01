@@ -30,7 +30,10 @@ GUIDES = [
     ("/rome-christmas-lights-tour/", "Christmas lights 2026: dates and route", "VATICAN"),
 ]
 
-cats = "".join(f'<button class="cat" type="button" data-set="{k}"><img src="{U(P[p], 500)}" alt="" loading="lazy"><span>{l}</span></button>' for l, k, p in CATS)
+ICONS = {"private": "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0", "short": "M12 7v5l3 2M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z",
+         "night": "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z", "food": "M8 3v8a3 3 0 0 0 6 0V3M11 11v10M18 3c-2 2-2 6 0 8v10",
+         "pickup": "M3 21V9l9-6 9 6v12M9 21v-6h6v6", "kids": "M12 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-5 14l2-9h6l2 9M9 13l-3-3M15 13l3-3"}
+cats = "".join(f'<button class="cat" type="button" data-set="{k}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{ICONS[k.split("=")[1]]}"/></svg><span>{l}</span></button>' for l, k, p in CATS)
 guides = "".join(f'<a class="guide" href="{u}"><img src="{U(P[p], 700)}" alt="" loading="lazy"><span>{t}</span></a>' for u, t, p in GUIDES)
 
 HTML = r'''<!doctype html>
@@ -109,13 +112,13 @@ section{padding:44px 0}
 .shead p{margin:4px 0 0}
 
 /* categories */
-.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
-.cat{appearance:none;border:0;background:none;padding:0;text-align:left;cursor:pointer;font:inherit;color:inherit}
-.cat img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);transition:filter .2s}
-.cat span{display:block;font-weight:700;margin-top:8px}
-.cat:hover img{filter:brightness(.92)}
-.cat[aria-pressed="true"] img{outline:3px solid var(--blue);outline-offset:2px}
-@media (max-width:900px){.cats{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.cat{flex:0 0 42%;scroll-snap-align:start}}
+.cats{display:flex;flex-wrap:wrap;gap:10px}
+.cat{appearance:none;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:700 15px/1 "Lato",sans-serif;color:var(--ink);cursor:pointer}
+.cat svg{color:var(--blue)}
+.cat:hover{border-color:var(--blue)}
+.cat[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.cat[aria-pressed="true"] svg{color:#fff}
+@media (max-width:900px){.cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.cat{flex:none}}
 
 /* tours */
 .active{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -139,6 +142,9 @@ section{padding:44px 0}
 .price{margin-top:auto;padding-top:6px;font-size:14px;color:var(--mut)}
 .price b{font-size:18px;color:var(--ink);font-weight:900}
 .on{font-size:12px;color:var(--mut)}
+.gygcard{background:none}
+.gygcard:hover{box-shadow:none}
+.card[hidden],.none[hidden]{display:none}
 .more{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
 
 /* real photos (GetYourGuide widget) */
@@ -198,11 +204,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     </div>
   </div>
 
-  <section class="real" style="margin-top:28px"><div class="wrap">
-    <div class="shead"><div><h2>Top-rated right now</h2><p class="mut">Real photos and live ratings from GetYourGuide travellers.</p></div></div>
-    <div data-gyg-ids="865494,618369,27124,403921" data-gyg-title="" data-gyg-note=""></div>
-  </div></section>
-  <section><div class="wrap">
+  <section style="padding-top:28px"><div class="wrap">
     <div class="shead"><div><h2>What kind of tour?</h2></div></div>
     <div class="cats">__CATS__</div>
   </div></section>
@@ -217,10 +219,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
   </div></section>
 
 
-  <section><div class="wrap">
-    <div class="shead"><div><h2>Before you book</h2></div></div>
-    <div class="guides">__GUIDES__</div>
-  </div></section>
 
   <section id="help" style="padding-top:0"><div class="wrap">
     <div class="help"><div><h2>Not sure which tour to pick?</h2><p style="margin:6px 0 0">Send us your dates and who's coming. We reply on WhatsApp the same day.</p></div>
@@ -228,10 +226,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
   </div></section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 RomeGolfCartGuide.com</span><a href="/privacy.html">Privacy</a><a href="/about/">About</a><span>Photos: Unsplash, GetYourGuide</span></div></footer>
+<footer><div class="wrap"><span>© 2026 RomeGolfCartGuide.com</span><a href="/privacy.html">Privacy</a><a href="/about/">About</a><span>Photos: GetYourGuide, Viator, Unsplash</span></div></footer>
 <div class="dock"><a class="btn btn-line" href="#finder">Filters</a><a class="btn btn-blue" href="#tours">See tours</a></div>
 
 <script src="/assets/tours.js?v=20261106"></script>
+<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="EQTZMZ9"></script>
 <script>
 (function(){
   var U = function(i,w){return 'https://images.unsplash.com/photo-'+i+'?auto=format&fit=crop&w='+(w||800)+'&q=70'};
@@ -253,7 +252,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (m==='kids' && !t.kids) return false;
     return true;
   }
+  // one unique placeholder photo per Viator tour (no photo repeats on the page)
+  var VPHOTO = {'rolling-private':'1567613747183-fcc1e30a18eb','biga-express':'1570054623147-dbccfd1efa98','iteritaly-private':'1723248954986-5c24d9333f94',
+    'key-sights':'1569230516306-5a8cb5586399','city-center-private':'1661693800496-6a803cba5ff9','four-hours':'1748189748849-bda21f8e1e43',
+    'private-gelato':'1569397906655-7a1fce6866d2','pinnacle':'1704841632993-148afae64231','tailorable':'1586102724225-3503518c3b1c'};
+  var vcode = function(t){ return (t.path||'').split('/').pop().replace(/^d\d+-/,''); };
   function card(t){
+    if (t.gyg) {
+      var id = (t.gyg.match(/-t(\d+)\/?$/)||[])[1];
+      return '<div class="card gygcard" data-id="'+t.id+'"><div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="1" data-gyg-partner-id="'+GYG_PARTNER+'" data-gyg-tour-ids="'+id+'" data-gyg-cmp="rgcg-'+t.id+'"></div></div>';
+    }
     var kind = (t.type==='private'?'Private tour':(t.type==='group'?'Small group':'Private or group')) + ' · ' + t.dur;
     var feats = [];
     if (t.pickup) feats.push('Hotel pickup');
@@ -261,17 +269,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (t.night) feats.push('Evening');
     if (/free cancellation/i.test(t.note||'')) feats.push('Free cancellation');
     var price = t.price ? 'From <b>$'+t.price+'</b> per person' : '<b>See today\'s price</b>';
-    return '<a class="card" href="'+href(t)+'" target="_blank" rel="sponsored nofollow noopener" data-src="card">'+
-      '<div class="ph"><img src="'+U(t.img,700)+'" alt="'+(t.alt||'')+'" loading="lazy">'+(t.badge?'<span class="badge'+(t.rank<=2?' sun':'')+'">'+t.badge+'</span>':'')+'</div>'+
+    return '<a class="card" data-id="'+t.id+'" data-code="'+vcode(t)+'" href="'+href(t)+'" target="_blank" rel="sponsored nofollow noopener" data-src="card">'+
+      '<div class="ph"><img src="'+U(VPHOTO[t.id]||t.img,700)+'" alt="'+(t.alt||'')+'" loading="lazy">'+(t.badge?'<span class="badge'+(t.rank<=2?' sun':'')+'">'+t.badge+'</span>':'')+'</div>'+
       '<div class="bd"><span class="kind">'+kind+'</span><h3>'+t.name+'</h3>'+
       (feats.length?'<div class="feat">'+feats.map(function(f){return '<span>'+f+'</span>'}).join('')+'</div>':'')+
-      '<div class="price">'+price+'<div class="on">on '+(t.gyg?'GetYourGuide':'Viator')+'</div></div></div></a>';
+      '<div class="price">'+price+'<div class="on">on Viator</div></div></div></a>';
   }
+  var ALL = TOURS.filter(function(t){return !t.wa}).sort(function(a,b){return (a.rank||99)-(b.rank||99)});
+  $('picks').innerHTML = ALL.map(card).join('') + '<p class="none" hidden>No tour matches all of that. <a href="#help">Ask us on WhatsApp</a> and we\'ll find one.</p>';
+  // real Viator photos (Cloudflare worker + Viator Partner API); silent if not configured
+  fetch('/api/viator-photos?codes=' + ALL.filter(function(t){return !t.gyg}).map(vcode).join(',')).then(function(r){return r.ok?r.json():{}}).then(function(m){
+    document.querySelectorAll('#picks a.card[data-code]').forEach(function(a){ var u=m[a.dataset.code]; if(u){ a.querySelector('.ph img').src=u; } });
+  }).catch(function(){});
   function render(){
-    var r = TOURS.filter(fits).sort(function(a,b){return (a.rank||99)-(b.rank||99)});
-    $('picks').innerHTML = r.map(card).join('') || '<p>No tour matches all of that. <a href="#help">Ask us on WhatsApp</a> and we\'ll find one.</p>';
-    $('pickcount').textContent = r.length + (r.length===1?' tour':' tours') + ' match';
-    $('show').textContent = r.length ? 'Show ' + r.length + (r.length===1?' tour':' tours') : 'No exact match';
+    var n = 0;
+    ALL.forEach(function(t){ var el = document.querySelector('#picks [data-id="'+t.id+'"]'); var ok = fits(t); el.hidden = !ok; if (ok) n++; });
+    document.querySelector('#picks .none').hidden = n > 0;
+    $('pickcount').textContent = n + (n===1?' tour':' tours') + ' match';
+    $('show').textContent = n ? 'Show ' + n + (n===1?' tour':' tours') : 'No exact match';
     var act = []; ['people','hours','must'].forEach(function(k){ if (S[k]) act.push('<button class="pill" type="button" data-clear="'+k+'">'+LBL[k][S[k]]+' ✕</button>'); });
     $('active').innerHTML = act.join('');
     document.querySelectorAll('.cat').forEach(function(c){ var kv=c.dataset.set.split('='); c.setAttribute('aria-pressed', S[kv[0]]===kv[1] ? 'true':'false'); });

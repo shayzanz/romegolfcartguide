@@ -60,13 +60,13 @@ section{padding:44px 0}
 .shead p{margin:4px 0 0}
 
 /* categories */
-.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
-.cat{appearance:none;border:0;background:none;padding:0;text-align:left;cursor:pointer;font:inherit;color:inherit}
-.cat img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);transition:filter .2s}
-.cat span{display:block;font-weight:700;margin-top:8px}
-.cat:hover img{filter:brightness(.92)}
-.cat[aria-pressed="true"] img{outline:3px solid var(--blue);outline-offset:2px}
-@media (max-width:900px){.cats{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.cat{flex:0 0 42%;scroll-snap-align:start}}
+.cats{display:flex;flex-wrap:wrap;gap:10px}
+.cat{appearance:none;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:700 15px/1 "Lato",sans-serif;color:var(--ink);cursor:pointer}
+.cat svg{color:var(--blue)}
+.cat:hover{border-color:var(--blue)}
+.cat[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.cat[aria-pressed="true"] svg{color:#fff}
+@media (max-width:900px){.cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.cat{flex:none}}
 
 /* tours */
 .active{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -90,6 +90,9 @@ section{padding:44px 0}
 .price{margin-top:auto;padding-top:6px;font-size:14px;color:var(--mut)}
 .price b{font-size:18px;color:var(--ink);font-weight:900}
 .on{font-size:12px;color:var(--mut)}
+.gygcard{background:none}
+.gygcard:hover{box-shadow:none}
+.card[hidden],.none[hidden]{display:none}
 .more{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
 
 /* real photos (GetYourGuide widget) */
@@ -136,4 +139,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 #faq details p{color:var(--mut);margin:0 0 16px}
 #faq h2{margin-bottom:8px}
 .fab{display:none}
+.glist{list-style:none;margin:0;padding:0;columns:3 260px;column-gap:28px}
+.glist li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line)}
+.glist a{text-decoration:none;font-weight:700}
+.glist a:hover{color:var(--blue);text-decoration:underline}
 @media (max-width:760px){.qz-fab{bottom:86px!important}}

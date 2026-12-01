@@ -263,8 +263,8 @@ def home():
     # FAQ from the old template, then every guide (internal links)
     faq = re.search(r'(<section class="section" id="faq".*?</section>)', t, re.S).group(1)
     faq = faq.replace('class="section" id="faq" style="padding-top:0"', 'id="faq"')
-    cards = "".join(f'<a class="guide" href="/{q["slug"]}/"><img loading="lazy" src="{U(q["img"],600)}" alt="" width="600" height="400"><span>{html.escape(q["h1"])}</span></a>' for q in PAGES)
-    allg = f'<section id="guides"><div class="wrap"><div class="shead"><div><h2>All our guides</h2></div></div><div class="guides">{cards}</div></div></section>'
+    links = "".join(f'<li><a href="/{q["slug"]}/">{html.escape(q["h1"])}</a></li>' for q in PAGES)
+    allg = f'<section id="guides"><div class="wrap"><div class="shead"><div><h2>Guides before you book</h2></div></div><ul class="glist">{links}</ul></div></section>'
     body = body.replace('  <section id="help"', faq + "\n" + allg + "\n  <section id=\"help\"", 1)
     body = body.replace('<script src="/assets/tours.js?v=20261106"></script>', '<script src="/assets/i18n.js?v=20261106"></script>\n<script src="/assets/tours.js?v=20261106"></script>')
     return head + body + "</body>\n</html>\n"
@@ -290,6 +290,10 @@ HOME_EXTRA_CSS = """
 #faq details p{color:var(--mut);margin:0 0 16px}
 #faq h2{margin-bottom:8px}
 .fab{display:none}
+.glist{list-style:none;margin:0;padding:0;columns:3 260px;column-gap:28px}
+.glist li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line)}
+.glist a{text-decoration:none;font-weight:700}
+.glist a:hover{color:var(--blue);text-decoration:underline}
 @media (max-width:760px){.qz-fab{bottom:86px!important}}
 """
 

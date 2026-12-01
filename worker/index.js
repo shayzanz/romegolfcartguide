@@ -1,11 +1,41 @@
-// Redirects www.romegolfcartguide.com to romegolfcartguide.com, then serves the static site.
+// 1) /api/viator-photos: real tour photos from the Viator Partner API (key in the VIATOR_API_KEY secret), cached for a day.
+// 2) Redirects www.romegolfcartguide.com to romegolfcartguide.com.
+// 3) Everything else: the static site.
+async function viatorPhotos(url, env, ctx) {
+  const empty = () => new Response("{}", { headers: { "content-type": "application/json", "cache-control": "public, max-age=300" } });
+  if (!env.VIATOR_API_KEY) return empty();
+  const cache = caches.default;
+  const hit = await cache.match(url.toString());
+  if (hit) return hit;
+  const codes = (url.searchParams.get("codes") || "").split(",").filter(c => /^[0-9A-Za-z]{2,20}$/.test(c)).slice(0, 30);
+  const out = {};
+  await Promise.all(codes.map(async (code) => {
+    try {
+      const r = await fetch(`https://api.viator.com/partner/products/${code}`, {
+        headers: { "exp-api-key": env.VIATOR_API_KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" },
+      });
+      if (!r.ok) return;
+      const p = await r.json();
+      const imgs = (p.images || []);
+      const img = imgs.find(i => i.isCover) || imgs[0];
+      if (!img || !img.variants) return;
+      const v = img.variants.filter(x => x.width >= 600).sort((a, b) => a.width - b.width)[0] || img.variants[img.variants.length - 1];
+      if (v && v.url) out[code] = v.url;
+    } catch (e) {}
+  }));
+  const res = new Response(JSON.stringify(out), { headers: { "content-type": "application/json", "cache-control": "public, max-age=86400" } });
+  if (Object.keys(out).length) ctx.waitUntil(cache.put(url.toString(), res.clone()));
+  return res;
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.hostname === "www.romegolfcartguide.com") {
       url.hostname = "romegolfcartguide.com";
       return Response.redirect(url.toString(), 301);
     }
+    if (url.pathname === "/api/viator-photos") return viatorPhotos(url, env, ctx);
     return env.ASSETS.fetch(request);
   },
 };
