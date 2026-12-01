@@ -79,7 +79,7 @@ h3{font-size:17px;line-height:1.3;font-weight:700}
 
 /* hero + search */
 .hero{position:relative;min-height:460px;display:flex;align-items:flex-end;color:#fff}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 65%}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,30,.15) 0%,rgba(10,14,30,.6) 100%);z-index:1}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:96px}
 .hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;max-width:720px}
@@ -177,7 +177,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 
 <main>
   <section class="hero" style="padding:0">
-    <img src="__HERO__" alt="The Colosseum in Rome" fetchpriority="high">
+    <img src="__HERO__" alt="Tourists on an electric golf cart in a street in central Rome" fetchpriority="high">
     <div class="wrap">
       <h1>Golf cart tours in Rome that are worth it</h1>
       <p>We compared 18 tours so you don't have to. Tell us what you need and see the ones that fit.</p>
@@ -297,7 +297,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 </html>
 '''
 
-out = (HTML.replace("__GYG__", GYG_SEARCH).replace("__WA__", WA).replace("__HERO__", U(P["COLOSSEUM2"], 2000))
+out = (HTML.replace("__GYG__", GYG_SEARCH).replace("__WA__", WA).replace("__HERO__", U("1758499579274-1de8da3271a6", 2000))
        .replace("__CATS__", cats).replace("__GUIDES__", guides))
 def build():
     return out

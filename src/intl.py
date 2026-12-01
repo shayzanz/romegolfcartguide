@@ -142,7 +142,7 @@ def home(L, mod, ctx):
     return h + nav(L, ctx["CART"], ctx["WA_ICON"]) + f"""
 <main>
 <section class="hero">
-  <img class="bg" src="{U('1586102724225-3503518c3b1c', 2000)}" alt="Trastevere, Roma" fetchpriority="high">
+  <img class="bg" src="{U('1758499579274-1de8da3271a6', 2000)}" alt="{'Carrito de golf con turistas en el centro de Roma' if c == 'es' else 'Golfcart mit Touristen in der Altstadt von Rom'}" style="object-position:60% 65%" fetchpriority="high">
   <div class="wrap" style="padding-bottom:70px">
     <h1>{html.escape(L['home_h1'])}</h1>
     <p>{html.escape(L['home_lead'])}</p>
