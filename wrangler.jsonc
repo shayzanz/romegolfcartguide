@@ -3,6 +3,8 @@
 {
   "name": "romegolfcartguide",
   "compatibility_date": "2026-11-01",
+  // keep variables set in the Cloudflare dashboard (e.g. VIATOR_API_KEY) when a new build deploys
+  "keep_vars": true,
   "main": "worker/index.js",
   "assets": {
     "directory": "./site",
