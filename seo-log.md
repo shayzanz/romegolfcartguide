@@ -2,6 +2,34 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-01: GO #6, guida sulle regole dei golf cart e pagina "private"
+**Dati visti (Search Console, ultimi 7 giorni; GA4):**
+- Impressioni in crescita: da circa 25 al giorno a inizio novembre a 60–70 al giorno a fine mese, posizione media circa 15.
+- best: 153 impressioni, pos. 22.8, 1 clic. Biga: 25 impressioni, pos. 8.4, 1 clic ("biga tours" 34 impressioni, pos. 19).
+- notte: 29 impressioni, pos. 15.3 (query "at night/evening" pos. 10–16). Fiat 500 EN: 18 impressioni, pos. 19 ("fiat tours rome").
+- "golf buggy tour rome" e varianti: circa 11 impressioni, pos. 14–46. Natale ES pos. 8.9, DE pos. 7.3.
+- **GA4: 6 `affiliate_click`, di cui 5 da /private-golf-cart-tour-rome/** (che su Google è solo a pos. 51), 1 da /tour/four-hours/.
+- Chiave Viator API: ancora 401 (attivazione entro 48 h, ricontrollare).
+
+**Fatto:**
+1. **Nuova guida /are-golf-cart-tours-allowed-in-rome/** (EN): stato delle regole al 1/12/2026, con fonti e date.
+   - Delibera di Roma n. 144/2025 (atto di indirizzo).
+   - Proposta di legge regionale Lazio n. 302 del 16/9/2026: percorsi fissi, numero chiuso, registro degli operatori. Non risulta approvata.
+   - Controlli dei Carabinieri; consigli per prenotare in modo sicuro.
+   - Pensata per le domande ("are golf carts banned in Rome?") e per le risposte delle AI. Tema molto coperto da ABC, CTV e Fox.
+2. **/private-golf-cart-tour-rome/** (prima modifica dal lancio): sezione sul costo a persona (coppie contro famiglie, con calcoli dai prezzi già verificati), 2 FAQ nuove, link alla guida sulle regole. `modified` 2026-12-01.
+
+**URL toccati:** /are-golf-cart-tours-allowed-in-rome/ (nuova), /private-golf-cart-tour-rome/.
+
+**Prossimo GO:**
+- chiave Viator;
+- sezione "golf buggy" sulla best (dal 2/12);
+- guida notte (dal 3/12, pos. 15);
+- Fiat 500 in ES/DE;
+- versione ES/DE della guida regole se prende impressioni;
+- ricontrollare lo stato della legge regionale e aggiornare la pagina;
+- foto dei cart di Shay.
+
 ## 2026-12-01 (richiesta di Shay, fuori GO)
 - Chiave Viator API su Cloudflare: ora il worker la vede (36 caratteri), ma Viator risponde 401 "Invalid API Key" anche sul sandbox. Shay: l'attivazione può richiedere fino a 48 h. **Ricontrollare al GO del 2/12** con `/api/viator-photos?codes=7377P1&debug=1`.
 - Tolti dal sito tutti i nomi GetYourGuide/Viator, le frasi "we earn a commission" e il widget GYG ("Powered by GetYourGuide / Join our affiliate program"). Decisione di Shay, avvisato del rischio legale/contrattuale (obbligo di disclosure vicino ai link): ha scelto di tenere la disclosure solo nella privacy policy (nuova sezione "How this site earns money").

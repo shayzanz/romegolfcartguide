@@ -75,6 +75,7 @@ related=["private-golf-cart-tour-rome","golf-cart-tour-rome-price","rome-night-g
 # ------------------------------------------------------------------
 dict(
 slug="private-golf-cart-tour-rome",
+modified="2026-12-01",
 nav="Private tours",
 title="Private Golf Cart Tour in Rome: Prices, Pickup & Best Options (2026)",
 desc="Private golf cart tours in Rome compared: prices from about $81 per person, hotel pickup, how long they last, what you see and which one to book.",
@@ -104,6 +105,13 @@ body="""
 </tbody></table></div>
 <p>Some operators charge for the cart instead: for example, a 4-hour private tour for up to 7 people with pickup is listed from about $499 in total. For a group of 5–7, that often works out cheaper per person than a shared tour.</p>
 
+<h2>Private for two, or for a family? Cost per person</h2>
+<p>How you're charged changes what you pay per head. On per-person tours, two people on the Rolling Rome private tour pay 2 × $107 = $214. On per-cart tours, the 4-hour private tour from about $499 works out at about $125 each for 4 people, $100 each for 5 and $71 each for 7.</p>
+<ul>
+<li><b>Couples:</b> a per-person private tour is usually cheaper.</li>
+<li><b>Families and groups of 5–7:</b> compare per-cart prices. They often cost less per person than a shared tour.</li>
+</ul>
+
 <h2>Private or small group?</h2>
 <p>If you're two people on a budget, a shared small-group tour (from $69) is great value. Go private if you're a family or group of 4 or more, travelling with someone who can't walk far, celebrating something, or simply want to decide the stops yourself.</p>
 
@@ -113,6 +121,7 @@ body="""
 <li>If your hotel is outside the center, ask for the nearest pickup point.</li>
 <li>Larger groups can book two carts: some operators take up to 14 people.</li>
 <li>Tips aren't included. About 10% is common on a private tour if you enjoyed it.</li>
+<li>Rules for golf carts in the center are getting stricter. Here's <a href="/are-golf-cart-tours-allowed-in-rome/">what's changing in 2026</a>.</li>
 </ul>
 """,
 tours="private",
@@ -121,8 +130,10 @@ faqs=[
 ("Do private golf cart tours include hotel pickup?","Most do, for hotels in Rome's historic center. If your hotel is further out, the tour starts from a central meeting point."),
 ("How many people fit in a private golf cart?","Carts usually seat 5–7 passengers. Some operators send a second cart so groups of up to 14 can tour together."),
 ("Can we choose the route on a private tour?","Yes. That's the main advantage: tell the guide which sights matter to you, or let them suggest a route."),
+("Is a private golf cart tour worth it for 2 people?","Often yes, if you want your own pace or hotel pickup: per-person private tours start from about $81, not far above shared tours. For groups of 5–7, a tour priced per cart is usually the cheaper option per person."),
+("Are private golf cart tours still allowed in Rome?","Yes. Tours run normally; new regional rules being discussed in 2026 may add fixed routes and a cap on carts. See our guide to the golf cart rules in Rome."),
 ],
-related=["golf-cart-tour-rome-hotel-pickup","golf-cart-tour-rome-price","golf-cart-tour-rome-seniors","golf-cart-tour-rome-with-kids"],
+related=["are-golf-cart-tours-allowed-in-rome","golf-cart-tour-rome-hotel-pickup","golf-cart-tour-rome-price","golf-cart-tour-rome-seniors","golf-cart-tour-rome-with-kids"],
 ),
 # ------------------------------------------------------------------
 dict(
@@ -948,5 +959,71 @@ faqs=[
 ("Is the catacomb entry included in the Biga Appian Way tour?","Yes. The ticket and a 30–35 minute guided visit of the catacomb are included."),
 ],
 related=["best-golf-cart-tours-rome","golf-cart-tour-rome-price","private-golf-cart-tour-rome","catacombs-appian-way-golf-cart-tour"],
+),
+]
+
+PAGES += [
+dict(
+slug="are-golf-cart-tours-allowed-in-rome",
+modified="2026-12-01",
+nav="Golf cart rules in Rome",
+title="Are Golf Cart Tours Allowed in Rome? The 2026 Rules Explained",
+desc="Yes, golf cart tours still run in Rome. What the city and the Lazio Region are planning (fixed routes, a cap on carts, a register of operators), what's already in force, and how to book a tour safely.",
+h1="Are golf cart tours allowed in Rome? What's changing in 2026",
+lead="Golf carts have been in the news: fines, a city plan and a regional bill. Here is what's actually decided, what's only proposed, and what it means if you want to book a tour.",
+img="1758499579274-1de8da3271a6", img_alt="Tourists on an electric golf cart in a street in central Rome",
+answer="Yes. On 1 December 2026, golf cart tours are running normally in Rome and you can book them. The rules are getting stricter: a Lazio regional bill (no. 302, filed in September 2026) would let Rome set fixed routes, time slots and a cap on the number of carts, and create a register of authorised operators. We found no report that it has been approved yet. Police already fine carts that carry tourists without the right licence, so book with an established operator rather than a driver who stops you on the street.",
+body="""
+<p class="disclose" style="margin-top:0">Status checked on 1 December 2026. We'll update this page when the rules change. Sources are listed at the bottom.</p>
+
+<h2>The short version</h2>
+<ul>
+<li><b>Tours are allowed and running.</b> Nothing in force today stops you from booking a golf cart tour in Rome.</li>
+<li><b>Stricter rules are coming.</b> The Lazio Region is discussing a law, and the city wants fewer vehicles in the historic center.</li>
+<li><b>What may change:</b> fixed routes, set stops and times, and a limit on how many carts can work in the center.</li>
+<li><b>What's already happening:</b> police checks on carts that work without a licence.</li>
+</ul>
+
+<h2>Why golf carts are in the news</h2>
+<p>Electric golf carts became one of the most popular ways for visitors to see Rome without walking for hours. Their number grew fast: in October 2026 Italian press reported about 400 carts working in the city, against 41 authorisations issued by Rome's council. Residents and taxi drivers complain about traffic in narrow streets, and the city says there are simply too many vehicles in the historic center.</p>
+
+<h2>What Rome has already decided</h2>
+<p>In April 2025 Rome's city assembly unanimously approved guidelines for traffic in the historic center (resolution no. 144/2025). For tourist golf carts, they say carts may be inside the UNESCO area only for the time needed to pick up and carry their passengers, and that detailed rules will follow in a city regulation. This is a policy decision: it tells the city offices what to prepare, but it doesn't contain the final rules yet.</p>
+
+<h2>The Lazio regional bill</h2>
+<p>On 16 September 2026 a bill on golf carts in historic centers (proposal no. 302) was filed in the Lazio regional council. As proposed, it would:</p>
+<ul>
+<li>let cities like Rome set <b>fixed routes</b>, stops, time slots and a <b>maximum number of carts</b> in historic areas;</li>
+<li>let cities set quality standards for companies that run tours;</li>
+<li>create a <b>regional register of authorised operators</b>, to push out those working without a licence.</li>
+</ul>
+<p>The transport committee started discussing it on 29 September 2026 and heard taxi drivers, bus companies, tour operators and the city. The bill's sponsor hoped for a final vote in November. Rome's mobility councillor said a cap on vehicles is "inevitable", while operators asked for a limit based on visitor numbers instead of a closure of the center. On 1 December 2026 we found no report that the law has been approved.</p>
+
+<h2>What it means if you're visiting Rome</h2>
+<ul>
+<li><b>You can book now.</b> Tours are running, and most bookable tours have free cancellation up to 24 hours before, so you're covered if a route or time changes.</li>
+<li><b>Routes may change.</b> If fixed routes come in, some tours may skip narrow streets or stop a little further from a monument. The main sights will still be on the way.</li>
+<li><b>Book with an established operator.</b> Choose a tour you can book online, with lots of reviews and a written confirmation. Avoid drivers who offer you a ride on the street near Trevi or the Pantheon: police checks target exactly these.</li>
+<li><b>Ask about seatbelts and child seats</b> if you're travelling with children. Good operators provide them.</li>
+</ul>
+<p>Not sure which tour to pick? Start with our <a href="/best-golf-cart-tours-rome/">best golf cart tours in Rome</a>, or see <a href="/private-golf-cart-tour-rome/">private tours with hotel pickup</a> if you'd rather have a cart just for your group.</p>
+
+<h2>Sources</h2>
+<ul class="sources">
+<li>Rome city assembly, resolution no. 144/2025, approved 17 April 2025 (<a href="https://www.7colli.it/wp-content/uploads/2025/05/Golf-car-in-centro-a-Roma-RC20250014991-Deliberazione-Assemblea-Capitolina-n.-144-2025.pdf" rel="noopener">text, PDF</a>).</li>
+<li>Abitare a Roma, 30 September 2026: <a href="https://abitarearoma.it/golf-cart-nei-centri-storici-la-regione-lazio-accelera-sulle-regole-arriva-il-registro-degli-operatori-autorizzati/" rel="noopener">bill no. 302 and the register of operators</a>.</li>
+<li>Adnkronos, 6 October 2026: <a href="https://www.adnkronos.com/cronaca/golf-car-roma-regione-lazio-tavolo-numero-chiuso-centro-storico_1iFcDmP24sliXfzlHLkXk1" rel="noopener">committee hearings, cap on vehicles</a>.</li>
+<li>Il Foglio, 8 October 2026: <a href="https://www.ilfoglio.it/en/roma-capoccia/2026/10/08/news/fixed-routes-and-a-cap-on-operators-the-new-restrictions-for-golf-buggies--409938" rel="noopener">fixed routes and a cap on operators</a>.</li>
+<li>Open, 16 October 2026: <a href="https://www.open.online/2026/10/16/golf-cart-legge-regionale-lazio-reazione-associazioni-no-chiusure/" rel="noopener">operators' reaction and police checks</a>.</li>
+</ul>
+""",
+tours="best", tours_title="Golf cart tours you can book online",
+faqs=[
+("Are golf carts banned in Rome?","No. On 1 December 2026 golf cart tours are allowed and running in Rome. New rules are being discussed that could set fixed routes and limit the number of carts in the historic center, but there is no ban."),
+("What is the new golf cart law in Rome?","It's a Lazio regional bill (no. 302, filed on 16 September 2026). It would let Rome set fixed routes, stops, time slots and a maximum number of carts, and create a register of authorised operators. On 1 December 2026 we found no report that it had been approved."),
+("Will my golf cart tour be cancelled because of the new rules?","Unlikely in the short term. Most tours booked online have free cancellation up to 24 hours before, so check the conditions when you book and keep your confirmation."),
+("How do I know a golf cart operator is legal?","Book a tour online with a written confirmation and plenty of reviews, and avoid drivers who offer rides on the street. Police checks in 2026 have focused on carts carrying tourists without the right licence."),
+],
+related=["best-golf-cart-tours-rome","private-golf-cart-tour-rome","is-a-golf-cart-tour-in-rome-worth-it","golf-cart-tour-rome-hotel-pickup"],
 ),
 ]
