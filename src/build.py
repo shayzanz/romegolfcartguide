@@ -254,7 +254,7 @@ def home():
     head = re.sub(r'<link href="https://fonts.googleapis.com/css2[^>]*>', NEWF_HOME, head)
     head = head.replace('<meta name="theme-color" content="#1f4fd1">', '<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">')
     write("assets/home.css", re.search(r"<style>(.*?)</style>", p, re.S).group(1).strip() + "\n" + HOME_EXTRA_CSS)
-    head += '<link rel="stylesheet" href="/assets/home.css?v=20261201">\n</head>\n'
+    head += '<link rel="stylesheet" href="/assets/home.css?v=20261201b">\n</head>\n'
     # 2. body from the draft
     body = p[p.index("<body>"):p.index("</body>")]
     body = body.replace('<nav aria-label="Main"><a href="#tours">Tours</a><a href="/golf-cart-tour-rome-price/">Prices</a><a href="/rome-night-golf-cart-tour/">At night</a><a href="#help">Help</a></nav>',
