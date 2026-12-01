@@ -2,6 +2,15 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-01 (richiesta di Shay, fuori GO)
+- Chiave Viator API su Cloudflare: ora il worker la vede (36 caratteri), ma Viator risponde 401 "Invalid API Key" anche sul sandbox. Shay: l'attivazione può richiedere fino a 48 h. **Ricontrollare al GO del 2/12** con `/api/viator-photos?codes=7377P1&debug=1`.
+- Tolti dal sito tutti i nomi GetYourGuide/Viator, le frasi "we earn a commission" e il widget GYG ("Powered by GetYourGuide / Join our affiliate program"). Decisione di Shay, avvisato del rischio legale/contrattuale (obbligo di disclosure vicino ai link): ha scelto di tenere la disclosure solo nella privacy policy (nuova sezione "How this site earns money").
+- Home EN: tutte le card nello stesso stile, foto Unsplash uniche per ogni tour. Guide Vespa/Fiat 500 (EN/ES/DE): card statiche al posto del widget. Pagine tour: tolto il widget, "on GetYourGuide/Viator" sostituito da "Free cancellation on most dates".
+- Rating: "4.9/5 on GetYourGuide" → "4.9/5"; fonti indicate come "booking pages".
+- tours.js: foto per tour senza ripetizioni nella pagina. Restano ripetute alcune miniature delle guide nelle home ES/DE (da sistemare con il nuovo layout ES/DE).
+- Pagine toccate: quasi tutte (testi minimi). Le modifiche ai testi delle guide sono piccole e non contano come riscrittura per la regola dei 10–14 giorni.
+- Da misurare: CTR affiliati (GA4 `affiliate_click`) prima/dopo il 1/12.
+
 ## 2026-12-01: nuovo design (approvato da Shay)
 **Fatto:**
 - **Nuova home EN** in stile sito di viaggi (Booking/GetYourGuide). Contenuto:

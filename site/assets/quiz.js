@@ -72,8 +72,7 @@
     var price = t.price !== null ? T.from + ' <b>$' + t.price + '</b> ' + T.pp : T.live;
     return '<div class="qz-tour"><div><b>' + t.name + '</b><span>' + t.by + ' · ' + t.dur + ' · ' + price + '</span>' +
       (t.page && lang === 'en' ? '<a class="qz-more" href="' + t.page + '">' + T.details + '</a>' : '') + '</div>' +
-      '<a class="btn btn-sky" data-src="quiz" href="' + href(t) + '" target="_blank" rel="sponsored nofollow noopener">' + T.book + '</a>' +
-      '<small>' + T.on + ' ' + (t.gyg ? 'GetYourGuide' : 'Viator') + '</small></div>';
+      '<a class="btn btn-sky" data-src="quiz" href="' + href(t) + '" target="_blank" rel="sponsored nofollow noopener">' + T.book + '</a></div>';
   }
 
   var box, fab;

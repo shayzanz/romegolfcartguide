@@ -104,21 +104,13 @@ def build(head, NAV, footer, U, SITE, write):
         route = ROUTE_FOR.get(t['id'], 'classic')
         stops = [P[k] for k in R[route]]
         kind = {'private':'Private cart','group':'Shared small group','both':'Private or shared'}[t['type']]
-        via = 'GetYourGuide' if t.get('gyg') else 'Viator'
         href = link(t)
         if href:
-            cta = f'<a class="btn btn-sky" href="{href}" target="_blank" rel="sponsored nofollow noopener">See dates &amp; book</a><div class="via">on {via}, free cancellation on most dates</div>'
+            cta = f'<a class="btn btn-sky" href="{href}" target="_blank" rel="sponsored nofollow noopener">See dates &amp; book</a><div class="via">Free cancellation on most dates</div>'
         else:
             msg = html.escape(t['wa'])
             cta = f'<a class="btn btn-wa js-wa" href="#" data-msg="{msg}">Ask on WhatsApp</a><div class="via">We check availability with local operators</div>'
         price = f"<small>from</small><strong>${t['price']}</strong><small>per person</small>" if t.get('price') else f"<small>price</small><strong style='font-size:1.3rem'>{html.escape(t.get('priceText') or 'See today’s price')}</strong>"
-        gid = gyg_id(t)
-        # similar tours for the widget
-        if gid:
-            wid, wtitle = [gid], "Photos and live rating from GetYourGuide"
-        else:
-            sim = [x for x in tours if x.get('gyg') and x['id'] != t['id'] and (x['type'] == t['type'] or t['type']=='both')]
-            wid, wtitle = [gyg_id(x) for x in sim[:3]], "Similar tours with photos and live ratings"
         stops_html = "".join(f"<li><b>{html.escape(n)}</b><span>{html.escape(d)}</span></li>" for n,_,_,d in stops)
         pts = json.dumps([[la, ln, n] for n,la,ln,_ in stops])
         others = [x for x in tours if x['id'] != t['id'] and x['id'] != 'custom' and (x['type'] == t['type'])][:4]
@@ -159,7 +151,6 @@ def build(head, NAV, footer, U, SITE, write):
       <p class="mapnote">Stops and order change with traffic, closures and, on private tours, your wishes. This is the typical route for this kind of tour, not a fixed itinerary.</p>
       <div id="map" role="img" aria-label="Map of the indicative route through Rome"></div>
       <ol class="stops">{stops_html}</ol>
-      <div data-gyg-ids="{','.join(wid)}" data-gyg-title="{wtitle}" data-gyg-note="Updated automatically by GetYourGuide."></div>
       <h2>Good to know</h2>
       <ul>
         <li>Tours stop outside the monuments; entry tickets are not included unless listed.</li>
@@ -186,7 +177,7 @@ def build(head, NAV, footer, U, SITE, write):
   <div class="wrap">
     <h2>Similar tours</h2>
     <div class="related">{rel}</div>
-    <p class="disclose">We earn a small commission when you book through our links, at no extra cost to you. Map data © OpenStreetMap contributors.</p>
+    <p class="disclose">Map data © OpenStreetMap contributors.</p>
   </div>
 </section>
 </main>

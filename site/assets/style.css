@@ -239,3 +239,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 .season a{font-weight:700}
 .tourlinks{font-size:.92rem;color:var(--slate);margin-top:14px;line-height:1.7}
 .guidelink{background:var(--sky-soft);padding:10px 14px;border-radius:10px}
+.xcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:6px 0 10px}
+.xcard{display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid #e3e6ec;border-radius:12px;background:#fff;color:inherit;text-decoration:none;transition:.15s}
+.xcard:hover{border-color:#1f4fd1;box-shadow:0 4px 14px rgba(31,79,209,.14)}
+.xcard span{color:#5b6270;font-size:.9rem}.xcard em{font-style:normal;font-weight:700;color:#1f4fd1;margin-top:auto}

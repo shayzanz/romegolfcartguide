@@ -43,7 +43,7 @@ HTML = r'''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Golf Cart Tours in Rome: Compare the Best Ones (2026)</title>
-<meta name="description" content="18 golf cart tours in Rome compared: private or shared, hotel pickup, night and food tours. Book on GetYourGuide or Viator with free cancellation.">
+<meta name="description" content="18 golf cart tours in Rome compared: private or shared, hotel pickup, night and food tours. Most with free cancellation.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -143,14 +143,9 @@ section{padding:44px 0}
 .price{margin-top:auto;padding-top:6px;font-size:14px;color:var(--mut)}
 .price b{font-size:18px;color:var(--ink);font-weight:900}
 .on{font-size:12px;color:var(--mut)}
-.gygcard{background:none}
-.gygcard:hover{box-shadow:none}
 .card[hidden],.none[hidden]{display:none}
 .more{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
 
-/* real photos (GetYourGuide widget) */
-.real{background:var(--bg)}
-.gyg-wrap h3,.gyg-wrap p{display:none}
 
 /* guides */
 .guides{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -214,8 +209,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     <div class="shead"><div><h2 id="tours-h">Golf cart tours in Rome</h2><p class="mut" id="pickcount"></p></div><div class="active" id="active"></div></div>
     <div class="grid" id="picks"></div>
     <div class="more">
-      <a class="btn btn-line" href="__GYG__" target="_blank" rel="sponsored nofollow noopener" data-src="list">See all golf cart tours on GetYourGuide</a>
-      <span class="mut" style="font-size:14px">Prices in US dollars, checked in November 2026. We may earn a commission when you book, at no extra cost to you.</span>
+      <a class="btn btn-line" href="__GYG__" target="_blank" rel="sponsored nofollow noopener" data-src="list">See more golf cart tours</a>
+      <span class="mut" style="font-size:14px">Prices in US dollars, checked in November 2026.</span>
     </div>
   </div></section>
 
@@ -227,11 +222,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
   </div></section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 RomeGolfCartGuide.com</span><a href="/privacy.html">Privacy</a><a href="/about/">About</a><span>Photos: GetYourGuide, Viator, Unsplash</span></div></footer>
+<footer><div class="wrap"><span>© 2026 RomeGolfCartGuide.com</span><a href="/privacy.html">Privacy</a><a href="/about/">About</a><span>Photos: Unsplash and tour operators</span></div></footer>
 <div class="dock"><a class="btn btn-line" href="#finder">Filters</a><a class="btn btn-blue" href="#tours">See tours</a></div>
 
-<script src="/assets/tours.js?v=20261106"></script>
-<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="EQTZMZ9"></script>
+<script src="/assets/tours.js?v=20261201c"></script>
 <script>
 (function(){
   var U = function(i,w){return 'https://images.unsplash.com/photo-'+i+'?auto=format&fit=crop&w='+(w||800)+'&q=70'};
@@ -253,16 +247,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (m==='kids' && !t.kids) return false;
     return true;
   }
-  // one unique placeholder photo per Viator tour (no photo repeats on the page)
+  // one unique photo per tour (no repeats on the page)
   var VPHOTO = {'rolling-private':'1567613747183-fcc1e30a18eb','biga-express':'1570054623147-dbccfd1efa98','iteritaly-private':'1723248954986-5c24d9333f94',
     'key-sights':'1569230516306-5a8cb5586399','city-center-private':'1661693800496-6a803cba5ff9','four-hours':'1748189748849-bda21f8e1e43',
-    'private-gelato':'1569397906655-7a1fce6866d2','pinnacle':'1704841632993-148afae64231','tailorable':'1586102724225-3503518c3b1c'};
+    'private-gelato':'1569397906655-7a1fce6866d2','pinnacle':'1704841632993-148afae64231','tailorable':'1586102724225-3503518c3b1c',
+    'gyg-vip-trevi':'1761733133824-ab5b1d81e493','gyg-private-highlights':'1514897083766-6d22cf909486','gyg-trevi-group':'1696407868324-460a69a81c11',
+    'gyg-private-local':'1680040436512-8d786dd37758','gyg-express':'1610412215329-a4ce5c25b9bb','gyg-night':'1722312864179-d4c4c5ac05bb',
+    'gyg-aperitivo':'1647953815782-647b79f68bba','gyg-catacombs-private':'1744743128383-61d87063bbcb','gyg-aqueducts':'1678970388666-e50b8006ab51'};
   var vcode = function(t){ return (t.path||'').split('/').pop().replace(/^d\d+-/,''); };
   function card(t){
-    if (t.gyg) {
-      var id = (t.gyg.match(/-t(\d+)\/?$/)||[])[1];
-      return '<div class="card gygcard" data-id="'+t.id+'"><div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-US" data-gyg-widget="activities" data-gyg-number-of-items="1" data-gyg-partner-id="'+GYG_PARTNER+'" data-gyg-tour-ids="'+id+'" data-gyg-cmp="rgcg-'+t.id+'"></div></div>';
-    }
     var kind = (t.type==='private'?'Private tour':(t.type==='group'?'Small group':'Private or group')) + ' · ' + t.dur;
     var feats = [];
     if (t.pickup) feats.push('Hotel pickup');
@@ -270,15 +263,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (t.night) feats.push('Evening');
     if (/free cancellation/i.test(t.note||'')) feats.push('Free cancellation');
     var price = t.price ? 'From <b>$'+t.price+'</b> per person' : '<b>See today\'s price</b>';
-    return '<a class="card" data-id="'+t.id+'" data-code="'+vcode(t)+'" href="'+href(t)+'" target="_blank" rel="sponsored nofollow noopener" data-src="card">'+
+    return '<a class="card" data-id="'+t.id+'"'+(t.gyg?'':' data-code="'+vcode(t)+'"')+' href="'+href(t)+'" target="_blank" rel="sponsored nofollow noopener" data-src="card">'+
       '<div class="ph"><img src="'+U(VPHOTO[t.id]||t.img,700)+'" alt="'+(t.alt||'')+'" loading="lazy">'+(t.badge?'<span class="badge'+(t.rank<=2?' sun':'')+'">'+t.badge+'</span>':'')+'</div>'+
       '<div class="bd"><span class="kind">'+kind+'</span><h3>'+t.name+'</h3>'+
       (feats.length?'<div class="feat">'+feats.map(function(f){return '<span>'+f+'</span>'}).join('')+'</div>':'')+
-      '<div class="price">'+price+'<div class="on">on Viator</div></div></div></a>';
+      '<div class="price">'+price+'</div></div></a>';
   }
   var ALL = TOURS.filter(function(t){return !t.wa}).sort(function(a,b){return (a.rank||99)-(b.rank||99)});
   $('picks').innerHTML = ALL.map(card).join('') + '<p class="none" hidden>No tour matches all of that. <a href="#help">Ask us on WhatsApp</a> and we\'ll find one.</p>';
-  // real Viator photos (Cloudflare worker + Viator Partner API); silent if not configured
+  // real tour photos where available
   fetch('/api/viator-photos?codes=' + ALL.filter(function(t){return !t.gyg}).map(vcode).join(',')).then(function(r){return r.ok?r.json():{}}).then(function(m){
     document.querySelectorAll('#picks a.card[data-code]').forEach(function(a){ var u=m[a.dataset.code]; if(u){ a.querySelector('.ph img').src=u; } });
   }).catch(function(){});

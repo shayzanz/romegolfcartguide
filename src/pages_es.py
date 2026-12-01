@@ -6,7 +6,7 @@ LANG = dict(
   home_desc="Compara los tours en carrito de golf por Roma: privados o en grupo, recogida en el hotel, tours nocturnos, con helado y para cruceristas. Desde unos 69 $ por persona.",
   home_h1="Roma en carrito de golf",
   home_lead="El Coliseo, la Fontana di Trevi y el Panteón en una mañana, sin caminar kilómetros. Comparamos los mejores tours para que reserves el adecuado en un minuto.",
-  home_points=["Cancelación gratuita en la mayoría de tours","Reserva segura en GetYourGuide o Viator","Una persona real por WhatsApp si dudas"],
+  home_points=["Cancelación gratuita en la mayoría de tours","Recogida en el hotel en muchos tours","Una persona real por WhatsApp si dudas"],
   tours_h="Tours en carrito de golf por Roma",
   tours_intro="Todos los tours usan un carrito eléctrico con conductor-guía local. Los precios son los mínimos publicados (en USD) y pueden variar según la fecha y el grupo.",
   guides_h="Guías para elegir bien",
@@ -20,7 +20,7 @@ LANG = dict(
   aside_p="Envíanos fechas, número de personas y zona del hotel. Te respondemos por WhatsApp con los 2 o 3 tours que mejor encajan.",
   aside_wa="Escríbenos por WhatsApp", aside_all="Ver todos los tours",
   wa_msg="¡Hola! Necesito ayuda para elegir un tour en carrito de golf por Roma. Fechas: … Personas: …",
-  disclose="Ganamos una pequeña comisión si reservas a través de nuestros enlaces, sin coste extra para ti. Las reservas, pagos y atención al cliente los gestionan GetYourGuide o Viator. Las fotos muestran los lugares que visitarás, no los carritos de cada operador.",
+  disclose="Las fotos muestran los lugares que visitarás, no los carritos de cada operador.",
   footer_about="Guía independiente de tours en carrito de golf por Roma. No somos un operador turístico: los tours los realizan operadores locales y se reservan en la plataforma indicada.",
   footer_note="Precios y detalles pueden cambiar. Comprueba siempre el precio final, lo que incluye y la política de cancelación antes de pagar. Fotos: Unsplash.",
   footer_guides="Guías", footer_info="Información", footer_privacy="Privacidad (en inglés)", footer_contact="Contacto por WhatsApp",
@@ -43,9 +43,9 @@ desc="Los mejores tours en carrito de golf por Roma en 2026 por categoría: mejo
 h1="Los mejores tours en carrito de golf por Roma en 2026",
 lead="Nuestra selección por categoría, según valoraciones, número de reseñas, lo que incluye y precio.",
 img=COLOSSEUM2, img_alt="El Coliseo de Roma",
-answer="El mejor tour en carrito de golf por Roma para la mayoría es un tour privado por lo más destacado con recogida en el hotel (4,9/5 en GetYourGuide). El más económico es el exprés de 1,5 horas de Biga Tours, desde 69 $; para familias, el tour VIP con acceso preferente a la Fontana di Trevi, helado y supplì (4,8/5 en 858 reseñas); y de noche, el tour privado Roma de noche (4,9/5).",
+answer="El mejor tour en carrito de golf por Roma para la mayoría es un tour privado por lo más destacado con recogida en el hotel (4,9/5). El más económico es el exprés de 1,5 horas de Biga Tours, desde 69 $; para familias, el tour VIP con acceso preferente a la Fontana di Trevi, helado y supplì (4,8/5 en 858 reseñas); y de noche, el tour privado Roma de noche (4,9/5).",
 body="""
-<p>Valoraciones y número de reseñas según GetYourGuide en noviembre de 2026.</p>
+<p>Valoraciones y número de reseñas según las páginas de reserva en noviembre de 2026.</p>
 <h2>1. Mejor en general: tour privado guiado por lo más destacado</h2>
 <p>Carrito privado, guía de habla inglesa y recogida incluida, con una valoración de <b>4,9 sobre 5 en 250 reseñas</b>. Recorre el Coliseo, el Panteón, la Fontana di Trevi y Piazza Navona a tu ritmo. La opción más segura para una primera visita.</p>
 <h2>2. Mejor para familias: carrito VIP con Trevi, helado y supplì</h2>
@@ -65,7 +65,7 @@ body="""
 """,
 tours="best",
 faqs=[
-("¿Cuál es el mejor tour en carrito de golf por Roma?","Para la mayoría, un tour privado por lo más destacado con recogida en el hotel. El tour privado guiado por lo más destacado tiene 4,9/5 en 250 reseñas en GetYourGuide."),
+("¿Cuál es el mejor tour en carrito de golf por Roma?","Para la mayoría, un tour privado por lo más destacado con recogida en el hotel. El tour privado guiado por lo más destacado tiene 4,9/5 en 250 reseñas."),
 ("¿Cuál es el mejor para ir con niños?","El tour VIP con acceso preferente a la Fontana di Trevi, helado y supplì: privado, 2–2,5 horas, 4,8/5 en 858 reseñas."),
 ("¿Cuál es el más barato?","El exprés de Biga Tours, de 1,5 horas, desde 69 $ por persona."),
 ],
@@ -357,9 +357,9 @@ desc="Tours en Vespa por Roma comparados: sidecar, de pasajero con conductor, de
 h1="Tours en Vespa por Roma",
 lead="Roma desde el asiento de atrás de una Vespa o desde un sidecar. Cómo se diferencian los formatos y cuáles valoran mejor los viajeros.",
 img=TRASTEVERE, img_alt="Una calle del Trastevere, en Roma",
-answer="La mayoría de los tours en Vespa por Roma duran entre 1,5 y 3 horas con un conductor profesional: vas de pasajero o en el sidecar, así que no necesitas carné. Entre los mejor valorados están el tour en sidecar de 1,5 horas con helado (4,9/5 con 844 opiniones en GetYourGuide) y el de 3 horas con recogida en el hotel (5/5 con 268 opiniones).",
+answer="La mayoría de los tours en Vespa por Roma duran entre 1,5 y 3 horas con un conductor profesional: vas de pasajero o en el sidecar, así que no necesitas carné. Entre los mejor valorados están el tour en sidecar de 1,5 horas con helado (4,9/5 con 844 opiniones) y el de 3 horas con recogida en el hotel (5/5 con 268 opiniones).",
 body="""
-<p>Valoraciones y número de opiniones según GetYourGuide en noviembre de 2026.</p>
+<p>Valoraciones y número de opiniones según las páginas de reserva en noviembre de 2026.</p>
 
 <h2>Tres formas de hacer un tour en Vespa</h2>
 <ul>
@@ -385,7 +385,7 @@ tours="best", gyg_ids="401080,977450,701881,26098",
 faqs=[
 ("¿Necesito carné para un tour en Vespa por Roma?","No, si vas de pasajero o en el sidecar, que es como funcionan casi todos los tours. Solo los tours en los que conduces tú piden carné válido."),
 ("¿Cuánto dura un tour en Vespa por Roma?","Normalmente entre 1,5 y 3 horas."),
-("¿Cuál es el mejor tour en Vespa por Roma?","Entre los mejor valorados en GetYourGuide están el tour en sidecar con helado (4,9/5, 844 opiniones) y el tour en sidecar con recogida en el hotel (5/5, 268 opiniones)."),
+("¿Cuál es el mejor tour en Vespa por Roma?","Entre los mejor valorados están el tour en sidecar con helado (4,9/5, 844 opiniones) y el tour en sidecar con recogida en el hotel (5/5, 268 opiniones)."),
 ("¿Vespa o carrito de golf?","Vespa para parejas con ganas de aventura; carrito de golf para familias, personas mayores y quien prefiere un asiento con techo."),
 ],
 related=["roma-sin-caminar","mejores-tours-carrito-golf-roma","roma-de-noche-carrito-golf","precio-tour-carrito-golf-roma"],

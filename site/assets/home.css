@@ -91,14 +91,9 @@ section{padding:44px 0}
 .price{margin-top:auto;padding-top:6px;font-size:14px;color:var(--mut)}
 .price b{font-size:18px;color:var(--ink);font-weight:900}
 .on{font-size:12px;color:var(--mut)}
-.gygcard{background:none}
-.gygcard:hover{box-shadow:none}
 .card[hidden],.none[hidden]{display:none}
 .more{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
 
-/* real photos (GetYourGuide widget) */
-.real{background:var(--bg)}
-.gyg-wrap h3,.gyg-wrap p{display:none}
 
 /* guides */
 .guides{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}

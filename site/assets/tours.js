@@ -77,55 +77,55 @@ const TOURS = [
     text:'Planned to avoid the busy roads, so only about an hour of the tour is spent driving and the rest at the sights.',
     incl:['Private cart','Less time in traffic'], note:'',
     path:'tours/Rome/Rome-Tailorable-Private-Golf-Cart-Tour/d511-450436P5' },
-  /* ---- GetYourGuide ---- */
+  /* ---- partner B ---- */
   { id:'gyg-vip-trevi', rank:2.5, badge:'4.8 · 858 reviews', src:'gyg',
     name:'VIP Golf Cart with Trevi Skip-the-Line, Gelato & Supplì', by:'Private tour',
     type:'private', hours:2.5, dur:'2–2.5 h', price:null, pickup:true, treat:true, maxGroup:6, kids:true,
     img:'1569397906655-7a1fce6866d2', alt:'The Trevi Fountain',
-    text:'A private cart with skip-the-line access to the Trevi Fountain area, plus a gelato and a supplì, Rome\'s fried rice ball. One of the most reviewed golf cart tours on GetYourGuide.',
-    incl:['Trevi skip-the-line','Gelato & supplì','Private cart'], note:'Rated 4.8/5 on GetYourGuide',
+    text:'A private cart with skip-the-line access to the Trevi Fountain area, plus a gelato and a supplì, Rome\'s fried rice ball. One of the most reviewed golf cart tours in Rome.',
+    incl:['Trevi skip-the-line','Gelato & supplì','Private cart'], note:'Rated 4.8/5',
     gyg:'rome-l33/rome-private-sightseeing-tour-by-golf-cart-t618369/' },
   { id:'gyg-private-highlights', rank:3.5, badge:'4.9 · 250 reviews', src:'gyg',
     name:'Private Guided City Highlights Tour by Golf Cart', by:'Private tour',
     type:'private', hours:2.5, dur:'About 2–3 h', price:null, pickup:true, treat:false, maxGroup:6, access:true,
     img:'1661693800496-6a803cba5ff9', alt:'Fountain in Piazza Navona',
     text:'A private highlights tour with an English-speaking guide and pickup included. Very highly rated, and a good all-round choice for a first visit.',
-    incl:['Pickup included','Private cart','Live guide'], note:'Rated 4.9/5 on GetYourGuide',
+    incl:['Pickup included','Private cart','Live guide'], note:'Rated 4.9/5',
     gyg:'rome-l33/golf-cart-tour-of-rome-with-guide-t27124/' },
   { id:'gyg-trevi-group', rank:4.5, badge:'4.9 · 297 reviews', src:'gyg',
     name:'Rome by Golf Cart: Trevi Access, Gelato & Supplì', by:'Small group',
     type:'group', hours:2.5, dur:'2–2.5 h', price:null, pickup:false, treat:true, maxGroup:7, kids:true,
     img:'1723248954986-5c24d9333f94', alt:'Gelato being served in a gelateria',
     text:'The shared version of the Trevi tour: skip-the-line access at the fountain, gelato and supplì, at a lower price than going private.',
-    incl:['Small group','Trevi skip-the-line','Gelato & supplì'], note:'Rated 4.9/5 on GetYourGuide',
+    incl:['Small group','Trevi skip-the-line','Gelato & supplì'], note:'Rated 4.9/5',
     gyg:'rome-l33/rome-time-traveler-private-golf-cart-tour-t560865/' },
   { id:'gyg-private-local', rank:5.5, src:'gyg',
     name:'Private Golf Cart Tour: Highlights of the City', by:'Private tour',
     type:'private', hours:2.5, dur:'About 2–3 h', price:null, pickup:true, treat:false, maxGroup:6,
     img:'1462747772350-460bb4aad7f4', alt:'The Colosseum',
-    text:'Private tour with a local guide in English or Italian and pickup included. Rated 4.9 out of 5 by 209 travellers on GetYourGuide.',
-    incl:['Pickup included','English or Italian','Private cart'], note:'Rated 4.9/5 on GetYourGuide',
+    text:'Private tour with a local guide in English or Italian and pickup included. Rated 4.9 out of 5 by 209 travellers.',
+    incl:['Pickup included','English or Italian','Private cart'], note:'Rated 4.9/5',
     gyg:'rome-l33/rome-golf-cart-tour-with-local-guide-t796792/' },
   { id:'gyg-express', rank:6.5, src:'gyg',
     name:'Golf Cart Tour: Express Highlights of Rome', by:'Private group',
     type:'private', hours:1.5, dur:'About 1–1.5 h', price:null, pickup:true, treat:false, maxGroup:6,
     img:'1570054623147-dbccfd1efa98', alt:'The Pantheon',
     text:'A short private loop of the headline sights with a live guide in English or Italian. Pickup available. Rated 4.6 out of 5 from 506 reviews.',
-    incl:['Short tour','Pickup available','Live guide'], note:'Rated 4.6/5 on GetYourGuide',
+    incl:['Short tour','Pickup available','Live guide'], note:'Rated 4.6/5',
     gyg:'rome-l33/golf-cart-tour-express-highlights-of-rome-t865494/' },
   { id:'gyg-night', rank:7.5, badge:'Night', src:'gyg',
     name:'Rome By Night Golf Cart Tour', by:'Private tour',
     type:'private', hours:2, dur:'2 h', price:null, pickup:true, treat:false, maxGroup:6, night:true, access:true,
     img:'1722312864179-d4c4c5ac05bb', alt:'The Colosseum lit up at night',
     text:'Two hours through Rome lit up after dark, private, with pickup included. Guides speak English, Italian, Spanish or German. Rated 4.9 out of 5 from 161 reviews.',
-    incl:['Night','Pickup included','4 languages'], note:'Rated 4.9/5 on GetYourGuide',
+    incl:['Night','Pickup included','4 languages'], note:'Rated 4.9/5',
     gyg:'rome-l33/rome-2-hour-golf-cart-sightseeing-tour-at-night-t403921/' },
   { id:'gyg-aperitivo', rank:8.5, src:'gyg',
     name:'Evening Golf Cart Tour with Drinks and Aperitivo', by:'Small group or private',
     type:'both', hours:3, dur:'3 h', price:null, pickup:false, treat:true, maxGroup:7, night:true, food:true,
     img:'1678970388666-e50b8006ab51', alt:'The Roman Forum lit up at night',
     text:'A sunset-to-evening tour that ends with an Italian aperitivo. Small group or private. Rated 4.8 out of 5 from 389 reviews.',
-    incl:['Evening','Drinks & aperitivo','Small group or private'], note:'Rated 4.8/5 on GetYourGuide',
+    incl:['Evening','Drinks & aperitivo','Small group or private'], note:'Rated 4.8/5',
     gyg:'rome-l33/rome-evening-golf-cart-tour-with-drinks-t214599/' },
   { id:'gyg-catacombs-private', rank:9.5, src:'gyg',
     name:'Private Golf Cart Tour of the Appian Way & Catacombs', by:'Private tour',
@@ -139,7 +139,7 @@ const TOURS = [
     type:'group', hours:4, dur:'4 h', price:null, pickup:false, treat:false, maxGroup:5, catacombs:true,
     img:'1748189748849-bda21f8e1e43', alt:'Ancient Rome',
     text:'A longer half-day out of the center: the Appian Way, a catacomb visit and the Roman aqueducts, in a small group of up to 5. Rated 4.8 out of 5.',
-    incl:['Max 5 people','Catacombs','Aqueducts'], note:'Rated 4.8/5 on GetYourGuide',
+    incl:['Max 5 people','Catacombs','Aqueducts'], note:'Rated 4.8/5',
     gyg:'rome-l33/rome-appian-way-catacombs-and-aqueducts-golf-cart-tour-t1187202/' },
   { id:'cruise', rank:11, badge:'Cruise passengers',
     name:'Cruise Day: Civitavecchia to Rome by Golf Cart', by:'Arranged by us with a local operator',
@@ -166,8 +166,7 @@ TOURS.forEach(t => { t.langs = LANGS[t.id] || ['English']; t.page = t.id !== 'cu
 const I18N = (window.RGCG_I18N || {})[PAGE_LANG] || null;
 const UI = Object.assign({private:'Private cart', group:'Shared small group', both:'Private or shared', pickup:'Hotel pickup available', meeting:'Meeting point',
   from:'from', pp:'per person', price:'price', livePrice:"See today's price", book:'See dates & book', on:'on', ask:'Ask on WhatsApp',
-  widgetTitle:'Photos and live ratings from GetYourGuide', widgetNote:'Real carts and current traveller ratings, updated automatically by GetYourGuide.',
-  empty:null, langs:{}}, I18N ? I18N.ui : {});
+    empty:null, langs:{}}, I18N ? I18N.ui : {});
 if (I18N) TOURS.forEach(t => {
   const tr = I18N.tours[t.id] || {};
   Object.assign(t, tr);
@@ -202,19 +201,42 @@ const ICON = {
   ppl:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.7 3 2.4 3.5 5.2"/></svg>'
 };
 
+
+/* One photo per tour, never repeated on the same page (also skips photos already used by the page header) */
+const PHOTO = {
+  'rolling-private':['1567613747183-fcc1e30a18eb','The Colosseum in Rome'], 'biga-express':['1570054623147-dbccfd1efa98','The Pantheon in Rome'],
+  'iteritaly-private':['1723248954986-5c24d9333f94','Gelato in an Italian gelateria'], 'key-sights':['1569230516306-5a8cb5586399','Trattoria tables on a street in Rome'],
+  'city-center-private':['1661693800496-6a803cba5ff9','Fountain in Piazza Navona'], 'four-hours':['1748189748849-bda21f8e1e43',"St. Peter's Square from above"],
+  'private-gelato':['1569397906655-7a1fce6866d2','The Trevi Fountain'], 'pinnacle':['1704841632993-148afae64231','Ancient Roman ruins'],
+  'tailorable':['1586102724225-3503518c3b1c','Street in Trastevere'], 'gyg-vip-trevi':['1761733133824-ab5b1d81e493','Street leading to the Spanish Steps'],
+  'gyg-private-highlights':['1514897083766-6d22cf909486','Street in central Rome'], 'gyg-trevi-group':['1696407868324-460a69a81c11','Narrow street in Rome'],
+  'gyg-private-local':['1680040436512-8d786dd37758','Narrow street in the historic center'], 'gyg-express':['1610412215329-a4ce5c25b9bb','Bridge over the Tiber'],
+  'gyg-night':['1722312864179-d4c4c5ac05bb','The Colosseum lit up at night'], 'gyg-aperitivo':['1647953815782-647b79f68bba','Tables on a Roman street in the evening'],
+  'gyg-catacombs-private':['1744743128383-61d87063bbcb','Old street in Rome'], 'gyg-aqueducts':['1678970388666-e50b8006ab51','Roman Forum at night'],
+  'cruise':['1598275452245-bd4ee1a97694','Cruise ship in port'], 'custom':['1640001939171-15abc7db1bd0','Horse carriage on a street in Rome']
+};
+const SPARE = [['1654170480422-685588210ab4','Street in Rome'],['1462747772350-460bb4aad7f4','The Colosseum'],['1645636648681-c4460c78c8c4','City street in Rome'],['1665511089451-2ea8f9116fe4','Busy street in Rome'],['1654670027962-bbfa198e02f7','Street in the center of Rome'],['1662004478019-368457f9a90a','Street in Rome'],['1615413640916-2f377670fac6','Old building in Rome'],['1654874106386-c81a5cd7007a','Square in Rome'],['1691287850810-00fe9fa14c28','Scooters parked on a Roman street']];
+const USED = new Set(((document.body.innerHTML || "").match(/photo-[0-9]+-[0-9a-f]+/g) || []).map(x => x.slice(6)));
+function photoFor(t){
+  let p = PHOTO[t.id] || [t.img, t.alt];
+  if (USED.has(p[0])) p = SPARE.find(x => !USED.has(x[0])) || p;
+  USED.add(p[0]);
+  return p;
+}
+
 function tourRow(t){
+  const ph = photoFor(t);
   const isWa = !!t.wa;
   const href = isWa ? waLink(t.wa) : t.gyg ? gyg(t.gyg, t.id) : viator(t.path, t.id);
-  const via = t.gyg ? 'GetYourGuide' : 'Viator';
   const kind = UI[t.type];
   const price = t.price !== null
     ? `<div class="price"><small>${UI.from}</small><strong>$${t.price}</strong><small>${UI.pp}</small></div>`
     : `<div class="price"><small>${UI.price}</small><strong style="font-size:1.2rem">${t.priceText || UI.livePrice}</strong></div>`;
   const btn = isWa
     ? `<a class="btn btn-wa" href="${href}" target="_blank" rel="noopener">${UI.ask}</a>`
-    : `<a class="btn btn-sky" href="${href}" target="_blank" rel="sponsored nofollow noopener">${UI.book}</a><div class="via">${UI.on} ${via}</div>`;
+    : `<a class="btn btn-sky" href="${href}" target="_blank" rel="sponsored nofollow noopener">${UI.book}</a>`;
   return `<article class="tour">
-    <div class="ph"><img loading="lazy" width="700" height="525" src="${IMG(t.img)}" alt="${t.alt}">${t.badge ? `<span class="badge">${t.badge}</span>` : ''}</div>
+    <div class="ph"><img loading="lazy" width="700" height="525" src="${IMG(ph[0])}" alt="${ph[1]}">${t.badge ? `<span class="badge">${t.badge}</span>` : ''}</div>
     <div>
       <h3>${t.name}</h3>
       <div class="by">${t.by}</div>
@@ -297,32 +319,6 @@ if ($('#list')) {
     e.preventDefault(); reset(); QUICK[el.dataset.quick](); render(); $('#tours').scrollIntoView();
   }));
   render();
-}
-
-/* Official GetYourGuide widget: real photos and live ratings, tracked with our partner ID */
-function gygWidget(container, tourIds, title, note){
-  if (!tourIds.length) return;
-  const box = document.createElement('div');
-  box.className = 'gyg-wrap';
-  box.innerHTML = (title ? `<h3>${title}</h3>` : '') + (note ? `<p>${note}</p>` : '') +
-    `<div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="${LOC ? LOC.widget : 'en-US'}" data-gyg-widget="activities" data-gyg-number-of-items="${tourIds.length}" data-gyg-partner-id="${GYG_PARTNER}" data-gyg-tour-ids="${tourIds.join(',')}"></div>`;
-  container.after(box);
-}
-const gygId = t => (t.gyg || '').match(/-t(\d+)\/?$/)?.[1];
-document.querySelectorAll('[data-tours]').forEach(el => {
-  if (el.dataset.nowidget) return;
-  const ids = TOURS.filter(LISTS[el.dataset.tours] || LISTS.all).map(gygId).filter(Boolean).slice(0, 4);
-  gygWidget(el, ids, UI.widgetTitle, UI.widgetNote);
-});
-const homeList = document.querySelector('#list');
-if (homeList) gygWidget(homeList, ['618369','27124','560865','403921'], 'Real carts, real ratings', 'Photos and current traveller ratings from GetYourGuide, updated automatically.');
-document.querySelectorAll('[data-gyg-ids]').forEach(el => gygWidget(el, el.dataset.gygIds.split(','), el.dataset.gygTitle || '', el.dataset.gygNote || ''));
-if (document.querySelector('[data-gyg-widget]')) {
-  const sc = document.createElement('script');
-  sc.async = true; sc.defer = true;
-  sc.src = 'https://widget.getyourguide.com/dist/pa.umd.production.min.js';
-  sc.setAttribute('data-gyg-partner-id', GYG_PARTNER);
-  document.body.appendChild(sc);
 }
 
 /* WhatsApp links and footer year */

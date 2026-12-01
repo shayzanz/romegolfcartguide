@@ -38,7 +38,7 @@ def head(title, desc, path, img, extra_ld=()):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261201">
+<link rel="stylesheet" href="/assets/style.css?v=20261201c">
 {ld}</head>
 <body>
 """
@@ -79,12 +79,12 @@ def footer():
 </footer>
 
 <a class="fab js-wa" href="#" data-msg="Hi! I'd like help choosing a golf cart tour in Rome." aria-label="Chat with us on WhatsApp">{WA_ICON.replace('width="18" height="18" ','')}</a>
-<script src="/assets/tours.js?v=20261106"></script>
+<script src="/assets/tours.js?v=20261201c"></script>
 </body>
 </html>
 """
 
-DISCLOSE = '<p class="disclose">We earn a small commission when you book through our links, at no extra cost to you. Bookings, payment and customer service are handled by Viator or GetYourGuide. Tour photos show the places you\'ll visit, not the operators\' own carts.</p>'
+DISCLOSE = '<p class="disclose">Tour photos show the places you\'ll visit, not the operators\' own carts.</p>'
 
 def aside(msg):
     return f"""<aside class="aside">
@@ -105,6 +105,7 @@ def faq_html(faqs):
     return '<div class="faq">' + "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q,a in faqs) + "</div>"
 
 import tourpages as _tp
+import extra_tours as _xt
 _TOURS = {t["id"]: t for t in _tp.load_tours()}
 _LISTS = _tp.load_lists()
 
@@ -119,7 +120,7 @@ def tour_links(key, limit=8):
 def tour_block(p):
     if p.get("tours"):
         return f'<div class="tourlist-wrap" data-tours="{p["tours"]}"></div>' + tour_links(p["tours"])
-    return f'<div data-gyg-ids="{p["gyg_ids"]}" data-gyg-title="" data-gyg-note=""></div>'
+    return _xt.cards(p["gyg_ids"], "en")
 
 MONTHS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 def nice_date(iso):
@@ -210,11 +211,8 @@ def about():
 <li><b>Regular updates.</b> Prices and details change, so we review listings regularly and show the update date on each page.</li>
 </ul>
 
-<h2>How we make money</h2>
-<p>When you book through our links, the booking platform pays us a small commission. It costs you nothing extra and doesn't change the price you pay. For tours we arrange directly on WhatsApp, the local operator pays us a commission. We never accept payment to rank a tour higher.</p>
-
 <h2>What we are not</h2>
-<p>We don't run tours or own golf carts. Each tour is run by a licensed local operator, and bookings made through Viator or GetYourGuide are handled by those platforms, including payment, changes and refunds.</p>
+<p>We don't run tours or own golf carts. Each tour is run by a licensed local operator, and bookings, payment, changes and refunds are handled by the booking site you choose.</p>
 
 <h2>Get in touch</h2>
 <p>Questions, corrections, or you run a golf cart tour in Rome and want to be listed? Message us on WhatsApp at +39 393 855 2086.</p>
@@ -254,7 +252,7 @@ def home():
     head = re.sub(r'<link href="https://fonts.googleapis.com/css2[^>]*>', NEWF_HOME, head)
     head = head.replace('<meta name="theme-color" content="#1f4fd1">', '<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">')
     write("assets/home.css", re.search(r"<style>(.*?)</style>", p, re.S).group(1).strip() + "\n" + HOME_EXTRA_CSS)
-    head += '<link rel="stylesheet" href="/assets/home.css?v=20261201b">\n</head>\n'
+    head += '<link rel="stylesheet" href="/assets/home.css?v=20261201c">\n</head>\n'
     # 2. body from the draft
     body = p[p.index("<body>"):p.index("</body>")]
     body = body.replace('<nav aria-label="Main"><a href="#tours">Tours</a><a href="/golf-cart-tour-rome-price/">Prices</a><a href="/rome-night-golf-cart-tour/">At night</a><a href="#help">Help</a></nav>',
@@ -266,7 +264,7 @@ def home():
     links = "".join(f'<li><a href="/{q["slug"]}/">{html.escape(q["h1"])}</a></li>' for q in PAGES)
     allg = f'<section id="guides"><div class="wrap"><div class="shead"><div><h2>Guides before you book</h2></div></div><ul class="glist">{links}</ul></div></section>'
     body = body.replace('  <section id="help"', faq + "\n" + allg + "\n  <section id=\"help\"", 1)
-    body = body.replace('<script src="/assets/tours.js?v=20261106"></script>', '<script src="/assets/i18n.js?v=20261106"></script>\n<script src="/assets/tours.js?v=20261106"></script>')
+    body = body.replace('<script src="/assets/tours.js?v=20261201c"></script>', '<script src="/assets/i18n.js?v=20261201c"></script>\n<script src="/assets/tours.js?v=20261201c"></script>')
     return head + body + "</body>\n</html>\n"
 
 NEWF_HOME = '<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">'
@@ -414,7 +412,7 @@ for _root, _, _files in os.walk(OUT):
             if "consent.js" not in _h:
                 _h = _h.replace("</body>", _tag + "\n</body>", 1)
             if "tours.js" in _h and "quiz.js" not in _h:
-                _h = _h.replace("</body>", '<script src="/assets/quiz.js?v=20261201" defer></script>\n</body>', 1)
+                _h = _h.replace("</body>", '<script src="/assets/quiz.js?v=20261201c" defer></script>\n</body>', 1)
                 open(_p, "w").write(_h)
 
 # ---- seasonal strip on the guides most related to Christmas ----

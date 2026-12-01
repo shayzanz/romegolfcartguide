@@ -25,9 +25,9 @@ desc="The best golf cart tours in Rome for 2026: best private tour, best value, 
 h1="The best golf cart tours in Rome for 2026",
 lead="Our picks by category, based on ratings, number of reviews, what's included and price.",
 img=COLOSSEUM2, img_alt="The Colosseum in Rome",
-answer="The best golf cart tour in Rome overall is a private city highlights tour with hotel pickup (rated 4.9/5 on GetYourGuide). For value, the 1.5-hour Biga Tours express tour from $69 is hard to beat; for families, the VIP tour with Trevi skip-the-line, gelato and supplì (4.8/5 from 858 reviews); and for evenings, the Rome By Night private tour (4.9/5).",
+answer="The best golf cart tour in Rome overall is a private city highlights tour with hotel pickup (rated 4.9/5). For value, the 1.5-hour Biga Tours express tour from $69 is hard to beat; for families, the VIP tour with Trevi skip-the-line, gelato and supplì (4.8/5 from 858 reviews); and for evenings, the Rome By Night private tour (4.9/5).",
 body="""
-<p>Ratings and review counts are as shown on GetYourGuide in October 2026. We check them regularly.</p>
+<p>Ratings and review counts are as shown on the booking pages in October 2026. We check them regularly.</p>
 
 <h2>1. Best overall: Private Guided City Highlights Tour</h2>
 <p>A private cart, an English-speaking guide and pickup included, rated <b>4.9 out of 5 from 250 reviews</b>. It covers the classic sights (Colosseum, Pantheon, Trevi, Piazza Navona) at your pace. The safest choice for a first visit.</p>
@@ -65,7 +65,7 @@ body="""
 tours="best",
 faqs=[
 ("Is a golf buggy tour the same as a golf cart tour?","Yes. \"Golf buggy\" is the British term for the same small electric vehicle. In Rome the tours are identical: an open cart for 4–7 people with a driver-guide."),
-("What is the best golf cart tour in Rome?","For most visitors, a private city highlights tour with hotel pickup. The Private Guided City Highlights Tour by Golf Cart is rated 4.9/5 from 250 reviews on GetYourGuide."),
+("What is the best golf cart tour in Rome?","For most visitors, a private city highlights tour with hotel pickup. The Private Guided City Highlights Tour by Golf Cart is rated 4.9/5 from 250 reviews."),
 ("What's the best golf cart tour in Rome for families?","The VIP golf cart tour with Trevi skip-the-line, gelato and supplì: private, 2–2.5 hours, rated 4.8/5 from 858 reviews."),
 ("What's the cheapest good golf cart tour in Rome?","The Biga Tours Rome Express, about 1.5 hours from $69 per person."),
 ("Is there a good night golf cart tour in Rome?","Yes. The Rome By Night private tour is 2 hours with pickup included and rated 4.9/5 from 161 reviews."),
@@ -658,9 +658,9 @@ desc="Vespa tours in Rome compared: sidecar tours, riding as a passenger with a 
 h1="Vespa tours in Rome",
 lead="Rome from the back of a Vespa, or from a sidecar. Here's how the different formats compare and which ones travellers rate highest.",
 img=TRASTEVERE, img_alt="Street in Trastevere, Rome",
-answer="Most Vespa tours in Rome are 1.5–3 hours with a professional driver: you ride as a passenger or in a sidecar, so no licence is needed. Highly rated options include the 1.5-hour Highlights Vespa Sidecar Tour with Gelato (4.9/5 from 844 reviews on GetYourGuide) and the 3-hour Sidecar Tour with Hotel Transfers & Gelato (5/5 from 268 reviews).",
+answer="Most Vespa tours in Rome are 1.5–3 hours with a professional driver: you ride as a passenger or in a sidecar, so no licence is needed. Highly rated options include the 1.5-hour Highlights Vespa Sidecar Tour with Gelato (4.9/5 from 844 reviews) and the 3-hour Sidecar Tour with Hotel Transfers & Gelato (5/5 from 268 reviews).",
 body=f"""
-<p>Ratings and review counts as shown on GetYourGuide in November 2026.</p>
+<p>Ratings and review counts as shown on the booking pages in November 2026.</p>
 
 <h2>Three ways to do a Vespa tour</h2>
 <ul>
@@ -691,11 +691,11 @@ body=f"""
 <li>Tell the operator your height and weight if you're unsure about fitting in a sidecar.</li>
 </ul>
 """,
-gyg_ids="401080,977450,701881,26098", tours_title="Photos and live ratings",
+gyg_ids="401080,977450,701881,26098", tours_title="Tours worth a look",
 faqs=[
 ("Do I need a licence for a Vespa tour in Rome?","Not if you ride as a passenger or in a sidecar, which is how most tours work. Self-ride tours require a valid licence."),
 ("How long is a Vespa tour in Rome?","Usually 1.5 to 3 hours."),
-("What is the best Vespa tour in Rome?","Among the highest rated on GetYourGuide are the Highlights Vespa Sidecar Tour with Gelato (4.9/5, 844 reviews) and the Sidecar Tour with Hotel Transfers & Gelato (5/5, 268 reviews)."),
+("What is the best Vespa tour in Rome?","Among the highest rated are the Highlights Vespa Sidecar Tour with Gelato (4.9/5, 844 reviews) and the Sidecar Tour with Hotel Transfers & Gelato (5/5, 268 reviews)."),
 ("Vespa or golf cart: which is better?","Vespa for couples who want an adventure; golf cart for families, seniors and anyone who prefers a seat with a roof."),
 ],
 related=["fiat-500-tour-rome","see-rome-without-walking","best-golf-cart-tours-rome","rome-night-golf-cart-tour"],
@@ -709,9 +709,9 @@ desc="Vintage Fiat 500 tours in Rome: with a driver or driving yourself in a con
 h1="Vintage Fiat 500 tours in Rome",
 lead="The little 1960s car that became a symbol of Italy, with a local behind the wheel. Here's how to pick the right tour.",
 img=NAVONA, img_alt="Fountain in Piazza Navona",
-answer="Vintage Fiat 500 tours in Rome usually last 1.5–3 hours with a local driver, and cars take 2–3 guests. The most reviewed is the City Tour in a Retro Fiat 500 with Photo Stops (4.9/5 from 952 reviews on GetYourGuide). If you want to drive yourself, there are convoy tours, which require a valid driving licence.",
+answer="Vintage Fiat 500 tours in Rome usually last 1.5–3 hours with a local driver, and cars take 2–3 guests. The most reviewed is the City Tour in a Retro Fiat 500 with Photo Stops (4.9/5 from 952 reviews). If you want to drive yourself, there are convoy tours, which require a valid driving licence.",
 body=f"""
-<p>Ratings and review counts as shown on GetYourGuide in November 2026.</p>
+<p>Ratings and review counts as shown on the booking pages in November 2026.</p>
 
 <h2>With a driver or behind the wheel?</h2>
 <ul>
@@ -740,12 +740,12 @@ body=f"""
 <li>Older cars have little or no air conditioning, so in summer pick a morning or evening slot.</li>
 </ul>
 """,
-gyg_ids="951294,38619,463578,429799", tours_title="Photos and live ratings",
+gyg_ids="951294,38619,463578,429799", tours_title="Tours worth a look",
 faqs=[
 ("How long is a Fiat 500 tour in Rome?","Usually 1.5 to 3 hours."),
 ("Can I drive the Fiat 500 myself?","Yes, on convoy tours, with a valid driving licence. Most tours have a local driver instead."),
 ("How many people fit in a vintage Fiat 500?","Usually 2–3 guests plus the driver."),
-("What's the most popular Fiat 500 tour in Rome?","The City Tour in a Retro Fiat 500 with Photo Stops is the most reviewed on GetYourGuide, rated 4.9/5 from 952 reviews."),
+("What's the most popular Fiat 500 tour in Rome?","The City Tour in a Retro Fiat 500 with Photo Stops is the most reviewed, rated 4.9/5 from 952 reviews."),
 ],
 related=["vespa-tour-rome","see-rome-without-walking","best-golf-cart-tours-rome","golf-cart-vs-walking-tour-rome"],
 ),
@@ -901,14 +901,14 @@ lead="Biga Tours is one of the best-known golf cart operators in Rome. Here is w
 img="1570054623147-dbccfd1efa98", img_alt="The Pantheon in Rome, near the Biga Tours meeting point",
 answer="Biga Tours runs shared golf cart tours that start from its office by the Pantheon. The Rome Express tour lasts about 1.5 hours and costs from about $71. City Highlights lasts about 2.5 hours and costs from about $104, gelato included. The Catacombs & Appian Way tour lasts about 2.5 hours and costs from about $108, with the catacomb entry included. Carts have 7 seats, with at most 14 people per tour, and headsets are provided. Hotel pickup is not included. If you want pickup or a cart only for your group, a private tour is the better fit.",
 body="""
-<p class="disclose" style="margin-top:0">We're not affiliated with Biga Tours. Details are taken from the tours' booking pages and were checked on 23 November 2026. Prices change with dates and currency, so check the final price when you book. If you book through our links we may earn a commission, at no extra cost to you.</p>
+<p class="disclose" style="margin-top:0">We're not affiliated with Biga Tours. Details are taken from the tours' booking pages and were checked on 23 November 2026. Prices change with dates and currency, so check the final price when you book.</p>
 
 <h2>Biga Tours' golf cart tours at a glance</h2>
 <div class="tablewrap"><table>
 <thead><tr><th>Tour</th><th>Length</th><th>From</th><th>Main stops</th><th>Included</th></tr></thead>
 <tbody>
 <tr><td><b>Rome Express</b></td><td>About 1.5 h</td><td>About $71</td><td>Pantheon, Trevi, Piazza Venezia, Colosseum (outside), Circus Maximus, Mouth of Truth, Piazza Navona</td><td>Guide-driver, headsets</td></tr>
-<tr><td><b>City Highlights</b><br><small>Rated 4.9/5 from 1,565 reviews on Viator</small></td><td>About 2.5 h</td><td>About $104</td><td>Pantheon, Trevi, Spanish Steps, Piazza del Popolo, Piazza Navona, Piazza Venezia, Colosseum (outside)</td><td>Guide-driver, headsets, one gelato and water</td></tr>
+<tr><td><b>City Highlights</b><br><small>Rated 4.9/5 from 1,565 reviews</small></td><td>About 2.5 h</td><td>About $104</td><td>Pantheon, Trevi, Spanish Steps, Piazza del Popolo, Piazza Navona, Piazza Venezia, Colosseum (outside)</td><td>Guide-driver, headsets, one gelato and water</td></tr>
 <tr><td><b>Catacombs &amp; Appian Way</b></td><td>About 2.5 h</td><td>About $108</td><td>Circus Maximus, Baths of Caracalla, Appian Way, a catacomb visit (30–35 min), Aurelian Walls, Pyramid of Cestius</td><td>Guide-driver, headsets, catacomb ticket and guided visit, water</td></tr>
 </tbody>
 </table></div>
@@ -934,7 +934,7 @@ body="""
 </ul>
 
 <h2>Book a Biga Tours golf cart tour</h2>
-<p>Two of the tours are on Viator, with free cancellation. City Highlights is rated 4.9 out of 5 from 1,565 reviews there (checked on 23 November 2026).</p>
+<p>Two of the tours can be booked online with free cancellation. City Highlights is rated 4.9 out of 5 from 1,565 reviews (checked on 23 November 2026).</p>
 <p style="display:flex;gap:10px;flex-wrap:wrap">""" + VI("tours/Rome/Golf-Cart-Driving-Tour-Rome-Express/d511-387632P6", "biga-express", "Rome Express (1.5 h): see dates") + VI("tours/Rome/Golf-Cart-Small-Group-Guided-Tour-Rome-City-Highlights/d511-387632P2", "biga-highlights", "City Highlights (2.5 h): see dates", "btn btn-line") + """</p>
 <p>For the Appian Way and catacombs, compare Biga's tour with the private options in our <a href="/catacombs-appian-way-golf-cart-tour/">Appian Way and catacombs guide</a>.</p>
 """,

@@ -6,7 +6,7 @@ LANG = dict(
   home_desc="Golfcart-Touren in Rom im Vergleich: privat oder in der Gruppe, Hotelabholung, Nachttouren, mit Gelato und für Kreuzfahrtgäste. Ab ca. 69 $ pro Person.",
   home_h1="Rom im Golfcart",
   home_lead="Kolosseum, Trevi-Brunnen und Pantheon an einem Vormittag, ohne kilometerweit zu laufen. Wir vergleichen die besten Touren, damit du in einer Minute die richtige buchst.",
-  home_points=["Kostenlose Stornierung bei den meisten Touren","Sicher buchen bei GetYourGuide oder Viator","Echte Beratung per WhatsApp"],
+  home_points=["Kostenlose Stornierung bei den meisten Touren","Hotelabholung bei vielen Touren","Echte Beratung per WhatsApp"],
   tours_h="Golfcart-Touren in Rom",
   tours_intro="Alle Touren nutzen ein Elektro-Golfcart mit ortskundigem Fahrer-Guide. Die Preise sind die niedrigsten veröffentlichten Preise (in USD) und können je nach Datum und Gruppe variieren.",
   guides_h="Ratgeber für die richtige Wahl",
@@ -20,7 +20,7 @@ LANG = dict(
   aside_p="Schick uns Reisedaten, Personenzahl und Lage deines Hotels. Wir antworten per WhatsApp mit den 2–3 passendsten Touren.",
   aside_wa="Per WhatsApp schreiben", aside_all="Alle Touren ansehen",
   wa_msg="Hallo! Ich brauche Hilfe bei der Wahl einer Golfcart-Tour in Rom. Datum: … Personen: …",
-  disclose="Wenn du über unsere Links buchst, erhalten wir eine kleine Provision, ohne Mehrkosten für dich. Buchung, Zahlung und Kundenservice laufen über GetYourGuide oder Viator. Die Fotos zeigen die Orte der Tour, nicht die Carts der einzelnen Anbieter.",
+  disclose="Die Fotos zeigen die Orte der Tour, nicht die Carts der einzelnen Anbieter.",
   footer_about="Ein unabhängiger Ratgeber für Golfcart-Touren in Rom. Wir sind kein Reiseveranstalter: Die Touren werden von lokalen Anbietern durchgeführt und über die jeweils genannte Plattform gebucht.",
   footer_note="Preise und Details können sich ändern. Prüfe vor dem Bezahlen immer Endpreis, Leistungen und Stornobedingungen. Fotos: Unsplash.",
   footer_guides="Ratgeber", footer_info="Info", footer_privacy="Datenschutz (Englisch)", footer_contact="Kontakt per WhatsApp",
@@ -43,9 +43,9 @@ desc="Die besten Golfcart-Touren in Rom 2026: beste private Tour, für Familien,
 h1="Die besten Golfcart-Touren in Rom 2026",
 lead="Unsere Auswahl nach Kategorie, basierend auf Bewertungen, Anzahl der Rezensionen, Leistungen und Preis.",
 img=COLOSSEUM2, img_alt="Das Kolosseum in Rom",
-answer="Die beste Golfcart-Tour in Rom ist für die meisten eine private Highlights-Tour mit Hotelabholung (4,9/5 bei GetYourGuide). Am günstigsten ist die 1,5-stündige Express-Tour von Biga Tours ab 69 $; für Familien die VIP-Tour mit bevorzugtem Zugang zum Trevi-Brunnen, Gelato und Supplì (4,8/5 bei 858 Bewertungen); und abends die private Tour „Rom bei Nacht“ (4,9/5).",
+answer="Die beste Golfcart-Tour in Rom ist für die meisten eine private Highlights-Tour mit Hotelabholung (4,9/5). Am günstigsten ist die 1,5-stündige Express-Tour von Biga Tours ab 69 $; für Familien die VIP-Tour mit bevorzugtem Zugang zum Trevi-Brunnen, Gelato und Supplì (4,8/5 bei 858 Bewertungen); und abends die private Tour „Rom bei Nacht“ (4,9/5).",
 body="""
-<p>Bewertungen und Anzahl der Rezensionen laut GetYourGuide, Stand November 2026.</p>
+<p>Bewertungen und Anzahl der Rezensionen laut den Buchungsseiten, Stand November 2026.</p>
 <h2>1. Insgesamt am besten: private geführte Highlights-Tour</h2>
 <p>Privates Cart, englischsprachiger Guide und Abholung inklusive, bewertet mit <b>4,9 von 5 bei 250 Bewertungen</b>. Kolosseum, Pantheon, Trevi-Brunnen und Piazza Navona in deinem Tempo. Die sicherste Wahl für den ersten Besuch.</p>
 <h2>2. Am besten für Familien: VIP-Golfcart mit Trevi, Gelato &amp; Supplì</h2>
@@ -65,7 +65,7 @@ body="""
 """,
 tours="best",
 faqs=[
-("Welche ist die beste Golfcart-Tour in Rom?","Für die meisten eine private Highlights-Tour mit Hotelabholung. Die private geführte Highlights-Tour hat 4,9/5 bei 250 Bewertungen auf GetYourGuide."),
+("Welche ist die beste Golfcart-Tour in Rom?","Für die meisten eine private Highlights-Tour mit Hotelabholung. Die private geführte Highlights-Tour hat 4,9/5 bei 250 Bewertungen."),
 ("Welche Tour ist am besten mit Kindern?","Die VIP-Tour mit bevorzugtem Zugang zum Trevi-Brunnen, Gelato und Supplì: privat, 2–2,5 Stunden, 4,8/5 bei 858 Bewertungen."),
 ("Welche ist am günstigsten?","Die 1,5-stündige Express-Tour von Biga Tours ab 69 $ pro Person."),
 ],
@@ -357,9 +357,9 @@ desc="Vespa-Touren in Rom im Vergleich: Beiwagen, als Sozius mit Fahrer, bei Nac
 h1="Vespa-Touren in Rom",
 lead="Rom vom Rücksitz einer Vespa oder aus dem Beiwagen. So unterscheiden sich die Formate, und diese Touren bewerten Reisende am besten.",
 img=TRASTEVERE, img_alt="Eine Gasse in Trastevere, Rom",
-answer="Die meisten Vespa-Touren in Rom dauern 1,5 bis 3 Stunden mit einem professionellen Fahrer: Du fährst als Sozius oder im Beiwagen mit, ein Führerschein ist also nicht nötig. Besonders gut bewertet sind die 1,5-stündige Beiwagen-Tour mit Eis (4,9/5 bei 844 Bewertungen auf GetYourGuide) und die 3-stündige Tour mit Hotelabholung (5/5 bei 268 Bewertungen).",
+answer="Die meisten Vespa-Touren in Rom dauern 1,5 bis 3 Stunden mit einem professionellen Fahrer: Du fährst als Sozius oder im Beiwagen mit, ein Führerschein ist also nicht nötig. Besonders gut bewertet sind die 1,5-stündige Beiwagen-Tour mit Eis (4,9/5 bei 844 Bewertungen) und die 3-stündige Tour mit Hotelabholung (5/5 bei 268 Bewertungen).",
 body="""
-<p>Bewertungen und Anzahl laut GetYourGuide im November 2026.</p>
+<p>Bewertungen und Anzahl laut den Buchungsseiten im November 2026.</p>
 
 <h2>Drei Arten, Rom mit der Vespa zu erleben</h2>
 <ul>
@@ -385,7 +385,7 @@ tours="best", gyg_ids="401080,977450,701881,26098",
 faqs=[
 ("Brauche ich einen Führerschein für eine Vespa-Tour in Rom?","Nein, wenn du als Sozius oder im Beiwagen mitfährst, so wie bei den meisten Touren. Nur bei Touren, bei denen du selbst fährst, brauchst du einen gültigen Führerschein."),
 ("Wie lange dauert eine Vespa-Tour in Rom?","Meist 1,5 bis 3 Stunden."),
-("Welche ist die beste Vespa-Tour in Rom?","Zu den am besten bewerteten auf GetYourGuide gehören die Beiwagen-Tour mit Eis (4,9/5, 844 Bewertungen) und die Beiwagen-Tour mit Hotelabholung (5/5, 268 Bewertungen)."),
+("Welche ist die beste Vespa-Tour in Rom?","Zu den am besten bewerteten gehören die Beiwagen-Tour mit Eis (4,9/5, 844 Bewertungen) und die Beiwagen-Tour mit Hotelabholung (5/5, 268 Bewertungen)."),
 ("Vespa oder Golfcart?","Vespa für Paare, die Abenteuer wollen; Golfcart für Familien, Senioren und alle, die lieber unter einem Dach sitzen."),
 ],
 related=["rom-ohne-laufen","beste-golfcart-touren-rom","rom-bei-nacht-golfcart","golfcart-tour-rom-preise"],

@@ -3,7 +3,7 @@ import html, json, os, re
 import pages_es, pages_de
 
 LANGS = [pages_es, pages_de]
-V = "20261106"
+V = "20261201c"
 LASTMOD = {}
 _M = {"es": ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],
       "de": ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"]}
@@ -115,7 +115,7 @@ def guide(p, L, mod, ctx):
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <h2>{L['fits_h']}</h2>
-    {('<div data-gyg-ids="' + p['gyg_ids'] + '" data-gyg-title="" data-gyg-note=""></div>') if p.get('gyg_ids') else ('<div class="tourlist-wrap" data-tours="' + p['tours'] + '"></div>')}
+    {__import__('extra_tours').cards(p['gyg_ids'], c) if p.get('gyg_ids') else ('<div class="tourlist-wrap" data-tours="' + p['tours'] + '"></div>')}
     <p class="disclose">{html.escape(L['disclose'])}</p>
   </div>
 </section>

@@ -5,7 +5,6 @@ window.RGCG_I18N = {
       private:'Carrito privado', group:'Grupo reducido compartido', both:'Privado o compartido',
       pickup:'Recogida en el hotel', meeting:'Punto de encuentro', from:'desde', pp:'por persona', price:'precio',
       livePrice:'Ver precio de hoy', book:'Ver fechas y reservar', on:'en', ask:'Preguntar por WhatsApp',
-      widgetTitle:'Fotos y valoraciones en directo de GetYourGuide', widgetNote:'Carritos reales y valoraciones actuales, actualizadas automáticamente por GetYourGuide.',
       empty:'Ningún tour cumple todos los filtros. Quita alguno o escríbenos por WhatsApp.',
       langs:{English:'Inglés',Italian:'Italiano',Spanish:'Español',German:'Alemán',French:'Francés'}
     },
@@ -25,7 +24,7 @@ window.RGCG_I18N = {
       'gyg-vip-trevi':{name:'Carrito VIP con acceso preferente a la Fontana di Trevi, helado y supplì', dur:'2–2,5 h', text:'Carrito privado con acceso preferente a la zona de la Fontana di Trevi, más un helado y un supplì, la croqueta de arroz romana. Uno de los tours con más reseñas.', incl:['Acceso preferente a Trevi','Helado y supplì','Carrito privado']},
       'gyg-private-highlights':{name:'Tour privado guiado por lo más destacado en carrito de golf', dur:'2–3 h', text:'Tour privado con guía de habla inglesa y recogida incluida. Muy bien valorado y una gran opción para la primera visita.', incl:['Recogida incluida','Carrito privado','Guía en directo']},
       'gyg-trevi-group':{name:'Roma en carrito de golf: Trevi, helado y supplì', dur:'2–2,5 h', text:'La versión compartida del tour de Trevi: acceso preferente a la fuente, helado y supplì, a un precio menor que el privado.', incl:['Grupo reducido','Acceso preferente a Trevi','Helado y supplì']},
-      'gyg-private-local':{name:'Tour privado en carrito de golf: lo mejor de la ciudad', dur:'2–3 h', text:'Tour privado con guía local en inglés o italiano y recogida incluida. Valorado con 4,9 sobre 5 por 209 viajeros en GetYourGuide.', incl:['Recogida incluida','Inglés o italiano','Carrito privado']},
+      'gyg-private-local':{name:'Tour privado en carrito de golf: lo mejor de la ciudad', dur:'2–3 h', text:'Tour privado con guía local en inglés o italiano y recogida incluida. Valorado con 4,9 sobre 5 por 209 viajeros.', incl:['Recogida incluida','Inglés o italiano','Carrito privado']},
       'gyg-express':{name:'Tour exprés en carrito de golf por lo más destacado', dur:'1–1,5 h', text:'Un recorrido privado y corto por lo imprescindible, con guía en inglés o italiano. Recogida disponible. Valorado con 4,6 sobre 5 en 506 reseñas.', incl:['Tour corto','Recogida disponible','Guía en directo']},
       'gyg-night':{name:'Roma de noche en carrito de golf', dur:'2 h', text:'Dos horas por la Roma iluminada, en privado y con recogida incluida. Guías en inglés, italiano, español o alemán. Valorado con 4,9 sobre 5 en 161 reseñas.', incl:['Nocturno','Recogida incluida','4 idiomas']},
       'gyg-aperitivo':{name:'Tour al atardecer en carrito de golf con aperitivo', dur:'3 h', text:'Del atardecer a la noche, terminando con un aperitivo italiano. Grupo reducido o privado. Valorado con 4,8 sobre 5 en 389 reseñas.', incl:['Al atardecer','Bebidas y aperitivo','Grupo reducido o privado']},
@@ -40,7 +39,6 @@ window.RGCG_I18N = {
       private:'Privates Golfcart', group:'Kleine Gruppe', both:'Privat oder Gruppe',
       pickup:'Abholung vom Hotel', meeting:'Treffpunkt', from:'ab', pp:'pro Person', price:'Preis',
       livePrice:'Aktuellen Preis ansehen', book:'Termine ansehen & buchen', on:'bei', ask:'Per WhatsApp fragen',
-      widgetTitle:'Fotos und aktuelle Bewertungen von GetYourGuide', widgetNote:'Echte Golfcarts und aktuelle Bewertungen, automatisch aktualisiert von GetYourGuide.',
       empty:'Keine Tour passt zu allen Filtern. Entferne einen Filter oder schreib uns per WhatsApp.',
       langs:{English:'Englisch',Italian:'Italienisch',Spanish:'Spanisch',German:'Deutsch',French:'Französisch'}
     },
@@ -60,7 +58,7 @@ window.RGCG_I18N = {
       'gyg-vip-trevi':{name:'VIP-Golfcart mit bevorzugtem Zugang zum Trevi-Brunnen, Gelato & Supplì', dur:'2–2,5 Std.', text:'Privates Cart mit bevorzugtem Zugang zum Bereich des Trevi-Brunnens, dazu Gelato und Supplì, die römischen Reisbällchen. Eine der meistbewerteten Golfcart-Touren.', incl:['Trevi ohne Anstehen','Gelato & Supplì','Privates Cart']},
       'gyg-private-highlights':{name:'Private geführte Highlights-Tour im Golfcart', dur:'2–3 Std.', text:'Private Tour mit englischsprachigem Guide und Abholung inklusive. Sehr gut bewertet und eine sichere Wahl für den ersten Rom-Besuch.', incl:['Abholung inklusive','Privates Cart','Live-Guide']},
       'gyg-trevi-group':{name:'Rom im Golfcart: Trevi, Gelato & Supplì', dur:'2–2,5 Std.', text:'Die Gruppenvariante der Trevi-Tour: bevorzugter Zugang zum Brunnen, Gelato und Supplì, günstiger als privat.', incl:['Kleine Gruppe','Trevi ohne Anstehen','Gelato & Supplì']},
-      'gyg-private-local':{name:'Private Golfcart-Tour: Highlights der Stadt', dur:'2–3 Std.', text:'Private Tour mit lokalem Guide auf Englisch oder Italienisch und Abholung inklusive. Mit 4,9 von 5 bewertet von 209 Reisenden auf GetYourGuide.', incl:['Abholung inklusive','Englisch oder Italienisch','Privates Cart']},
+      'gyg-private-local':{name:'Private Golfcart-Tour: Highlights der Stadt', dur:'2–3 Std.', text:'Private Tour mit lokalem Guide auf Englisch oder Italienisch und Abholung inklusive. Mit 4,9 von 5 bewertet von 209 Reisenden.', incl:['Abholung inklusive','Englisch oder Italienisch','Privates Cart']},
       'gyg-express':{name:'Golfcart-Tour: Express-Highlights von Rom', dur:'1–1,5 Std.', text:'Eine kurze private Runde zu den wichtigsten Sehenswürdigkeiten mit Live-Guide auf Englisch oder Italienisch. Abholung möglich. 4,6 von 5 bei 506 Bewertungen.', incl:['Kurze Tour','Abholung möglich','Live-Guide']},
       'gyg-night':{name:'Rom bei Nacht im Golfcart', dur:'2 Std.', text:'Zwei Stunden durch das beleuchtete Rom, privat und mit Abholung. Guides sprechen Englisch, Italienisch, Spanisch oder Deutsch. 4,9 von 5 bei 161 Bewertungen.', incl:['Nachttour','Abholung inklusive','Auch auf Deutsch']},
       'gyg-aperitivo':{name:'Abendliche Golfcart-Tour mit Aperitivo', dur:'3 Std.', text:'Vom Sonnenuntergang in den Abend, mit einem italienischen Aperitivo zum Abschluss. Kleine Gruppe oder privat. 4,8 von 5 bei 389 Bewertungen.', incl:['Abends','Getränke & Aperitivo','Gruppe oder privat']},
