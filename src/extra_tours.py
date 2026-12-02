@@ -12,6 +12,16 @@ EXTRA = {
     "463578": ("Vintage Fiat 500 Cabriolet Small-Group City Tour", 2, None, "4.9", "180"),
     "429799": ("Vintage Fiat 500 Guided City Tour", 3, None, "5.0", "13"),
 }
+NAMES = {
+    "es": {"401080":"Tour en sidecar por lo más destacado, con helado","977450":"Paseo panorámico en sidecar de 90 minutos",
+           "701881":"Tour en sidecar con recogida en el hotel y helado","26098":"Roma de noche en Vespa con conductor",
+           "951294":"Tour en Fiat 500 clásico con paradas para fotos","38619":"Conduce tú un Fiat 500 clásico (2 horas)",
+           "463578":"Fiat 500 descapotable en grupo reducido","429799":"Tour guiado en Fiat 500 clásico"},
+    "de": {"401080":"Highlights-Tour im Vespa-Beiwagen mit Eis","977450":"90-Minuten-Panoramafahrt im Beiwagen",
+           "701881":"Beiwagen-Tour mit Hotelabholung und Eis","26098":"Rom bei Nacht auf der Vespa mit Fahrer",
+           "951294":"Stadttour im Oldtimer-Fiat 500 mit Fotostopps","38619":"Selbst fahren: 2 Stunden im Oldtimer-Fiat 500",
+           "463578":"Fiat 500 Cabrio in kleiner Gruppe","429799":"Geführte Stadttour im Oldtimer-Fiat 500"},
+}
 L = {
     "en": dict(loc="", h="h", rev="reviews", btn="See dates & prices", dec="."),
     "es": dict(loc="es-es/", h="h", rev="reseñas", btn="Ver fechas y precios", dec=","),
@@ -24,6 +34,7 @@ def cards(ids, lang="en", camp=""):
     out = []
     for i in ids.split(","):
         name, a, b, r, n = EXTRA[i]
+        name = NAMES.get(lang, {}).get(i, name)
         dur = num(a) + ("–" + num(b) if b else "") + " " + t["h"]
         href = f"https://www.getyourguide.com/{t['loc']}-t{i}/?partner_id=EQTZMZ9&utm_medium=online_publisher&cmp=rgcg-{camp}{i}"
         out.append(f'<a class="xcard" href="{href}" target="_blank" rel="sponsored nofollow noopener" data-src="list">'

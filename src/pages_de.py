@@ -43,30 +43,30 @@ desc="Die besten Golfcart-Touren in Rom 2026: beste private Tour, für Familien,
 h1="Die besten Golfcart-Touren in Rom 2026",
 lead="Unsere Auswahl nach Kategorie, basierend auf Bewertungen, Anzahl der Rezensionen, Leistungen und Preis.",
 img=COLOSSEUM2, img_alt="Das Kolosseum in Rom",
-answer="Die beste Golfcart-Tour in Rom ist für die meisten eine private Highlights-Tour mit Hotelabholung (4,9/5). Am günstigsten ist die 1,5-stündige Express-Tour von Biga Tours ab 69 $; für Familien die VIP-Tour mit bevorzugtem Zugang zum Trevi-Brunnen, Gelato und Supplì (4,8/5 bei 858 Bewertungen); und abends die private Tour „Rom bei Nacht“ (4,9/5).",
+answer="Die beste Golfcart-Tour in Rom ist für die meisten eine private Highlights-Tour mit Hotelabholung (4,9/5). Am günstigsten ist die 1,5-stündige Express-Tour von Biga Tours ab 69 $; für Familien die VIP-Tour mit bevorzugtem Zugang zum Trevi-Brunnen, Gelato und Supplì (4,8/5 bei 869 Bewertungen); und abends die private Tour „Rom bei Nacht“ (4,9/5).",
 body="""
 <p>Bewertungen und Anzahl der Rezensionen laut den Buchungsseiten, Stand November 2026.</p>
 <h2>1. Insgesamt am besten: private geführte Highlights-Tour</h2>
-<p>Privates Cart, englischsprachiger Guide und Abholung inklusive, bewertet mit <b>4,9 von 5 bei 250 Bewertungen</b>. Kolosseum, Pantheon, Trevi-Brunnen und Piazza Navona in deinem Tempo. Die sicherste Wahl für den ersten Besuch.</p>
+<p>Privates Cart, englischsprachiger Guide und Abholung inklusive, bewertet mit <b>4,9 von 5 bei 254 Bewertungen</b>. Kolosseum, Pantheon, Trevi-Brunnen und Piazza Navona in deinem Tempo. Die sicherste Wahl für den ersten Besuch.</p>
 <h2>2. Am besten für Familien: VIP-Golfcart mit Trevi, Gelato &amp; Supplì</h2>
-<p>Die Tour mit den meisten Bewertungen in unserer Liste: <b>4,8 von 5 bei 858 Bewertungen</b>. Kinder lieben Gelato und Supplì (römische Reisbällchen), und der bevorzugte Zugang zum Trevi-Brunnen spart Zeit. Privat, 2–2,5 Stunden.</p>
+<p>Die Tour mit den meisten Bewertungen in unserer Liste: <b>4,8 von 5 bei 869 Bewertungen</b>. Kinder lieben Gelato und Supplì (römische Reisbällchen), und der bevorzugte Zugang zum Trevi-Brunnen spart Zeit. Privat, 2–2,5 Stunden.</p>
 <h2>3. Beste Gruppentour: Trevi, Gelato &amp; Supplì</h2>
-<p>Die Gruppenvariante der Tour oben, <b>4,9 von 5 bei 297 Bewertungen</b>: dieselben Stopps zu einem niedrigeren Preis.</p>
+<p>Die Gruppenvariante der Tour oben, <b>4,9 von 5 bei 298 Bewertungen</b>: dieselben Stopps zu einem niedrigeren Preis.</p>
 <h2>4. Am besten für große Gruppen und eigene Route: Rolling Rome</h2>
 <p>Einer der erfahrensten Golfcart-Anbieter der Stadt. Du wählst die Stopps, wirst im Zentrum vom Hotel abgeholt, und für Gruppen bis 14 Personen gibt es zwei Carts.</p>
 <h2>5. Am günstigsten: Biga Tours Express</h2>
 <p>Ab <b>69 $ pro Person</b> für 1,5 Stunden: der günstigste Weg zu den Highlights im Golfcart. Kleine Gruppen (max. 7 pro Cart), kostenlose Kindersitze für 2–12 Jahre.</p>
 <h2>6. Beste Nachttour: Rom bei Nacht im Golfcart</h2>
-<p>Zwei Stunden durch das beleuchtete Rom, privat mit Abholung, <b>4,9 von 5 bei 161 Bewertungen</b>. Guides sprechen auch Deutsch.</p>
+<p>Zwei Stunden durch das beleuchtete Rom, privat mit Abholung, <b>4,9 von 5 bei 162 Bewertungen</b>. Guides sprechen auch Deutsch.</p>
 <h2>7. Am besten mit Aperitivo: Abendtour</h2>
-<p>Drei Stunden vom Sonnenuntergang in den Abend, mit italienischem Aperitivo zum Abschluss, <b>4,8 von 5 bei 389 Bewertungen</b>.</p>
+<p>Drei Stunden vom Sonnenuntergang in den Abend, mit italienischem Aperitivo zum Abschluss, <b>4,8 von 5 bei 391 Bewertungen</b>.</p>
 <h2>8. Am besten außerhalb des Zentrums: Via Appia, Katakomben und Aquädukte</h2>
 <p>Vier Stunden in einer Gruppe von maximal 5 Personen über die antike Via Appia, mit Katakomben-Besuch und den römischen Aquädukten, <b>4,8 von 5</b>.</p>
 """,
 tours="best",
 faqs=[
-("Welche ist die beste Golfcart-Tour in Rom?","Für die meisten eine private Highlights-Tour mit Hotelabholung. Die private geführte Highlights-Tour hat 4,9/5 bei 250 Bewertungen."),
-("Welche Tour ist am besten mit Kindern?","Die VIP-Tour mit bevorzugtem Zugang zum Trevi-Brunnen, Gelato und Supplì: privat, 2–2,5 Stunden, 4,8/5 bei 858 Bewertungen."),
+("Welche ist die beste Golfcart-Tour in Rom?","Für die meisten eine private Highlights-Tour mit Hotelabholung. Die private geführte Highlights-Tour hat 4,9/5 bei 254 Bewertungen."),
+("Welche Tour ist am besten mit Kindern?","Die VIP-Tour mit bevorzugtem Zugang zum Trevi-Brunnen, Gelato und Supplì: privat, 2–2,5 Stunden, 4,8/5 bei 869 Bewertungen."),
 ("Welche ist am günstigsten?","Die 1,5-stündige Express-Tour von Biga Tours ab 69 $ pro Person."),
 ],
 related=["private-golfcart-tour-rom","golfcart-tour-rom-preise","rom-bei-nacht-golfcart","rom-golfcart-tour-mit-kindern"],
@@ -389,5 +389,45 @@ faqs=[
 ("Vespa oder Golfcart?","Vespa für Paare, die Abenteuer wollen; Golfcart für Familien, Senioren und alle, die lieber unter einem Dach sitzen."),
 ],
 related=["rom-ohne-laufen","beste-golfcart-touren-rom","rom-bei-nacht-golfcart","golfcart-tour-rom-preise"],
+),
+]
+
+PAGES += [
+dict(
+slug="fiat-500-tour-rom", en="fiat-500-tour-rome", nav="Fiat-500-Touren",
+modified="2026-12-02",
+title="Fiat-500-Oldtimer-Tour in Rom: Optionen, Dauer und Tipps (2026)",
+desc="Touren im Oldtimer-Fiat 500 durch Rom: mit Fahrer oder selbst im Konvoi, mit Fotostopps oder im Cabrio. Bewertungen, Dauer und wie du die passende Tour findest.",
+h1="Touren im Oldtimer-Fiat 500 durch Rom",
+lead="Der kleine Wagen aus den 60ern, der zum Symbol Italiens wurde, mit einem Römer am Steuer. So findest du die passende Tour.",
+img=NAVONA, img_alt="Brunnen auf der Piazza Navona in Rom",
+answer="Touren im Oldtimer-Fiat 500 dauern in Rom 1,5 bis 3 Stunden, pro Auto fahren 2 bis 3 Gäste mit. Meist fährt ein Guide aus Rom; bei Konvoi-Touren fährst du selbst und brauchst einen gültigen Führerschein. Die meisten Bewertungen hat die Tour mit Fotostopps (4,9/5 bei 982 Bewertungen).",
+body="""
+<p>Bewertungen und Anzahl laut den Buchungsseiten am 1. Dezember 2026.</p>
+
+<h2>Mit Fahrer oder selbst fahren?</h2>
+<ul>
+<li><b>Mit Fahrer (die meisten Touren):</b> Ein Römer fährt und erzählt. Du genießt die Fahrt und die Fotos.</li>
+<li><b>Im Konvoi selbst fahren:</b> Du fährst einen Oldtimer-Fiat 500 hinter dem Auto des Guides. Macht Spaß, aber mit Schaltgetriebe und im römischen Verkehr. Ein gültiger Führerschein ist Pflicht; mit einem Führerschein von außerhalb der EU prüfe, ob du einen internationalen Führerschein brauchst.</li>
+</ul>
+
+<h2>Fiat 500 oder Golfcart?</h2>
+<p>Der Fiat 500 ist die kultigere, fotogenere Wahl für Paare. Ein <a href="/de/beste-golfcart-touren-rom/">Golfcart</a> fasst mehr Leute (meist 5–7), ist leichter zum Ein- und Aussteigen und hat oft Hotelabholung.</p>
+
+<h2>Tipps</h2>
+<ul>
+<li>Die Autos sind klein: wenig Gepäck mitnehmen und Bescheid geben, wenn jemand sehr groß ist.</li>
+<li>Fototouren sind für Heiratsanträge und Jahrestage beliebt: ein paar Tage vorher buchen.</li>
+<li>Oldtimer haben wenig oder keine Klimaanlage. Im Sommer lieber morgens oder abends.</li>
+</ul>
+""",
+tours="best", gyg_ids="951294,38619,463578,429799",
+faqs=[
+("Wie lange dauert eine Fiat-500-Tour in Rom?","Meist 1,5 bis 3 Stunden."),
+("Kann ich den Fiat 500 selbst fahren?","Ja, bei Konvoi-Touren mit gültigem Führerschein. Bei den meisten Touren fährt ein Guide aus Rom."),
+("Wie viele Personen passen in einen Oldtimer-Fiat 500?","Meist 2 bis 3 Gäste plus Fahrer."),
+("Welche Fiat-500-Tour ist am beliebtesten?","Die Stadttour im Oldtimer-Fiat 500 mit Fotostopps, 4,9/5 bei 982 Bewertungen (1. Dezember 2026)."),
+],
+related=["vespa-tour-rom","rom-ohne-laufen","beste-golfcart-touren-rom","golfcart-tour-rom-preise"],
 ),
 ]

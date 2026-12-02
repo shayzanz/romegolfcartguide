@@ -2,6 +2,38 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-02: GO #7, best con "golf buggy", rating aggiornati, Fiat 500 ES/DE
+**Dati visti:**
+- Chiave Viator API: ancora 401 "Invalid API Key" dopo circa 22 h.
+- Search Console, 7 giorni per query e pagina:
+  - best: "golf buggy tour rome" pos. 13; "golf cart tours in rome" pos. 11; "golf cart tours rome" pos. 19.
+  - "fiat tours rome" pos. 19.7 sulla pagina Fiat EN.
+  - notte: "rome golf cart tour at night" pos. 12.
+  - Biga: "biga tours" pos. 8.4 (13 impressioni).
+- GA4: dati fermi al 30/11 (ritardo): 6 `affiliate_click` (5 dalla pagina private).
+
+**Fatto:**
+1. **/best-golf-cart-tours-rome/**:
+   - title "The 8 Best Golf Cart (Golf Buggy) Tours in Rome, Ranked for 2026";
+   - nuova sezione "Golf cart, golf buggy or electric cart", con link alla guida regole e alla Fiat 500;
+   - `modified` 2026-12-02.
+2. **Rating GYG ricontrollati oggi** (dati del widget) e aggiornati su EN, ES, DE e tours.js/i18n.js:
+   - VIP Trevi 869, Private Highlights 254, Trevi group 298, Night 162, Aperitivo 391;
+   - Fiat 500 EN: 982 e 244.
+3. **Nuove pagine Fiat 500:** /es/tour-fiat-500-roma/ e /de/fiat-500-tour-rom/, con hreflang verso /fiat-500-tour-rome/. Card con nomi tradotti (`extra_tours.NAMES`).
+
+**URL toccati:**
+- /best-golf-cart-tours-rome/ (+ ES/DE best: solo i numeri dei rating);
+- /fiat-500-tour-rome/ (solo i numeri);
+- /es/tour-fiat-500-roma/ (nuova);
+- /de/fiat-500-tour-rom/ (nuova).
+
+**Prossimo GO:**
+- guida notte (dal 3/12);
+- chiave Viator: se ancora 401 dopo 48 h, Shay rigenera la chiave su Viator;
+- posizione best per "golf buggy" e CTR;
+- foto dei cart di Shay.
+
 ## 2026-12-01: GO #6, guida sulle regole dei golf cart e pagina "private"
 **Dati visti (Search Console, ultimi 7 giorni; GA4):**
 - Impressioni in crescita: da circa 25 al giorno a inizio novembre a 60–70 al giorno a fine mese, posizione media circa 15.

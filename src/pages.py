@@ -18,25 +18,25 @@ CRUISE = "1598275452245-bd4ee1a97694"
 PAGES = [
 dict(
 slug="best-golf-cart-tours-rome",
-modified="2026-11-20",
+modified="2026-12-02",
 nav="Best tours 2026",
-title="The 8 Best Golf Cart Tours in Rome (2026), Ranked by Category",
+title="The 8 Best Golf Cart (Golf Buggy) Tours in Rome, Ranked for 2026",
 desc="The best golf cart tours in Rome for 2026: best private tour, best value, best for families, best night tour, best catacombs tour and more, with ratings and prices.",
 h1="The best golf cart tours in Rome for 2026",
 lead="Our picks by category, based on ratings, number of reviews, what's included and price.",
 img=COLOSSEUM2, img_alt="The Colosseum in Rome",
-answer="The best golf cart tour in Rome overall is a private city highlights tour with hotel pickup (rated 4.9/5). For value, the 1.5-hour Biga Tours express tour from $69 is hard to beat; for families, the VIP tour with Trevi skip-the-line, gelato and supplì (4.8/5 from 858 reviews); and for evenings, the Rome By Night private tour (4.9/5).",
+answer="The best golf cart tour in Rome overall is a private city highlights tour with hotel pickup (rated 4.9/5). For value, the 1.5-hour Biga Tours express tour from $69 is hard to beat; for families, the VIP tour with Trevi skip-the-line, gelato and supplì (4.8/5 from 869 reviews); and for evenings, the Rome By Night private tour (4.9/5).",
 body="""
-<p>Ratings and review counts are as shown on the booking pages in October 2026. We check them regularly.</p>
+<p>Ratings and review counts as shown on the booking pages on 2 December 2026. We check them regularly.</p>
 
 <h2>1. Best overall: Private Guided City Highlights Tour</h2>
-<p>A private cart, an English-speaking guide and pickup included, rated <b>4.9 out of 5 from 250 reviews</b>. It covers the classic sights (Colosseum, Pantheon, Trevi, Piazza Navona) at your pace. The safest choice for a first visit.</p>
+<p>A private cart, an English-speaking guide and pickup included, rated <b>4.9 out of 5 from 254 reviews</b>. It covers the classic sights (Colosseum, Pantheon, Trevi, Piazza Navona) at your pace. The safest choice for a first visit.</p>
 
 <h2>2. Best for families: VIP Golf Cart with Trevi Skip-the-Line, Gelato &amp; Supplì</h2>
-<p>The most reviewed tour in our list, <b>4.8 out of 5 from 858 reviews</b>. Kids love the gelato and the supplì (Rome's fried rice ball), and skip-the-line access at the Trevi Fountain saves time in the busiest spot of the day. Private, 2–2.5 hours.</p>
+<p>The most reviewed tour in our list, <b>4.8 out of 5 from 869 reviews</b>. Kids love the gelato and the supplì (Rome's fried rice ball), and skip-the-line access at the Trevi Fountain saves time in the busiest spot of the day. Private, 2–2.5 hours.</p>
 
 <h2>3. Best small-group tour: Trevi Access, Gelato &amp; Supplì</h2>
-<p>The shared version of the tour above, <b>4.9 out of 5 from 297 reviews</b>. Same treats and Trevi access at a lower price, with other travellers on board.</p>
+<p>The shared version of the tour above, <b>4.9 out of 5 from 298 reviews</b>. Same treats and Trevi access at a lower price, with other travellers on board.</p>
 
 <h2>4. Best for big groups and a custom route: Rolling Rome private tour</h2>
 <p>Rolling Rome is one of the most established golf cart operators in the city, with thousands of reviews across platforms. You choose the stops, they pick you up at your central hotel, and they can run two carts for groups of up to 14. A full-day version with lunch is available.</p>
@@ -45,13 +45,21 @@ body="""
 <p>From <b>$69 per person</b> for 1.5 hours, it's the cheapest way to see the headline sights by cart. Small groups (max 7 per cart), headsets and water included, free child seats for ages 2–12.</p>
 
 <h2>6. Best night tour: Rome By Night Golf Cart Tour</h2>
-<p>Two hours through Rome lit up after dark, private with pickup included, <b>4.9 out of 5 from 161 reviews</b>. Guides speak English, Italian, Spanish or German. See our <a href="/rome-night-golf-cart-tour/">night tour guide</a>.</p>
+<p>Two hours through Rome lit up after dark, private with pickup included, <b>4.9 out of 5 from 162 reviews</b>. Guides speak English, Italian, Spanish or German. See our <a href="/rome-night-golf-cart-tour/">night tour guide</a>.</p>
 
 <h2>7. Best with drinks: Evening Golf Cart Tour with Aperitivo</h2>
-<p>A 3-hour sunset-to-evening tour that ends with an Italian aperitivo, <b>4.8 out of 5 from 389 reviews</b>. Small group or private.</p>
+<p>A 3-hour sunset-to-evening tour that ends with an Italian aperitivo, <b>4.8 out of 5 from 391 reviews</b>. Small group or private.</p>
 
 <h2>8. Best beyond the center: Appian Way, Catacombs and Aqueducts</h2>
 <p>A 4-hour small-group tour (max 5 people) out along the ancient Appian Way, with a catacomb visit and the Roman aqueducts, <b>4.8 out of 5</b>. See our <a href="/catacombs-appian-way-golf-cart-tour/">catacombs guide</a>.</p>
+
+<h2>Golf cart, golf buggy or electric cart: is it the same tour?</h2>
+<p>Yes. "Golf cart" is the American name, "golf buggy" the British one, and Italians say <i>golf car</i>. In Rome they all mean the same thing: a small open electric vehicle for 4–7 passengers, driven by a guide who talks you through the sights. So if you searched for a golf buggy tour in Rome, every tour on this list is one.</p>
+<ul>
+<li><b>You don't drive.</b> On every tour here the guide drives, so you don't need a licence and can look around.</li>
+<li><b>Want to drive yourself?</b> Golf cart tours in Rome come with a driver. If you'd like to be behind the wheel, a <a href="/fiat-500-tour-rome/">self-drive vintage Fiat 500 tour</a> is the closest option.</li>
+<li><b>Rules are getting stricter</b>, with fixed routes and a cap on carts being discussed. See <a href="/are-golf-cart-tours-allowed-in-rome/">what's changing in 2026</a>.</li>
+</ul>
 
 <h2>How we picked</h2>
 <ul>
@@ -65,10 +73,10 @@ body="""
 tours="best",
 faqs=[
 ("Is a golf buggy tour the same as a golf cart tour?","Yes. \"Golf buggy\" is the British term for the same small electric vehicle. In Rome the tours are identical: an open cart for 4–7 people with a driver-guide."),
-("What is the best golf cart tour in Rome?","For most visitors, a private city highlights tour with hotel pickup. The Private Guided City Highlights Tour by Golf Cart is rated 4.9/5 from 250 reviews."),
-("What's the best golf cart tour in Rome for families?","The VIP golf cart tour with Trevi skip-the-line, gelato and supplì: private, 2–2.5 hours, rated 4.8/5 from 858 reviews."),
+("What is the best golf cart tour in Rome?","For most visitors, a private city highlights tour with hotel pickup. The Private Guided City Highlights Tour by Golf Cart is rated 4.9/5 from 254 reviews."),
+("What's the best golf cart tour in Rome for families?","The VIP golf cart tour with Trevi skip-the-line, gelato and supplì: private, 2–2.5 hours, rated 4.8/5 from 869 reviews."),
 ("What's the cheapest good golf cart tour in Rome?","The Biga Tours Rome Express, about 1.5 hours from $69 per person."),
-("Is there a good night golf cart tour in Rome?","Yes. The Rome By Night private tour is 2 hours with pickup included and rated 4.9/5 from 161 reviews."),
+("Is there a good night golf cart tour in Rome?","Yes. The Rome By Night private tour is 2 hours with pickup included and rated 4.9/5 from 162 reviews."),
 ],
 related=["private-golf-cart-tour-rome","golf-cart-tour-rome-price","rome-night-golf-cart-tour","golf-cart-tour-rome-with-kids"],
 ),
@@ -720,7 +728,7 @@ desc="Vintage Fiat 500 tours in Rome: with a driver or driving yourself in a con
 h1="Vintage Fiat 500 tours in Rome",
 lead="The little 1960s car that became a symbol of Italy, with a local behind the wheel. Here's how to pick the right tour.",
 img=NAVONA, img_alt="Fountain in Piazza Navona",
-answer="Vintage Fiat 500 tours in Rome usually last 1.5–3 hours with a local driver, and cars take 2–3 guests. The most reviewed is the City Tour in a Retro Fiat 500 with Photo Stops (4.9/5 from 952 reviews). If you want to drive yourself, there are convoy tours, which require a valid driving licence.",
+answer="Vintage Fiat 500 tours in Rome usually last 1.5–3 hours with a local driver, and cars take 2–3 guests. The most reviewed is the City Tour in a Retro Fiat 500 with Photo Stops (4.9/5 from 982 reviews). If you want to drive yourself, there are convoy tours, which require a valid driving licence.",
 body=f"""
 <p>Ratings and review counts as shown on the booking pages in November 2026.</p>
 
@@ -734,8 +742,8 @@ body=f"""
 <div class="tablewrap"><table>
 <thead><tr><th>Tour</th><th>Length</th><th>Rating</th></tr></thead>
 <tbody>
-<tr><td>{G('rome-retro-fiat-500-and-photography-service-t951294','fiat-photo','City Tour in a Retro Fiat 500 with Photo Stops')}</td><td>1.5 h</td><td>4.9 (952 reviews)</td></tr>
-<tr><td>{G('drive-a-fiat-500-vintage-car-in-rome-in-a-convoy-tour-t38619','fiat-drive','Driving Tour with a Vintage Fiat 500 (self-drive)')}</td><td>About 1.5–2 h</td><td>4.9 (243 reviews)</td></tr>
+<tr><td>{G('rome-retro-fiat-500-and-photography-service-t951294','fiat-photo','City Tour in a Retro Fiat 500 with Photo Stops')}</td><td>1.5 h</td><td>4.9 (982 reviews)</td></tr>
+<tr><td>{G('drive-a-fiat-500-vintage-car-in-rome-in-a-convoy-tour-t38619','fiat-drive','Driving Tour with a Vintage Fiat 500 (self-drive)')}</td><td>About 1.5–2 h</td><td>4.9 (244 reviews)</td></tr>
 <tr><td>{G('rome-vintage-fiat-500-cabriolet-semi-private-city-tour-t463578','fiat-cabrio','Small-Group Tour in a Fiat 500 Cabriolet')}</td><td>2 h</td><td>4.9 (180 reviews)</td></tr>
 <tr><td>{G('rome-vintage-fiat-500-guided-city-tour-t429799','fiat-guided','Vintage Fiat 500 Guided City Tour')}</td><td>3 h</td><td>5.0 (13 reviews)</td></tr>
 <tr><td>{G('evening-tour-of-rome-in-vintage-fiat-500-t595473','fiat-evening','Evening Tour aboard a Vintage Fiat 500')}</td><td>2 h</td><td>5.0 (4 reviews)</td></tr>
@@ -756,7 +764,7 @@ faqs=[
 ("How long is a Fiat 500 tour in Rome?","Usually 1.5 to 3 hours."),
 ("Can I drive the Fiat 500 myself?","Yes, on convoy tours, with a valid driving licence. Most tours have a local driver instead."),
 ("How many people fit in a vintage Fiat 500?","Usually 2–3 guests plus the driver."),
-("What's the most popular Fiat 500 tour in Rome?","The City Tour in a Retro Fiat 500 with Photo Stops is the most reviewed, rated 4.9/5 from 952 reviews."),
+("What's the most popular Fiat 500 tour in Rome?","The City Tour in a Retro Fiat 500 with Photo Stops is the most reviewed, rated 4.9/5 from 982 reviews."),
 ],
 related=["vespa-tour-rome","see-rome-without-walking","best-golf-cart-tours-rome","golf-cart-vs-walking-tour-rome"],
 ),

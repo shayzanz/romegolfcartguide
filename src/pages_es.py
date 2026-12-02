@@ -43,30 +43,30 @@ desc="Los mejores tours en carrito de golf por Roma en 2026 por categoría: mejo
 h1="Los mejores tours en carrito de golf por Roma en 2026",
 lead="Nuestra selección por categoría, según valoraciones, número de reseñas, lo que incluye y precio.",
 img=COLOSSEUM2, img_alt="El Coliseo de Roma",
-answer="El mejor tour en carrito de golf por Roma para la mayoría es un tour privado por lo más destacado con recogida en el hotel (4,9/5). El más económico es el exprés de 1,5 horas de Biga Tours, desde 69 $; para familias, el tour VIP con acceso preferente a la Fontana di Trevi, helado y supplì (4,8/5 en 858 reseñas); y de noche, el tour privado Roma de noche (4,9/5).",
+answer="El mejor tour en carrito de golf por Roma para la mayoría es un tour privado por lo más destacado con recogida en el hotel (4,9/5). El más económico es el exprés de 1,5 horas de Biga Tours, desde 69 $; para familias, el tour VIP con acceso preferente a la Fontana di Trevi, helado y supplì (4,8/5 en 869 reseñas); y de noche, el tour privado Roma de noche (4,9/5).",
 body="""
 <p>Valoraciones y número de reseñas según las páginas de reserva en noviembre de 2026.</p>
 <h2>1. Mejor en general: tour privado guiado por lo más destacado</h2>
-<p>Carrito privado, guía de habla inglesa y recogida incluida, con una valoración de <b>4,9 sobre 5 en 250 reseñas</b>. Recorre el Coliseo, el Panteón, la Fontana di Trevi y Piazza Navona a tu ritmo. La opción más segura para una primera visita.</p>
+<p>Carrito privado, guía de habla inglesa y recogida incluida, con una valoración de <b>4,9 sobre 5 en 254 reseñas</b>. Recorre el Coliseo, el Panteón, la Fontana di Trevi y Piazza Navona a tu ritmo. La opción más segura para una primera visita.</p>
 <h2>2. Mejor para familias: carrito VIP con Trevi, helado y supplì</h2>
-<p>El tour con más reseñas de la lista: <b>4,8 sobre 5 en 858 reseñas</b>. A los niños les encantan el helado y el supplì (la croqueta de arroz romana), y el acceso preferente a la Fontana di Trevi ahorra tiempo en el punto más concurrido. Privado, 2–2,5 horas.</p>
+<p>El tour con más reseñas de la lista: <b>4,8 sobre 5 en 869 reseñas</b>. A los niños les encantan el helado y el supplì (la croqueta de arroz romana), y el acceso preferente a la Fontana di Trevi ahorra tiempo en el punto más concurrido. Privado, 2–2,5 horas.</p>
 <h2>3. Mejor en grupo reducido: Trevi, helado y supplì</h2>
-<p>La versión compartida del anterior, con <b>4,9 sobre 5 en 297 reseñas</b>: las mismas paradas a un precio menor.</p>
+<p>La versión compartida del anterior, con <b>4,9 sobre 5 en 298 reseñas</b>: las mismas paradas a un precio menor.</p>
 <h2>4. Mejor para grupos grandes y ruta a medida: Rolling Rome</h2>
 <p>Uno de los operadores con más experiencia de la ciudad. Tú eliges las paradas, te recogen en el hotel del centro y pueden usar dos carritos para grupos de hasta 14 personas.</p>
 <h2>5. Más económico: exprés de Biga Tours</h2>
 <p>Desde <b>69 $ por persona</b> durante 1,5 horas: la forma más barata de ver lo imprescindible en carrito. Grupos reducidos (máx. 7 por carrito) y sillas infantiles gratis de 2 a 12 años.</p>
 <h2>6. Mejor de noche: Roma de noche en carrito de golf</h2>
-<p>Dos horas por la Roma iluminada, privado con recogida, <b>4,9 sobre 5 en 161 reseñas</b>. Hay guías en español.</p>
+<p>Dos horas por la Roma iluminada, privado con recogida, <b>4,9 sobre 5 en 162 reseñas</b>. Hay guías en español.</p>
 <h2>7. Mejor con aperitivo: tour al atardecer</h2>
-<p>Tres horas del atardecer a la noche, terminando con un aperitivo italiano, <b>4,8 sobre 5 en 389 reseñas</b>.</p>
+<p>Tres horas del atardecer a la noche, terminando con un aperitivo italiano, <b>4,8 sobre 5 en 391 reseñas</b>.</p>
 <h2>8. Mejor fuera del centro: Vía Apia, catacumbas y acueductos</h2>
 <p>Cuatro horas en grupo de máximo 5 personas por la antigua Vía Apia, con visita a una catacumba y los acueductos romanos, <b>4,8 sobre 5</b>.</p>
 """,
 tours="best",
 faqs=[
-("¿Cuál es el mejor tour en carrito de golf por Roma?","Para la mayoría, un tour privado por lo más destacado con recogida en el hotel. El tour privado guiado por lo más destacado tiene 4,9/5 en 250 reseñas."),
-("¿Cuál es el mejor para ir con niños?","El tour VIP con acceso preferente a la Fontana di Trevi, helado y supplì: privado, 2–2,5 horas, 4,8/5 en 858 reseñas."),
+("¿Cuál es el mejor tour en carrito de golf por Roma?","Para la mayoría, un tour privado por lo más destacado con recogida en el hotel. El tour privado guiado por lo más destacado tiene 4,9/5 en 254 reseñas."),
+("¿Cuál es el mejor para ir con niños?","El tour VIP con acceso preferente a la Fontana di Trevi, helado y supplì: privado, 2–2,5 horas, 4,8/5 en 869 reseñas."),
 ("¿Cuál es el más barato?","El exprés de Biga Tours, de 1,5 horas, desde 69 $ por persona."),
 ],
 related=["tour-privado-carrito-golf-roma","precio-tour-carrito-golf-roma","roma-de-noche-carrito-golf","roma-en-carrito-de-golf-con-ninos"],
@@ -389,5 +389,45 @@ faqs=[
 ("¿Vespa o carrito de golf?","Vespa para parejas con ganas de aventura; carrito de golf para familias, personas mayores y quien prefiere un asiento con techo."),
 ],
 related=["roma-sin-caminar","mejores-tours-carrito-golf-roma","roma-de-noche-carrito-golf","precio-tour-carrito-golf-roma"],
+),
+]
+
+PAGES += [
+dict(
+slug="tour-fiat-500-roma", en="fiat-500-tour-rome", nav="Tours en Fiat 500",
+modified="2026-12-02",
+title="Tour en Fiat 500 clásico por Roma: opciones, duración y consejos (2026)",
+desc="Tours en Fiat 500 de época por Roma: con conductor o conduciendo tú en caravana, con paradas para fotos o descapotable. Valoraciones, duración y cómo elegir.",
+h1="Tours en Fiat 500 clásico por Roma",
+lead="El pequeño coche de los años 60 que se convirtió en símbolo de Italia, con un romano al volante. Así eliges el tour que te va.",
+img=NAVONA, img_alt="Fuente de la Piazza Navona, en Roma",
+answer="Los tours en Fiat 500 clásico por Roma duran entre 1,5 y 3 horas y en cada coche van 2 o 3 pasajeros. En casi todos conduce un guía local; en los tours en caravana conduces tú, con carné válido. El más valorado por número de opiniones es el tour con paradas para fotos (4,9/5, 982 opiniones).",
+body="""
+<p>Valoraciones y número de opiniones según las páginas de reserva el 1 de diciembre de 2026.</p>
+
+<h2>¿Con conductor o conduciendo tú?</h2>
+<ul>
+<li><b>Con conductor (la mayoría):</b> un romano conduce y te cuenta la ciudad. Tú solo disfrutas del paseo y de las fotos.</li>
+<li><b>En caravana, conduciendo tú:</b> llevas un Fiat 500 de época detrás del coche del guía. Es divertido, pero el cambio es manual y el tráfico de Roma es intenso. Necesitas carné válido; si tu carné no es de la UE, comprueba si te piden el permiso internacional.</li>
+</ul>
+
+<h2>¿Fiat 500 o carrito de golf?</h2>
+<p>El Fiat 500 es la opción más icónica y fotogénica para una pareja. El <a href="/es/mejores-tours-carrito-golf-roma/">carrito de golf</a> lleva a más gente (normalmente 5–7), es más fácil subir y bajar, y muchas veces incluye recogida en el hotel.</p>
+
+<h2>Consejos</h2>
+<ul>
+<li>Los coches son pequeños: viaja ligero y avisa si alguien es muy alto.</li>
+<li>Los tours con fotos son muy pedidos para pedidas de mano y aniversarios: reserva con unos días de antelación.</li>
+<li>Los coches antiguos tienen poco o nada de aire acondicionado. En verano, mejor por la mañana o al atardecer.</li>
+</ul>
+""",
+tours="best", gyg_ids="951294,38619,463578,429799",
+faqs=[
+("¿Cuánto dura un tour en Fiat 500 por Roma?","Normalmente entre 1,5 y 3 horas."),
+("¿Puedo conducir yo el Fiat 500?","Sí, en los tours en caravana, con carné válido. En la mayoría de los tours conduce un guía local."),
+("¿Cuántas personas caben en un Fiat 500 clásico?","Normalmente 2 o 3 pasajeros además del conductor."),
+("¿Cuál es el tour en Fiat 500 más popular?","El tour en Fiat 500 clásico con paradas para fotos, con 4,9/5 en 982 opiniones (1 de diciembre de 2026)."),
+],
+related=["tour-vespa-roma","roma-sin-caminar","mejores-tours-carrito-golf-roma","precio-tour-carrito-golf-roma"],
 ),
 ]
