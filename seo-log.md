@@ -34,6 +34,14 @@ Le voci più recenti stanno in cima.
 - posizione best per "golf buggy" e CTR;
 - foto dei cart di Shay.
 
+**Bing (sera del 2/12):**
+- 0 impressioni negli ultimi 28 giorni.
+- Sitemap ok: elaborata il 28/11, 63 URL.
+- Home indicizzata. La pagina best è "Discovered but not crawled": scoperta il 30/10, mai visitata.
+- Live URL ok: la pagina si può indicizzare. Shay ha chiesto l'indicizzazione della best e gli ho dato altre 5 pagine da inviare.
+- Corretto l'avviso "alt mancante": le miniature dei link correlati hanno ora un testo alt (build.py, intl.py, tourpages.py).
+- Da verificare: la sezione IndexNow in Bing Webmaster riceve i nostri ping?
+
 ## 2026-12-01: GO #6, guida sulle regole dei golf cart e pagina "private"
 **Dati visti (Search Console, ultimi 7 giorni; GA4):**
 - Impressioni in crescita: da circa 25 al giorno a inizio novembre a 60–70 al giorno a fine mese, posizione media circa 15.

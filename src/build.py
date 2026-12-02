@@ -98,7 +98,7 @@ def related(slugs):
     items = []
     for s in slugs:
         p = BY_SLUG[s]
-        items.append(f'<a href="/{s}/"><img loading="lazy" src="{U(p["img"],200)}" alt="" width="72" height="56">{html.escape(p["h1"])}</a>')
+        items.append(f'<a href="/{s}/"><img loading="lazy" src="{U(p["img"],200)}" alt="{html.escape(p.get("img_alt",""))}" width="72" height="56">{html.escape(p["h1"])}</a>')
     return '<div class="related">' + "".join(items) + "</div>"
 
 def faq_html(faqs):

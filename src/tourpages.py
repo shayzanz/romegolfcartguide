@@ -114,7 +114,7 @@ def build(head, NAV, footer, U, SITE, write):
         stops_html = "".join(f"<li><b>{html.escape(n)}</b><span>{html.escape(d)}</span></li>" for n,_,_,d in stops)
         pts = json.dumps([[la, ln, n] for n,la,ln,_ in stops])
         others = [x for x in tours if x['id'] != t['id'] and x['id'] != 'custom' and (x['type'] == t['type'])][:4]
-        rel = "".join(f'<a href="/tour/{x["id"]}/"><img loading="lazy" src="{U(x["img"],200)}" alt="" width="72" height="56">{html.escape(x["name"])}</a>' for x in others)
+        rel = "".join(f'<a href="/tour/{x["id"]}/"><img loading="lazy" src="{U(x["img"],200)}" alt="{html.escape(x.get("alt",""))}" width="72" height="56">{html.escape(x["name"])}</a>' for x in others)
         path = f"/tour/{t['id']}/"
         urls.append(path)
         title = (f"{t['name']} by {t['by']} – Route & Details" if t['by'] in OPERATORS

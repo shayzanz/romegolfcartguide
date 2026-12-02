@@ -62,7 +62,7 @@ def localize_head(h, L):
 def related(L, mod, slugs, U):
     by = {p["slug"]: p for p in mod.PAGES}
     return '<div class="related">' + "".join(
-        f'<a href="/{L["code"]}/{s}/"><img loading="lazy" src="{U(by[s]["img"],200)}" alt="" width="72" height="56">{html.escape(by[s]["h1"])}</a>'
+        f'<a href="/{L["code"]}/{s}/"><img loading="lazy" src="{U(by[s]["img"],200)}" alt="{html.escape(by[s].get("img_alt",""))}" width="72" height="56">{html.escape(by[s]["h1"])}</a>'
         for s in slugs if s in by) + "</div>"
 
 def faq_html(faqs):
