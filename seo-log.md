@@ -40,7 +40,8 @@ Le voci più recenti stanno in cima.
 - Home indicizzata. La pagina best è "Discovered but not crawled": scoperta il 30/10, mai visitata.
 - Live URL ok: la pagina si può indicizzare. Shay ha chiesto l'indicizzazione della best e gli ho dato altre 5 pagine da inviare.
 - Corretto l'avviso "alt mancante": le miniature dei link correlati hanno ora un testo alt (build.py, intl.py, tourpages.py).
-- Da verificare: la sezione IndexNow in Bing Webmaster riceve i nostri ping?
+- IndexNow verificato: Bing riceve i ping (74 URL inviati da novembre, l ultimo il 2/12 alle 10:34). Il problema è la fiducia (backlink), non la tecnica.
+- Prossimo GO: piano backlink (10 posti con messaggi pronti) + altre 5 pagine da far inviare a Shay con "Request indexing" su Bing.
 
 ## 2026-12-01: GO #6, guida sulle regole dei golf cart e pagina "private"
 **Dati visti (Search Console, ultimi 7 giorni; GA4):**
