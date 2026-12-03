@@ -246,15 +246,42 @@ related=["private-golf-cart-tour-rome","golf-cart-vs-walking-tour-rome","one-day
 # ------------------------------------------------------------------
 dict(
 slug="rome-night-golf-cart-tour",
-modified="2026-11-20",
+modified="2026-12-03",
 nav="Night tours",
-title="Rome Golf Cart Tour at Night: Evening Routes & Tips (2026)",
-desc="Evening and night golf cart tours in Rome: the Colosseum, Trevi and Navona lit up, start times, how long they last and how to book a private tour.",
+title="Rome Golf Cart Tour at Night: Best Evening Tours & Start Times (2026)",
+desc="Evening and night golf cart tours in Rome compared: a 2-hour private tour with hotel pickup or a 3-hour sunset tour with aperitivo. Sunset times by month, routes and tips.",
 h1="Rome by night: evening golf cart tours",
 lead="Cooler air, quieter streets and the monuments lit up. Rome after dark is a different city.",
 img=COLOSSEUM_NIGHT, img_alt="The Colosseum lit up at night",
 answer="Night golf cart tours in Rome usually run for about 2 hours, starting around sunset. You see the Colosseum, Trevi Fountain, Piazza Navona and other landmarks lit up, with fewer crowds and cooler temperatures. They're most popular from May to September, and private evening tours can be arranged year-round.",
 body="""
+<h2>The two evening tours worth booking</h2>
+<div class="tablewrap"><table>
+<thead><tr><th></th><th>Rome by Night (private)</th><th>Sunset tour with aperitivo</th></tr></thead>
+<tbody>
+<tr><td>Length</td><td>2 hours</td><td>3 hours</td></tr>
+<tr><td>Type</td><td>Private cart, just your group</td><td>Small group or private</td></tr>
+<tr><td>Hotel pickup</td><td>Yes, in the center</td><td>No, meeting point</td></tr>
+<tr><td>Food and drink</td><td>No</td><td>Italian aperitivo at the end</td></tr>
+<tr><td>Rating</td><td>4.9/5 (162 reviews)</td><td>4.8/5 (391 reviews)</td></tr>
+<tr><td>Best for</td><td>Families, older travellers, anyone tired after a day of walking</td><td>Couples and friends who want a drink with the view</td></tr>
+</tbody></table></div>
+<p>Ratings as shown on the booking pages on 2 December 2026. Both tours are listed below with today's prices and dates.</p>
+
+<h2>What time does it get dark in Rome?</h2>
+<p>Night tours start around sunset, so the time changes a lot through the year. Approximate sunset in the middle of each month:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Month</th><th>Sunset</th><th>Month</th><th>Sunset</th></tr></thead>
+<tbody>
+<tr><td>January</td><td>5:05 pm</td><td>July</td><td>8:45 pm</td></tr>
+<tr><td>February</td><td>5:40 pm</td><td>August</td><td>8:15 pm</td></tr>
+<tr><td>March</td><td>6:15 pm</td><td>September</td><td>7:25 pm</td></tr>
+<tr><td>April</td><td>7:50 pm</td><td>October</td><td>6:30 pm</td></tr>
+<tr><td>May</td><td>8:20 pm</td><td>November</td><td>4:55 pm</td></tr>
+<tr><td>June</td><td>8:45 pm</td><td>December</td><td>4:40 pm</td></tr>
+</tbody></table></div>
+<p>In winter it's dark before 5 pm, so an evening tour fits easily before dinner. In December you also get the Christmas lights: see our <a href="/rome-christmas-lights-tour/">Christmas lights tour guide</a>.</p>
+
 <h2>Why go at night</h2>
 <ul>
 <li><b>It's cooler.</b> In July and August, afternoon temperatures in Rome regularly pass 30°C. An evening tour avoids the worst of it.</li>
@@ -285,7 +312,8 @@ faqs=[
 ("Is an evening golf cart tour in Rome worth it?","Yes, if you want to see the main sights lit up without walking: in about 2 hours you pass the Colosseum, Piazza Venezia, Trevi and Navona after dark, when it is cooler and less crowded than in the day."),
 ("Do night golf cart tours pick you up at your hotel?","Private night tours usually include pickup at hotels in the historic center. Small-group evening tours tend to start from a meeting point."),
 ("How long is a night golf cart tour in Rome?","Usually about 2 hours, sometimes longer on private tours."),
-("What time do night tours start?","Typically around sunset: about 8–9pm in summer and 5–6pm in winter."),
+("What time do night tours start?","Typically around sunset: about 8–9pm in summer and 5–6pm in winter. In December it's dark by about 4:45pm."),
+("Which is better: the private night tour or the sunset aperitivo tour?","The private Rome by Night tour (2 hours, hotel pickup, 4.9/5 from 162 reviews) is better for families and anyone who's tired. The sunset tour with aperitivo (3 hours, 4.8/5 from 391 reviews) suits couples and friends who want a drink at the end."),
 ("Can I combine a night tour with dinner?","Yes. Many guides will drop you at a restaurant in the center at the end, and some food tours run in the evening."),
 ],
 related=["rome-golf-cart-food-tour","private-golf-cart-tour-rome","one-day-in-rome-by-golf-cart","golf-cart-tour-rome-price"],

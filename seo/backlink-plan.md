@@ -52,3 +52,38 @@ Oggetto: *A resource for your Rome accessibility page*
 
 ## Registro azioni
 - 30/11/2026: risposta su Reddit **senza link** a un post sulla cena della Vigilia vicino al Vaticano (Prati). Scopo: costruire credibilità dell'account. Stile: corto, colloquiale, senza elenchi (Shay vuole testi che non sembrino scritti da un'AI).
+
+---
+
+## Aggiornamento del 3/12/2026 (GO #8)
+Bing ha visitato solo la home: le altre pagine sono "Discovered but not crawled". I primi link da altri siti sono ora la priorità.
+
+| # | Dove | Pagina da linkare | Come | Stato |
+|---|---|---|---|---|
+| 11 | Biga Tours (sito/WhatsApp dell'operatore) | /biga-tours-rome-golf-cart/ | Chiedere 2–3 foto dei cart e, se vogliono, un link "featured on" alla nostra pagina su di loro | messaggio pronto (A) |
+| 12 | Altri operatori in classifica (Rolling Rome, iterItaly) | /tour/<id>/ | Stesso messaggio adattato | da fare dopo la risposta di Biga |
+| 13 | Reddit / Quora: domande su "golf cart ban Rome" | /are-golf-cart-tours-allowed-in-rome/ | Risposta con fatti e date, link come fonte | testo pronto (B) |
+| 14 | Medium (profilo di Shay) | /are-golf-cart-tours-allowed-in-rome/ | Articolo breve sulle regole 2026 | testo pronto (C) |
+
+### A. Messaggio all'operatore (Biga Tours), da mandare via email o WhatsApp dal loro sito
+> Hi! I run RomeGolfCartGuide.com, an independent guide that compares golf cart tours in Rome. Your City Highlights tour is one of the best rated in our comparison, and we have a page about your tours: https://romegolfcartguide.com/biga-tours-rome-golf-cart/
+> Could we use 2–3 of your photos of the carts on that page? We'd credit you by name. And if you like the page, a link to it from your website ("as featured on") would be very welcome. Thanks, Shay
+
+### B. Risposta Reddit/Quora su "Are golf carts banned in Rome?"
+> No, not as of early December 2026: golf cart tours are running normally. What's happening: Rome's city assembly approved guidelines in April 2025 saying tourist carts should be in the historic center only to pick up and carry passengers, and in September 2026 a Lazio regional bill (no. 302) was filed that would let Rome set fixed routes, time slots and a cap on the number of carts, plus a register of licensed operators. I haven't seen news that it has passed yet. Practical tip: book a tour online with a written confirmation and free cancellation, and skip drivers who offer rides on the street near Trevi or the Pantheon, since that's what police checks target. I keep a dated summary with sources here: https://romegolfcartguide.com/are-golf-cart-tours-allowed-in-rome/
+
+### C. Articolo Medium
+Titolo: *Are golf cart tours still allowed in Rome? What's changing in 2026*
+> Golf carts have become one of the most popular ways to see Rome without walking for hours. In October 2026 Italian press counted about 400 carts working in the city, against 41 authorisations issued by Rome's council. Unsurprisingly, the rules are tightening.
+>
+> **What's already decided.** In April 2025 Rome's city assembly approved guidelines for traffic in the historic center: tourist golf carts should be inside the UNESCO area only for the time needed to pick up and carry passengers, with detailed rules to follow.
+>
+> **What's being discussed.** On 16 September 2026 a bill (no. 302) was filed in the Lazio regional council. It would let cities set fixed routes, stops, time slots and a maximum number of carts in historic centers, and create a regional register of authorised operators. Committee hearings started at the end of September. As of early December 2026 I haven't found news that it has been approved.
+>
+> **What it means for visitors.** Tours are running and can be booked. Pick an established operator with reviews and a written confirmation, check the free cancellation terms, and avoid drivers who offer rides on the street.
+>
+> I keep an updated, dated summary with all the sources here: https://romegolfcartguide.com/are-golf-cart-tours-allowed-in-rome/
+
+## Bing: pagine da inviare con "Request indexing" (5 al giorno)
+- 2/12 (fatte da Shay): best, private, price, are-golf-cart-tours-allowed, night, biga.
+- 3/12: /golf-cart-tour-rome-with-kids/, /golf-cart-tour-rome-seniors/, /is-a-golf-cart-tour-in-rome-worth-it/, /rome-christmas-lights-tour/, /es/

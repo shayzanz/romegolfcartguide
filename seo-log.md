@@ -2,6 +2,35 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-03: GO #8, guida notte, piano backlink, controllo GA4
+**Dati visti:**
+- Viator API: ancora 401 dopo più di 48 h. Shay deve rigenerare la chiave.
+- Search Console, 7 giorni:
+  - best: "golf cart tours rome" pos. 17 (15 impressioni), "golf cart tours in rome (italy)" pos. 10.5–11.4, "golf buggy tour rome" pos. 13;
+  - notte: "rome golf cart tour at night" pos. 11.4;
+  - Biga: pos. 7–8.
+- GA4: nessun evento dopo il 30/11. **Verificato dal vivo:** dopo "Accetta" GA4 si carica e invia `collect`. Quindi sono poche visite che accettano i cookie, più il ritardo di Windsor; non è un guasto.
+
+**Fatto:**
+1. **/rome-night-golf-cart-tour/**:
+   - nuovo title "Rome Golf Cart Tour at Night: Best Evening Tours & Start Times (2026)" e nuova meta description;
+   - tabella di confronto tra il tour privato Rome by Night (2 h, pickup, 4.9/162) e il tour al tramonto con aperitivo (3 h, 4.8/391);
+   - tabella degli orari indicativi del tramonto mese per mese, link alla guida di Natale;
+   - 1 FAQ nuova; `modified` 2026-12-03.
+2. Piano backlink aggiornato (seo/backlink-plan.md), con 3 testi pronti:
+   - messaggio a Biga Tours per foto e link;
+   - risposta Reddit/Quora sulle regole;
+   - articolo Medium sulle regole 2026.
+   - Più la lista di 5 pagine per Bing.
+
+**URL toccati:** /rome-night-golf-cart-tour/.
+
+**Prossimo GO:**
+- nuovi pin Pinterest (in ritardo rispetto al piano del 27/11): prepararli;
+- chiave Viator rigenerata?
+- Bing: le pagine inviate sono state visitate?
+- risposte degli operatori.
+
 ## 2026-12-02: GO #7, best con "golf buggy", rating aggiornati, Fiat 500 ES/DE
 **Dati visti:**
 - Chiave Viator API: ancora 401 "Invalid API Key" dopo circa 22 h.
