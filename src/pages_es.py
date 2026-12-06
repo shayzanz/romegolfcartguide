@@ -270,7 +270,7 @@ related=["tour-privado-carrito-golf-roma","mejores-tours-carrito-golf-roma","rom
 ),
 dict(
 slug="luces-navidad-roma-carrito-golf", en="rome-christmas-lights-tour", nav="Luces de Navidad 2026",
-modified="2026-11-30",
+modified="2026-12-06",
 title="Luces de Navidad en Roma 2026: fechas, dónde verlas y tour nocturno",
 desc="Navidad 2026 en Roma: el árbol de San Pedro se enciende el 7 de diciembre, el mercadillo de Piazza Navona hasta el 6 de enero, las mejores calles con luces y una ruta fácil en carrito de golf.",
 h1="Luces de Navidad en Roma 2026: fechas, dónde verlas y cómo recorrerlas",
@@ -279,14 +279,14 @@ img=COLOSSEUM_NIGHT, img_alt="El Coliseo iluminado de noche",
 answer="En 2026 el árbol de Navidad de la Plaza de San Pedro se enciende el lunes 7 de diciembre a las 17:30, y el árbol de la ciudad en Piazza del Popolo se enciende junto con las luces de Via del Corso el martes 8 de diciembre a las 18:30. El mercadillo de Piazza Navona va del 1 de diciembre de 2026 al 6 de enero de 2027. Los mejores sitios son Via del Corso, Via dei Condotti y la Plaza de España, Piazza del Popolo, Piazza Navona, la Plaza de San Pedro y el Trastevere. Un tour de tarde de 2–3 horas en carrito de golf recorre casi todos.",
 body="""
 <h2>Navidad 2026 en Roma: las fechas</h2>
-<p>Comprobado el 30 de noviembre de 2026. Roma no suele anunciar con mucha antelación cuándo se encienden las luces, así que solo ponemos lo que ya se ha publicado.</p>
+<p>Comprobado el 6 de diciembre de 2026. Roma no suele anunciar con mucha antelación cuándo se encienden las luces, así que solo ponemos lo que ya se ha publicado.</p>
 <div class="tablewrap"><table>
 <thead><tr><th>Qué</th><th>Cuándo</th><th>Estado</th></tr></thead>
 <tbody>
 <tr><td>Encendido del árbol de San Pedro</td><td>Lunes 7 de diciembre de 2026, 17:30</td><td>Confirmado por el Vaticano</td></tr>
-<tr><td>Belén de la Plaza de San Pedro</td><td>Se está montando en la plaza</td><td>Fecha de inauguración sin anunciar</td></tr>
+<tr><td>Belén de la Plaza de San Pedro</td><td>Del lunes 7 de diciembre de 2026 al domingo 10 de enero de 2027</td><td>Publicado por la oficina de turismo de Roma</td></tr>
 <tr><td>Mercadillo de Piazza Navona</td><td>Del martes 1 de diciembre de 2026 al miércoles 6 de enero de 2027</td><td>Periodo oficial fijado por el Ayuntamiento de Roma</td></tr>
-<tr><td>Árbol de Piazza del Popolo y luces de Via del Corso</td><td>Martes 8 de diciembre de 2026, 18:30 (se encienden a la vez)</td><td>Anunciado</td></tr>
+<tr><td>Árbol de Piazza del Popolo y luces de Via del Corso</td><td>Martes 8 de diciembre de 2026, 18:30 (se encienden a la vez), con el coro de la Ópera de Roma. Actividades en la plaza desde las 15:00 aprox. (horario por confirmar)</td><td>Anunciado por la oficina de turismo de Roma</td></tr>
 <tr><td>Inmaculada Concepción</td><td>Martes 8 de diciembre de 2026, festivo</td><td>Fecha fija</td></tr>
 <tr><td>Epifanía, fin de la temporada</td><td>Miércoles 6 de enero de 2027</td><td>Fecha fija</td></tr>
 </tbody>
@@ -297,7 +297,7 @@ body="""
 <ul>
 <li><b>Via del Corso:</b> la gran calle comercial, iluminada desde Piazza Venezia hacia Piazza del Popolo.</li>
 <li><b>Via dei Condotti y Plaza de España:</b> la calle de las grandes marcas y la plaza al pie de la escalinata, las decoraciones más fotografiadas de la ciudad.</li>
-<li><b>Piazza del Popolo:</b> donde estuvo el árbol de la ciudad en 2025, al final de Via del Corso. Piazza Venezia, delante del Vittoriano, está en el otro extremo de la calle iluminada.</li>
+<li><b>Piazza del Popolo:</b> el árbol de Navidad de la ciudad, hasta el 10 de enero de 2027, al final de Via del Corso. Piazza Venezia, delante del Vittoriano, está en el otro extremo de la calle iluminada.</li>
 <li><b>Piazza Navona:</b> el mercadillo tradicional de la Befana, con puestos, dulces y tiovivo, abierto hasta tarde.</li>
 <li><b>Plaza de San Pedro:</b> el árbol del Vaticano y el belén, iluminados cada tarde hasta el final de la Navidad.</li>
 <li><b>Trastevere:</b> luces colgadas sobre las calles estrechas, ideal para cenar al final.</li>

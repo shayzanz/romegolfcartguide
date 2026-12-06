@@ -860,7 +860,7 @@ related=["golf-cart-vs-walking-tour-rome","best-golf-cart-tours-rome","golf-cart
 dict(
 slug="rome-christmas-lights-tour",
 nav="Christmas lights 2026",
-modified="2026-11-30",
+modified="2026-12-06",
 title="Rome Christmas Lights 2026: Dates, Best Spots & Evening Tours",
 desc="Rome Christmas 2026: St. Peter's tree lit on 7 December, Piazza Navona market from early December to 6 January, the best streets for lights and an easy route by golf cart.",
 h1="Rome's Christmas lights 2026: dates, best spots and how to see them",
@@ -869,25 +869,25 @@ img=COLOSSEUM_NIGHT, img_alt="The Colosseum lit up at night",
 answer="In 2026 the Christmas tree in St. Peter's Square is lit on Monday 7 December at 5:30pm, and the city tree in Piazza del Popolo is switched on together with the Via del Corso lights on Tuesday 8 December at 6:30pm. The Piazza Navona Christmas market runs from 1 December 2026 to Epiphany, 6 January 2027. The best spots are Via del Corso, Via dei Condotti and the Spanish Steps, Piazza del Popolo, Piazza Navona, St. Peter's Square and Trastevere. A 2–3 hour evening golf cart tour covers most of them.",
 body="""
 <h2>Christmas 2026 in Rome: the dates</h2>
-<p>Checked on 30 November 2026. Rome rarely announces exact switch-on times far in advance, so we only list what has been published.</p>
+<p>Checked on 6 December 2026. Rome rarely announces exact switch-on times far in advance, so we only list what has been published.</p>
 <div class="tablewrap"><table>
 <thead><tr><th>What</th><th>When</th><th>Status</th></tr></thead>
 <tbody>
 <tr><td>St. Peter's Square tree lighting</td><td>Mon 7 December 2026, 5:30pm</td><td>Confirmed by the Vatican</td></tr>
-<tr><td>St. Peter's nativity scene</td><td>Being set up in the square</td><td>Unveiling date not yet announced</td></tr>
+<tr><td>St. Peter's nativity scene</td><td>Mon 7 December 2026 to Sun 10 January 2027</td><td>Listed by Rome's tourist board</td></tr>
 <tr><td>Piazza Navona Christmas market</td><td>Tue 1 December 2026 to Wed 6 January 2027</td><td>Official period set by Rome City Council</td></tr>
-<tr><td>City tree in Piazza del Popolo and Via del Corso lights</td><td>Tue 8 December 2026, 6:30pm (switched on together)</td><td>Announced</td></tr>
+<tr><td>City tree in Piazza del Popolo and Via del Corso lights</td><td>Tue 8 December 2026, 6:30pm (switched on together), with the Rome Opera choir. Activities in the square from about 3pm (times to be confirmed)</td><td>Announced by Rome's tourist board</td></tr>
 <tr><td>Feast of the Immaculate Conception</td><td>Tue 8 December 2026, public holiday</td><td>Fixed date</td></tr>
 <tr><td>Epiphany, end of the season</td><td>Wed 6 January 2027</td><td>Fixed date</td></tr>
 </tbody>
 </table></div>
-<p>This year's Vatican tree is a 24-metre white fir from the Pollino National Park in southern Italy. It will be lit at the same moment as the giant tree on Monte Ingino in Gubbio.</p>
+<p>This year's Vatican tree is a 24-metre white fir from the Pollino National Park in southern Italy. It will be switched on by children being treated in Italian hospitals' oncology wards, at the same moment as the giant tree on Monte Ingino in Gubbio. The nativity scene comes from Abruzzo, made by the diocese of Chieti-Vasto with nativity makers from Atessa.</p>
 
 <h2>Where to see the lights</h2>
 <ul>
 <li><b>Via del Corso:</b> the main shopping street, lit from Piazza Venezia towards Piazza del Popolo. It's pedestrian-heavy in the evening, so see it from the side streets or on foot for a few minutes.</li>
 <li><b>Via dei Condotti and the Spanish Steps:</b> the luxury street and the square below the Steps, usually the most photographed decorations in the city.</li>
-<li><b>Piazza del Popolo:</b> where the city's tree stood in 2025, at the north end of Via del Corso. Piazza Venezia, in front of the Vittoriano, is at the other end of the lit street.</li>
+<li><b>Piazza del Popolo:</b> the city's Christmas tree, up until 10 January 2027, at the north end of Via del Corso. Piazza Venezia, in front of the Vittoriano, is at the other end of the lit street.</li>
 <li><b>Piazza Navona:</b> the traditional Befana market, with stalls, sweets and a carousel, open late into the evening.</li>
 <li><b>St. Peter's Square:</b> the Vatican's tree and nativity scene, lit every evening until the end of the Christmas season.</li>
 <li><b>Trastevere:</b> lights strung across the narrow streets. A good place to end the evening with dinner.</li>

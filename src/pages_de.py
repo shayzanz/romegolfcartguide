@@ -270,7 +270,7 @@ related=["private-golfcart-tour-rom","beste-golfcart-touren-rom","rom-golfcart-t
 ),
 dict(
 slug="weihnachtsbeleuchtung-rom-golfcart", en="rome-christmas-lights-tour", nav="Weihnachtsbeleuchtung 2026",
-modified="2026-11-30",
+modified="2026-12-06",
 title="Weihnachtsbeleuchtung Rom 2026: Termine, beste Orte & Abendtour",
 desc="Weihnachten 2026 in Rom: Baum am Petersplatz leuchtet ab 7. Dezember, Weihnachtsmarkt Piazza Navona bis 6. Januar, die schönsten Lichterstraßen und eine einfache Route im Golfcart.",
 h1="Weihnachtsbeleuchtung in Rom 2026: Termine, die besten Orte und wie du sie siehst",
@@ -279,14 +279,14 @@ img=COLOSSEUM_NIGHT, img_alt="Das Kolosseum bei Nacht",
 answer="2026 wird der Weihnachtsbaum auf dem Petersplatz am Montag, 7. Dezember, um 17:30 Uhr erleuchtet. Der Baum der Stadt auf der Piazza del Popolo und die Lichter der Via del Corso werden am Dienstag, 8. Dezember, um 18:30 Uhr gemeinsam eingeschaltet. Der Weihnachtsmarkt auf der Piazza Navona läuft vom 1. Dezember 2026 bis zum Dreikönigstag, dem 6. Januar 2027. Die schönsten Orte sind Via del Corso, Via dei Condotti und die Spanische Treppe, Piazza del Popolo, Piazza Navona, der Petersplatz und Trastevere. Eine 2–3-stündige Abendtour im Golfcart deckt die meisten davon ab.",
 body="""
 <h2>Weihnachten 2026 in Rom: die Termine</h2>
-<p>Stand: 30. November 2026. Rom kündigt das Einschalten der Lichter selten lange vorher an, deshalb stehen hier nur Termine, die bereits veröffentlicht wurden.</p>
+<p>Stand: 6. Dezember 2026. Rom kündigt das Einschalten der Lichter selten lange vorher an, deshalb stehen hier nur Termine, die bereits veröffentlicht wurden.</p>
 <div class="tablewrap"><table>
 <thead><tr><th>Was</th><th>Wann</th><th>Status</th></tr></thead>
 <tbody>
 <tr><td>Baum auf dem Petersplatz wird erleuchtet</td><td>Montag, 7. Dezember 2026, 17:30 Uhr</td><td>Vom Vatikan bestätigt</td></tr>
-<tr><td>Krippe auf dem Petersplatz</td><td>Wird gerade auf dem Platz aufgebaut</td><td>Termin der Enthüllung noch offen</td></tr>
+<tr><td>Krippe auf dem Petersplatz</td><td>Montag, 7. Dezember 2026, bis Sonntag, 10. Januar 2027</td><td>Vom Tourismusamt Rom veröffentlicht</td></tr>
 <tr><td>Weihnachtsmarkt Piazza Navona</td><td>Dienstag, 1. Dezember 2026 bis Mittwoch, 6. Januar 2027</td><td>Offizieller Zeitraum der Stadt Rom</td></tr>
-<tr><td>Baum auf der Piazza del Popolo und Lichter der Via del Corso</td><td>Dienstag, 8. Dezember 2026, 18:30 Uhr (gemeinsam eingeschaltet)</td><td>Angekündigt</td></tr>
+<tr><td>Baum auf der Piazza del Popolo und Lichter der Via del Corso</td><td>Dienstag, 8. Dezember 2026, 18:30 Uhr (gemeinsam eingeschaltet), mit dem Chor der Oper Rom. Programm auf dem Platz ab etwa 15 Uhr (Zeiten noch offen)</td><td>Vom Tourismusamt Rom angekündigt</td></tr>
 <tr><td>Mariä Empfängnis</td><td>Dienstag, 8. Dezember 2026, Feiertag</td><td>Fester Termin</td></tr>
 <tr><td>Dreikönigstag, Ende der Saison</td><td>Mittwoch, 6. Januar 2027</td><td>Fester Termin</td></tr>
 </tbody>
@@ -297,7 +297,7 @@ body="""
 <ul>
 <li><b>Via del Corso:</b> die große Einkaufsstraße, beleuchtet von der Piazza Venezia Richtung Piazza del Popolo.</li>
 <li><b>Via dei Condotti und Spanische Treppe:</b> die Luxusstraße und der Platz unter der Treppe, die meistfotografierte Dekoration der Stadt.</li>
-<li><b>Piazza del Popolo:</b> hier stand 2025 der Weihnachtsbaum der Stadt, am Nordende der Via del Corso. Die Piazza Venezia vor dem Vittoriano liegt am anderen Ende der beleuchteten Straße.</li>
+<li><b>Piazza del Popolo:</b> der Weihnachtsbaum der Stadt, bis 10. Januar 2027, am Nordende der Via del Corso. Die Piazza Venezia vor dem Vittoriano liegt am anderen Ende der beleuchteten Straße.</li>
 <li><b>Piazza Navona:</b> der traditionelle Befana-Markt mit Ständen, Süßigkeiten und Karussell, bis spät abends geöffnet.</li>
 <li><b>Petersplatz:</b> der Baum des Vatikans und die Krippe, jeden Abend beleuchtet bis zum Ende der Weihnachtszeit.</li>
 <li><b>Trastevere:</b> Lichterketten über den engen Gassen, ideal zum Abendessen am Schluss.</li>

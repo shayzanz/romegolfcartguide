@@ -2,6 +2,33 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-06: GO #9, Natale al picco, pin Pinterest
+**Dati visti (Search Console, 7 giorni):**
+- **Le pagine di Natale decollano:**
+  - EN 239 impressioni, pos. 7.9, 2 clic;
+  - ES 164 impressioni, pos. 8.0, 3 clic;
+  - DE 32 impressioni, pos. 5.0, 3 clic.
+  - Query: "rome christmas lights 2026" pos. 8, "encendido luces roma 2026" pos. 7–8, "vatican tree lighting 2026" pos. 8.
+- best: 154 impressioni, **pos. 16.2** (era 22.8). notte: 41 impressioni, pos. 16.7. worth-it: 1 clic. Totale circa 11 clic.
+- GA4: sessioni il 3–6/12 (Natale DE/ES, home, best), nessun nuovo `affiliate_click` su RGCG.
+- Bing: ancora 0 righe. Viator API: ancora 401 (Shay non ha ancora rigenerato la chiave).
+
+**Fatto:**
+1. **Natale EN/ES/DE**, solo aggiornamento di fatti al momento del picco (eccezione alla regola dei 10–14 giorni, perché il contenuto è legato a date imminenti):
+   - presepe di San Pietro dal 7/12/2026 al 10/1/2027 (Turismo Roma);
+   - cerimonia di Piazza del Popolo l'8/12 alle 18:30 con il coro dell'Opera, animazione dalle 15 circa (da confermare);
+   - albero di Popolo fino al 10/1;
+   - EN: albero acceso da bambini in cura oncologica, presepe dall'Abruzzo.
+   - `modified` 2026-12-06.
+2. **3 nuovi pin Pinterest** (1000×1500): Natale 2026, regole golf cart, Roma di notte. Inviati a Shay con testi e link.
+
+**URL toccati:** /rome-christmas-lights-tour/, /es/luces-navidad-roma-carrito-golf/, /de/weihnachtsbeleuchtung-rom-golfcart/.
+
+**Prossimo GO:**
+- dopo l'8/12, cambiare le pagine di Natale da "will be lit" ad "acceso, visibile fino al…";
+- clic dei pin;
+- Viator, Bing, best.
+
 ## 2026-12-03: GO #8, guida notte, piano backlink, controllo GA4
 **Dati visti:**
 - Viator API: ancora 401 dopo più di 48 h. Shay deve rigenerare la chiave.
