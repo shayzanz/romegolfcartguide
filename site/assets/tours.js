@@ -236,7 +236,7 @@ function tourRow(t){
     ? `<a class="btn btn-wa" href="${href}" target="_blank" rel="noopener">${UI.ask}</a>`
     : `<a class="btn btn-sky" href="${href}" target="_blank" rel="sponsored nofollow noopener">${UI.book}</a>`;
   return `<article class="tour">
-    <div class="ph"><img loading="lazy" width="700" height="525" src="${IMG(ph[0])}" alt="${ph[1]}">${t.badge ? `<span class="badge">${t.badge}</span>` : ''}</div>
+    <div class="ph"><img${!t.gyg && !t.wa && t.path ? ` data-vcode="${t.path.split('/').pop().replace(/^d\d+-/,'')}"` : ''} loading="lazy" width="700" height="525" src="${IMG(ph[0])}" alt="${ph[1]}">${t.badge ? `<span class="badge">${t.badge}</span>` : ''}</div>
     <div>
       <h3>${t.name}</h3>
       <div class="by">${t.by}</div>
@@ -262,6 +262,16 @@ document.querySelectorAll('[data-tours]').forEach(el => {
   const sorter = key === 'best' ? (a,b) => BEST.indexOf(a.id) - BEST.indexOf(b.id) : (a,b) => a.rank - b.rank;
   el.innerHTML = TOURS.filter(f).sort(sorter).slice(0, parseInt(el.dataset.limit || '8', 10)).map(tourRow).join('');
 });
+
+/* Real tour photos for Viator tours (Cloudflare worker + Viator API); keeps the placeholder if unavailable */
+(function(){
+  const imgs = [...document.querySelectorAll('img[data-vcode]')];
+  if (!imgs.length || !window.fetch) return;
+  const codes = [...new Set(imgs.map(i => i.dataset.vcode))].join(',');
+  fetch('/api/viator-photos?codes=' + codes).then(r => r.ok ? r.json() : {}).then(m => {
+    imgs.forEach(i => { const u = m[i.dataset.vcode]; if (u) { i.src = u; i.alt = i.closest('.tour').querySelector('h3') ? i.closest('.tour').querySelector('h3').textContent + ': tour photo' : i.alt; } });
+  }).catch(() => {});
+})();
 
 /* Interactive finder on the homepage */
 const $ = s => document.querySelector(s);

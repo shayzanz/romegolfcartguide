@@ -23,7 +23,7 @@ Claude è il responsabile della crescita SEO + GEO/AEO (traffico da Google e dal
   - www: record A `192.0.2.1` proxied + route `www.romegolfcartguide.com/*` sul worker.
   - `netlify.toml` è rimasto solo per storico.
   - `worker/index.js` espone anche `/api/viator-photos?codes=...`, che restituisce le foto reali dei prodotti Viator tramite Partner API (secret Cloudflare `VIATOR_API_KEY`, cache 24 h). Senza chiave restituisce `{}`.
-  - Regola foto: nella stessa pagina ogni foto compare una sola volta (tours.js: mappa `PHOTO` + `SPARE`, salta le foto già usate nella pagina). Tour Viator: foto reale via API quando la chiave è attiva. Il widget GYG non si usa più (dal 1/12, decisione di Shay: niente "Powered by GetYourGuide").
+  - Regola foto: nella stessa pagina ogni foto compare una sola volta (tours.js: mappa `PHOTO` + `SPARE`, salta le foto già usate nella pagina). Tour Viator: foto reale via API (chiave attiva dal 7/12/2026), sia in home sia nelle guide (tours.js, `img[data-vcode]`). Il widget GYG non si usa più (dal 1/12, decisione di Shay: niente "Powered by GetYourGuide").
   - **Niente nomi GetYourGuide/Viator e niente frasi sulle commissioni nelle pagine visibili** (decisione di Shay, 1/12/2026). Pulsanti neutri ("See dates & book", "See more golf cart tours"). Le informazioni su piattaforme e commissioni stanno solo nella privacy policy (sezione `#how-we-earn`). I link restano `rel="sponsored nofollow"`.
   - Tour Vespa/Fiat 500: card statiche da `src/extra_tours.py` (dati controllati il 1/12/2026).
 - `site/`: il sito pubblicato. Non c'è build lato host: si genera in locale con build.py e si committa `site/`. Cache degli asset in `site/_headers`.

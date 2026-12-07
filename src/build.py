@@ -79,7 +79,7 @@ def footer():
 </footer>
 
 <a class="fab js-wa" href="#" data-msg="Hi! I'd like help choosing a golf cart tour in Rome." aria-label="Chat with us on WhatsApp">{WA_ICON.replace('width="18" height="18" ','')}</a>
-<script src="/assets/tours.js?v=20261202"></script>
+<script src="/assets/tours.js?v=20261207"></script>
 </body>
 </html>
 """
@@ -264,7 +264,7 @@ def home():
     links = "".join(f'<li><a href="/{q["slug"]}/">{html.escape(q["h1"])}</a></li>' for q in PAGES)
     allg = f'<section id="guides"><div class="wrap"><div class="shead"><div><h2>Guides before you book</h2></div></div><ul class="glist">{links}</ul></div></section>'
     body = body.replace('  <section id="help"', faq + "\n" + allg + "\n  <section id=\"help\"", 1)
-    body = body.replace('<script src="/assets/tours.js?v=20261202"></script>', '<script src="/assets/i18n.js?v=20261202"></script>\n<script src="/assets/tours.js?v=20261202"></script>')
+    body = body.replace('<script src="/assets/tours.js?v=20261207"></script>', '<script src="/assets/i18n.js?v=20261202"></script>\n<script src="/assets/tours.js?v=20261207"></script>')
     return head + body + "</body>\n</html>\n"
 
 NEWF_HOME = '<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">'

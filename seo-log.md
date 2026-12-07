@@ -2,6 +2,11 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-07: chiave Viator attiva, foto reali anche nelle guide
+- Shay ha rigenerato la chiave Viator: `/api/viator-photos` risponde 200 e la home mostra 9 foto reali dei tour Viator (cart con turisti), 18 foto tutte diverse.
+- Shay ha caricato i 3 pin del 6/12 (Natale subito, regole e notte programmati).
+- tours.js: le card dei tour Viator nelle guide (best, private, ecc.) ora prendono la foto reale dall'API (`data-vcode`). Se l'API non risponde, resta la foto di riserva.
+
 ## 2026-12-06: GO #9, Natale al picco, pin Pinterest
 **Dati visti (Search Console, 7 giorni):**
 - **Le pagine di Natale decollano:**
