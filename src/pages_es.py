@@ -270,16 +270,16 @@ related=["tour-privado-carrito-golf-roma","mejores-tours-carrito-golf-roma","rom
 ),
 dict(
 slug="luces-navidad-roma-carrito-golf", en="rome-christmas-lights-tour", nav="Luces de Navidad 2026",
-modified="2026-12-06",
+modified="2026-12-08",
 title="Luces de Navidad en Roma 2026: fechas, dónde verlas y tour nocturno",
 desc="Navidad 2026 en Roma: el árbol de San Pedro se enciende el 7 de diciembre, el mercadillo de Piazza Navona hasta el 6 de enero, las mejores calles con luces y una ruta fácil en carrito de golf.",
 h1="Luces de Navidad en Roma 2026: fechas, dónde verlas y cómo recorrerlas",
 lead="Las fechas de 2026 que hemos podido confirmar, dónde están las luces y una ruta de tarde para verlas sin caminar kilómetros con frío.",
 img=COLOSSEUM_NIGHT, img_alt="El Coliseo iluminado de noche",
-answer="En 2026 el árbol de Navidad de la Plaza de San Pedro se enciende el lunes 7 de diciembre a las 17:30, y el árbol de la ciudad en Piazza del Popolo se enciende junto con las luces de Via del Corso el martes 8 de diciembre a las 18:30. El mercadillo de Piazza Navona va del 1 de diciembre de 2026 al 6 de enero de 2027. Los mejores sitios son Via del Corso, Via dei Condotti y la Plaza de España, Piazza del Popolo, Piazza Navona, la Plaza de San Pedro y el Trastevere. Un tour de tarde de 2–3 horas en carrito de golf recorre casi todos.",
+answer="En 2026 el árbol de Navidad de la Plaza de San Pedro se encendió el lunes 7 de diciembre a las 17:30, y el árbol de la ciudad en Piazza del Popolo se enciende junto con las luces de Via del Corso el martes 8 de diciembre a las 18:30. El mercadillo de Piazza Navona va del 1 de diciembre de 2026 al 6 de enero de 2027. Los mejores sitios son Via del Corso, Via dei Condotti y la Plaza de España, Piazza del Popolo, Piazza Navona, la Plaza de San Pedro y el Trastevere. Un tour de tarde de 2–3 horas en carrito de golf recorre casi todos.",
 body="""
 <h2>Navidad 2026 en Roma: las fechas</h2>
-<p>Comprobado el 6 de diciembre de 2026. Roma no suele anunciar con mucha antelación cuándo se encienden las luces, así que solo ponemos lo que ya se ha publicado.</p>
+<p>Comprobado el 8 de diciembre de 2026. Roma no suele anunciar con mucha antelación cuándo se encienden las luces, así que solo ponemos lo que ya se ha publicado.</p>
 <div class="tablewrap"><table>
 <thead><tr><th>Qué</th><th>Cuándo</th><th>Estado</th></tr></thead>
 <tbody>
@@ -292,6 +292,8 @@ body="""
 </tbody>
 </table></div>
 <p>El árbol del Vaticano de este año es un abeto blanco de 24 metros del Parque Nacional del Pollino, en el sur de Italia, y se encenderá a la vez que el gran árbol del monte Ingino en Gubbio.</p>
+
+<div class="seebox"><b>¿Ver las luces en carrito de golf?</b> Los tours de tarde duran unas 2–3 horas y pasan por las calles iluminadas, Trevi y Navona. Algunos incluyen recogida en el hotel. <a href="#tours">Ver los tours de tarde ↓</a></div>
 
 <h2>Dónde ver las luces</h2>
 <ul>

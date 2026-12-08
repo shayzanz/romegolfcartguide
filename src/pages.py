@@ -860,20 +860,20 @@ related=["golf-cart-vs-walking-tour-rome","best-golf-cart-tours-rome","golf-cart
 dict(
 slug="rome-christmas-lights-tour",
 nav="Christmas lights 2026",
-modified="2026-12-06",
+modified="2026-12-08",
 title="Rome Christmas Lights 2026: Dates, Best Spots & Evening Tours",
 desc="Rome Christmas 2026: St. Peter's tree lit on 7 December, Piazza Navona market from early December to 6 January, the best streets for lights and an easy route by golf cart.",
 h1="Rome's Christmas lights 2026: dates, best spots and how to see them",
 lead="The 2026 dates we could confirm, where the lights are, and a simple evening route that covers them without walking for kilometres in the cold.",
 img=COLOSSEUM_NIGHT, img_alt="The Colosseum lit up at night",
-answer="In 2026 the Christmas tree in St. Peter's Square is lit on Monday 7 December at 5:30pm, and the city tree in Piazza del Popolo is switched on together with the Via del Corso lights on Tuesday 8 December at 6:30pm. The Piazza Navona Christmas market runs from 1 December 2026 to Epiphany, 6 January 2027. The best spots are Via del Corso, Via dei Condotti and the Spanish Steps, Piazza del Popolo, Piazza Navona, St. Peter's Square and Trastevere. A 2–3 hour evening golf cart tour covers most of them.",
+answer="In 2026 the Christmas tree in St. Peter's Square was lit on Monday 7 December at 5:30pm, and the city tree in Piazza del Popolo is switched on together with the Via del Corso lights on Tuesday 8 December at 6:30pm. From then until early January all the main lights are on every evening. The Piazza Navona Christmas market runs from 1 December 2026 to Epiphany, 6 January 2027. The best spots are Via del Corso, Via dei Condotti and the Spanish Steps, Piazza del Popolo, Piazza Navona, St. Peter's Square and Trastevere. A 2–3 hour evening golf cart tour covers most of them.",
 body="""
 <h2>Christmas 2026 in Rome: the dates</h2>
-<p>Checked on 6 December 2026. Rome rarely announces exact switch-on times far in advance, so we only list what has been published.</p>
+<p>Checked on 8 December 2026. Rome rarely announces exact switch-on times far in advance, so we only list what has been published.</p>
 <div class="tablewrap"><table>
 <thead><tr><th>What</th><th>When</th><th>Status</th></tr></thead>
 <tbody>
-<tr><td>St. Peter's Square tree lighting</td><td>Mon 7 December 2026, 5:30pm</td><td>Confirmed by the Vatican</td></tr>
+<tr><td>St. Peter's Square tree lighting</td><td>Mon 7 December 2026, 5:30pm</td><td>Done: the tree is lit every evening</td></tr>
 <tr><td>St. Peter's nativity scene</td><td>Mon 7 December 2026 to Sun 10 January 2027</td><td>Listed by Rome's tourist board</td></tr>
 <tr><td>Piazza Navona Christmas market</td><td>Tue 1 December 2026 to Wed 6 January 2027</td><td>Official period set by Rome City Council</td></tr>
 <tr><td>City tree in Piazza del Popolo and Via del Corso lights</td><td>Tue 8 December 2026, 6:30pm (switched on together), with the Rome Opera choir. Activities in the square from about 3pm (times to be confirmed)</td><td>Announced by Rome's tourist board</td></tr>
@@ -882,6 +882,8 @@ body="""
 </tbody>
 </table></div>
 <p>This year's Vatican tree is a 24-metre white fir from the Pollino National Park in southern Italy. It will be switched on by children being treated in Italian hospitals' oncology wards, at the same moment as the giant tree on Monte Ingino in Gubbio. The nativity scene comes from Abruzzo, made by the diocese of Chieti-Vasto with nativity makers from Atessa.</p>
+
+<div class="seebox"><b>Seeing the lights by golf cart?</b> Evening tours take about 2–3 hours and cover the lit streets, Trevi and Navona. Some include hotel pickup. <a href="#tours">See the evening tours ↓</a></div>
 
 <h2>Where to see the lights</h2>
 <ul>

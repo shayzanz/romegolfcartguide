@@ -270,16 +270,16 @@ related=["private-golfcart-tour-rom","beste-golfcart-touren-rom","rom-golfcart-t
 ),
 dict(
 slug="weihnachtsbeleuchtung-rom-golfcart", en="rome-christmas-lights-tour", nav="Weihnachtsbeleuchtung 2026",
-modified="2026-12-06",
+modified="2026-12-08",
 title="Weihnachtsbeleuchtung Rom 2026: Termine, beste Orte & Abendtour",
 desc="Weihnachten 2026 in Rom: Baum am Petersplatz leuchtet ab 7. Dezember, Weihnachtsmarkt Piazza Navona bis 6. Januar, die schönsten Lichterstraßen und eine einfache Route im Golfcart.",
 h1="Weihnachtsbeleuchtung in Rom 2026: Termine, die besten Orte und wie du sie siehst",
 lead="Die Termine für 2026, die wir bestätigen konnten, wo die Lichter sind und eine Abendroute, ohne kilometerweit in der Kälte zu laufen.",
 img=COLOSSEUM_NIGHT, img_alt="Das Kolosseum bei Nacht",
-answer="2026 wird der Weihnachtsbaum auf dem Petersplatz am Montag, 7. Dezember, um 17:30 Uhr erleuchtet. Der Baum der Stadt auf der Piazza del Popolo und die Lichter der Via del Corso werden am Dienstag, 8. Dezember, um 18:30 Uhr gemeinsam eingeschaltet. Der Weihnachtsmarkt auf der Piazza Navona läuft vom 1. Dezember 2026 bis zum Dreikönigstag, dem 6. Januar 2027. Die schönsten Orte sind Via del Corso, Via dei Condotti und die Spanische Treppe, Piazza del Popolo, Piazza Navona, der Petersplatz und Trastevere. Eine 2–3-stündige Abendtour im Golfcart deckt die meisten davon ab.",
+answer="2026 wurde der Weihnachtsbaum auf dem Petersplatz am Montag, 7. Dezember, um 17:30 Uhr erleuchtet. Der Baum der Stadt auf der Piazza del Popolo und die Lichter der Via del Corso werden am Dienstag, 8. Dezember, um 18:30 Uhr gemeinsam eingeschaltet. Der Weihnachtsmarkt auf der Piazza Navona läuft vom 1. Dezember 2026 bis zum Dreikönigstag, dem 6. Januar 2027. Die schönsten Orte sind Via del Corso, Via dei Condotti und die Spanische Treppe, Piazza del Popolo, Piazza Navona, der Petersplatz und Trastevere. Eine 2–3-stündige Abendtour im Golfcart deckt die meisten davon ab.",
 body="""
 <h2>Weihnachten 2026 in Rom: die Termine</h2>
-<p>Stand: 6. Dezember 2026. Rom kündigt das Einschalten der Lichter selten lange vorher an, deshalb stehen hier nur Termine, die bereits veröffentlicht wurden.</p>
+<p>Stand: 8. Dezember 2026. Rom kündigt das Einschalten der Lichter selten lange vorher an, deshalb stehen hier nur Termine, die bereits veröffentlicht wurden.</p>
 <div class="tablewrap"><table>
 <thead><tr><th>Was</th><th>Wann</th><th>Status</th></tr></thead>
 <tbody>
@@ -292,6 +292,8 @@ body="""
 </tbody>
 </table></div>
 <p>Der Baum des Vatikans ist dieses Jahr eine 24 Meter hohe Weißtanne aus dem Nationalpark Pollino in Süditalien. Sie wird zeitgleich mit dem großen Lichterbaum am Monte Ingino in Gubbio erleuchtet.</p>
+
+<div class="seebox"><b>Die Lichter im Golfcart sehen?</b> Abendtouren dauern etwa 2–3 Stunden und führen durch die beleuchteten Straßen, zum Trevi-Brunnen und zur Piazza Navona. Manche mit Hotelabholung. <a href="#tours">Zu den Abendtouren ↓</a></div>
 
 <h2>Wo du die Lichter siehst</h2>
 <ul>

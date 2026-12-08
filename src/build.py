@@ -38,7 +38,7 @@ def head(title, desc, path, img, extra_ld=()):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261201c">
+<link rel="stylesheet" href="/assets/style.css?v=20261208">
 {ld}</head>
 <body>
 """
@@ -174,7 +174,7 @@ def guide(p):
   </div>
 </section>
 
-<section class="section" style="padding-top:0">
+<section class="section" id="tours" style="padding-top:0;scroll-margin-top:80px">
   <div class="wrap">
     <h2>{p.get('tours_title','Tours that fit')}</h2>
     {tour_block(p)}

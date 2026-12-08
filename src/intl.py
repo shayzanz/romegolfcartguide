@@ -112,7 +112,7 @@ def guide(p, L, mod, ctx):
     </aside>
   </div>
 </section>
-<section class="section" style="padding-top:0">
+<section class="section" id="tours" style="padding-top:0;scroll-margin-top:80px">
   <div class="wrap">
     <h2>{L['fits_h']}</h2>
     {__import__('extra_tours').cards(p['gyg_ids'], c) if p.get('gyg_ids') else ('<div class="tourlist-wrap" data-tours="' + p['tours'] + '"></div>')}

@@ -2,6 +2,30 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-08: GO #10, Natale: dalle visite ai clic sui tour
+**Dati visti (Search Console, 7 giorni):**
+- Natale:
+  - EN 340 impressioni, pos. 8.0, **6 clic**;
+  - ES 227 impressioni, pos. 7.2, 3 clic;
+  - DE 55 impressioni, pos. 5.8, 3 clic.
+  - Totale Natale 12 clic, il triplo di qualsiasi settimana precedente.
+- best 143 impressioni, pos. 19.7 (oscilla: era 16.2). notte 50 impressioni, pos. 13.9. Fiat EN: 1 clic.
+- GA4: le visite di Natale arrivano (sessioni 3–6/12), ma **nessun `affiliate_click`**: chi legge di Natale non arriva fino ai tour, che stanno in fondo alla pagina.
+- Bing: ancora 0.
+
+**Fatto:**
+1. **Natale EN/ES/DE:**
+   - riquadro `.seebox` subito dopo la tabella delle date ("Seeing the lights by golf cart? … See the evening tours ↓"), con link all'ancora `#tours`. È un invito leggero, senza nomi di piattaforme.
+   - Testi aggiornati: albero di San Pietro "acceso il 7/12", data del controllo 8/12. `modified` 2026-12-08.
+2. Template (build.py, intl.py): la sezione con l'elenco dei tour ha ora `id="tours"`, usabile come ancora in tutte le guide.
+
+**URL toccati:** le 3 pagine di Natale (+ la sezione tour di tutte le guide: solo l'id).
+
+**Prossimo GO:**
+- `affiliate_click` dalle pagine di Natale (il riquadro funziona?);
+- dopo l'8/12 sera, confermare che Popolo e Corso sono accesi;
+- best, notte.
+
 ## 2026-12-07: chiave Viator attiva, foto reali anche nelle guide
 - Shay ha rigenerato la chiave Viator: `/api/viator-photos` risponde 200 e la home mostra 9 foto reali dei tour Viator (cart con turisti), 18 foto tutte diverse.
 - Shay ha caricato i 3 pin del 6/12 (Natale subito, regole e notte programmati).
