@@ -21,6 +21,16 @@ Le voci più recenti stanno in cima.
 
 **URL toccati:** le 3 pagine di Natale (+ la sezione tour di tutte le guide: solo l'id).
 
+**Test "regex dei confronti" (idea letta da Shay su Reddit):**
+- Nelle query degli ultimi 28 giorni non c'è nessuna query con vs/compare/alternative.
+- Nel nostro settore il confronto passa dai nomi degli operatori:
+  - "biga tours": circa 86 impressioni sommate tra la pagina best (pos. 19) e la scheda (pos. 25); la pagina dedicata è a pos. 8 ma ha solo 13 impressioni;
+  - "liv tours / livtours golf cart rome": pos. 46–52;
+  - "rolling rome golf cart tour": pos. 7–13;
+  - "luxurbe": pos. 27;
+  - "cheapest golf cart tour rome".
+- Idee: pagina LivTours (dopo aver verificato i loro tour) e pagina "cheapest".
+
 **Prossimo GO:**
 - `affiliate_click` dalle pagine di Natale (il riquadro funziona?);
 - dopo l'8/12 sera, confermare che Popolo e Corso sono accesi;
