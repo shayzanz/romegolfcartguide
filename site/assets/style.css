@@ -251,7 +251,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 .rv-sum{display:inline-block;cursor:pointer;font-size:.86rem;color:#4a5160;text-decoration:underline dotted;text-underline-offset:3px;line-height:1.35}
 .rv-sum strong{color:#16181d;margin:0 3px}.rv-star{color:#f5a623}.rv-prov{display:block;font-size:.74rem;color:#6b7280;text-decoration:none}
 .rv-dark .rv-sum,.rv-dark .rv-sum strong,.rv-dark .rv-prov{color:#fff}
-.rv-pop{position:absolute;z-index:200;background:#fff;color:#16181d;border:1px solid #e3e6ec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.16);padding:14px 16px;font:14px/1.45 Lato,system-ui,sans-serif;text-align:left}
+.rv-pop{position:absolute;z-index:1000;background:#fff;color:#16181d;border:1px solid #e3e6ec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.16);padding:14px 16px;font:14px/1.45 Lato,system-ui,sans-serif;text-align:left}
 .rv-pop[hidden]{display:none}.rv-pop p{margin:0}.rv-h{font-weight:700;margin-bottom:4px!important}.rv-h a{color:inherit}
 .rv-score{color:#5b6270;margin-bottom:8px!important}.rv-stars{color:#f5a623;letter-spacing:1px}
 .rv-item{margin:0;padding:10px 0;border-top:1px solid #e3e6ec}.rv-text{margin:4px 0!important}.rv-who{color:#5b6270;font-size:.8rem}

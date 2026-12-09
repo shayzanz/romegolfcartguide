@@ -38,7 +38,7 @@ def head(title, desc, path, img, extra_ld=()):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261209">
+<link rel="stylesheet" href="/assets/style.css?v=20261209b">
 {ld}</head>
 <body>
 """
@@ -252,7 +252,7 @@ def home():
     head = re.sub(r'<link href="https://fonts.googleapis.com/css2[^>]*>', NEWF_HOME, head)
     head = head.replace('<meta name="theme-color" content="#1f4fd1">', '<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">')
     write("assets/home.css", re.search(r"<style>(.*?)</style>", p, re.S).group(1).strip() + "\n" + HOME_EXTRA_CSS)
-    head += '<link rel="stylesheet" href="/assets/home.css?v=20261209">\n</head>\n'
+    head += '<link rel="stylesheet" href="/assets/home.css?v=20261209b">\n</head>\n'
     # 2. body from the draft
     body = p[p.index("<body>"):p.index("</body>")]
     body = body.replace('<nav aria-label="Main"><a href="#tours">Tours</a><a href="/golf-cart-tour-rome-price/">Prices</a><a href="/rome-night-golf-cart-tour/">At night</a><a href="#help">Help</a></nav>',
@@ -274,7 +274,7 @@ HOME_EXTRA_CSS = """
 .rv-sum{display:inline-block;cursor:pointer;font-size:.86rem;color:#4a5160;text-decoration:underline dotted;text-underline-offset:3px;line-height:1.35}
 .rv-sum strong{color:#16181d;margin:0 3px}.rv-star{color:#f5a623}.rv-prov{display:block;font-size:.74rem;color:#6b7280;text-decoration:none}
 .rv-dark .rv-sum,.rv-dark .rv-sum strong,.rv-dark .rv-prov{color:#fff}
-.rv-pop{position:absolute;z-index:200;background:#fff;color:#16181d;border:1px solid #e3e6ec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.16);padding:14px 16px;font:14px/1.45 Lato,system-ui,sans-serif;text-align:left}
+.rv-pop{position:absolute;z-index:1000;background:#fff;color:#16181d;border:1px solid #e3e6ec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.16);padding:14px 16px;font:14px/1.45 Lato,system-ui,sans-serif;text-align:left}
 .rv-pop[hidden]{display:none}.rv-pop p{margin:0}.rv-h{font-weight:700;margin-bottom:4px!important}.rv-h a{color:inherit}
 .rv-score{color:#5b6270;margin-bottom:8px!important}.rv-stars{color:#f5a623;letter-spacing:1px}
 .rv-item{margin:0;padding:10px 0;border-top:1px solid #e3e6ec}.rv-text{margin:4px 0!important}.rv-who{color:#5b6270;font-size:.8rem}
