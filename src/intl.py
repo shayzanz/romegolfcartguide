@@ -3,7 +3,7 @@ import html, json, os, re
 import pages_es, pages_de
 
 LANGS = [pages_es, pages_de]
-V = "20261209"
+V = "20261209b"
 LASTMOD = {}
 _M = {"es": ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],
       "de": ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"]}

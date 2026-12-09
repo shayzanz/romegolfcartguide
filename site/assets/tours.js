@@ -247,6 +247,7 @@ function tourRow(t){
     <div>
       <h3>${t.name}</h3>
       <div class="by">${t.by}</div>
+      ${!t.gyg && !t.wa && t.path ? `<div class="rv" data-rvcode="${t.path.split('/').pop().replace(/^d\d+-/,'')}" data-href="${viator(t.path, t.id + '-reviews')}"></div>` : ''}
       <ul class="facts">
         <li>${ICON.clock}${t.dur}</li>
         <li>${ICON.ppl}${kind}</li>

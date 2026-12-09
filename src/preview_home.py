@@ -225,7 +225,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 <footer><div class="wrap"><span>© 2026 RomeGolfCartGuide.com</span><a href="/privacy.html">Privacy</a><a href="/about/">About</a><span>Photos: Unsplash and tour operators</span></div></footer>
 <div class="dock"><a class="btn btn-line" href="#finder">Filters</a><a class="btn btn-blue" href="#tours">See tours</a></div>
 
-<script src="/assets/tours.js?v=20261209"></script>
+<script src="/assets/tours.js?v=20261209b"></script>
 <script>
 (function(){
   var U = function(i,w){return 'https://images.unsplash.com/photo-'+i+'?auto=format&fit=crop&w='+(w||800)+'&q=70'};
@@ -265,7 +265,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     var price = t.price ? 'From <b>$'+t.price+'</b> per person' : '<b>See today\'s price</b>';
     return '<a class="card" data-id="'+t.id+'"'+(t.gyg?'':' data-code="'+vcode(t)+'"')+' href="'+href(t)+'" target="_blank" rel="sponsored nofollow noopener" data-src="card">'+
       '<div class="ph"><img src="'+U(VPHOTO[t.id]||t.img,700)+'" alt="'+(t.alt||'')+'" loading="lazy">'+(t.badge?'<span class="badge'+(t.rank<=2?' sun':'')+'">'+t.badge+'</span>':'')+'</div>'+
-      '<div class="bd"><span class="kind">'+kind+'</span><h3>'+t.name+'</h3>'+
+      '<div class="bd"><span class="kind">'+kind+'</span><h3>'+t.name+'</h3>'+(t.gyg?'':'<span class="rv" data-rvcode="'+vcode(t)+'" data-href="'+viator(t.path, t.id+'-reviews')+'"></span>')+
       (feats.length?'<div class="feat">'+feats.map(function(f){return '<span>'+f+'</span>'}).join('')+'</div>':'')+
       '<div class="price">'+price+'</div></div></a>';
   }

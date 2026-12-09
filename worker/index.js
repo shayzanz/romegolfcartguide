@@ -45,6 +45,71 @@ async function viatorPhotos(url, env, ctx) {
   return res;
 }
 
+
+// ---- Real Viator traveller reviews (same approach as amalficoastboatguide PR 20-22) ----
+// Viator rules: reviews are Viator content, so they must not be indexed (robots.txt disallows /api/,
+// responses carry X-Robots-Tag: noindex, the page loads them with JS only) and the provider is always named.
+// Rating summary from /products/{code}; review texts from /reviews/product (Full access).
+// Only product codes that appear in our tours.js are accepted, so this is not an open proxy.
+const RV_LANGS = { en: "en-US", es: "es-ES", de: "de-DE" };
+const DAY = 86400;
+let CODES = null, CODES_AT = 0;
+function rvJson(data, maxAge) {
+  return new Response(JSON.stringify(data), { headers: { "content-type": "application/json; charset=utf-8", "x-robots-tag": "noindex", "cache-control": maxAge ? `public, max-age=${maxAge}` : "no-store" } });
+}
+async function ourCodes(env) {
+  if (CODES && Date.now() - CODES_AT < 3600e3) return CODES;
+  const r = await env.ASSETS.fetch(new Request("https://romegolfcartguide.com/assets/tours.js"));
+  const t = r.ok ? await r.text() : "";
+  CODES = new Set([...t.matchAll(/d\d+-([0-9A-Za-z]+)'/g)].map(m => m[1])); CODES_AT = Date.now();
+  return CODES;
+}
+function clip(t, n) {
+  t = String(t || "").replace(/\s+/g, " ").trim();
+  if (t.length <= n) return t;
+  const c = t.slice(0, n);
+  return c.slice(0, Math.max(c.lastIndexOf(" "), n - 20)).replace(/[\s,.;:!-]+$/, "") + "…";
+}
+async function viatorReviews(url, env, ctx) {
+  const code = url.searchParams.get("code") || "";
+  const lang = RV_LANGS[url.searchParams.get("lang")] ? url.searchParams.get("lang") : "en";
+  if (!/^[0-9A-Za-z]{2,20}$/.test(code) || !(await ourCodes(env)).has(code)) return rvJson({ error: "unknown code" }, 0);
+  if (!env.VIATOR_API_KEY) return rvJson({ product: null, reviews: [] }, 600);
+  const KEY = String(env.VIATOR_API_KEY).trim();
+  const cache = caches.default;
+  const key = new Request(`https://cache.internal/rgcg-reviews-v1?code=${code}&lang=${lang}`);
+  const hit = await cache.match(key);
+  if (hit) return hit;
+  const H = { "exp-api-key": KEY, "Accept": "application/json;version=2.0", "Accept-Language": RV_LANGS[lang] };
+  const pr = await fetch(`https://api.viator.com/partner/products/${code}`, { headers: H });
+  if (!pr.ok) return rvJson({ product: null, reviews: [], status: pr.status }, 600);
+  const p = await pr.json();
+  const rv = p.reviews || {};
+  if (!rv.totalReviews || !rv.combinedAverageRating) {
+    const res = rvJson({ product: null, reviews: [] }, DAY);
+    ctx.waitUntil(cache.put(key, res.clone()));
+    return res;
+  }
+  const providers = [...new Set((rv.sources || []).filter(x => x.totalCount > 0).map(x => x.provider))];
+  const product = { code, title: p.title || "", rating: Math.round(rv.combinedAverageRating * 10) / 10, count: rv.totalReviews, providers: providers.length ? providers : ["VIATOR"] };
+  let reviews = [], rstatus = 0;
+  const base = { productCode: code, count: 10, start: 1, provider: "ALL", reviewsForNonPrimaryLocale: true, showMachineTranslated: true };
+  const post = (b) => fetch("https://api.viator.com/partner/reviews/product", { method: "POST", headers: { ...H, "Content-Type": "application/json" }, body: JSON.stringify(b) });
+  let rr = await post({ ...base, sortBy: "MOST_HELPFUL_PER_LANGUAGE" });
+  if (rr.status === 400) rr = await post({ ...base, sortBy: "MOST_RECENT" });
+  rstatus = rr.status;
+  if (rr.ok) {
+    const rd = await rr.json();
+    reviews = (rd.reviews || []).filter(x => x && x.text && x.rating).slice(0, 3).map(x => ({
+      name: clip(x.userName || "", 40), rating: x.rating, title: clip(x.title || "", 80), text: clip(x.text, 260),
+      date: String(x.publishedDate || x.submissionDate || "").slice(0, 10), provider: x.provider || "VIATOR", translated: !!x.machineTranslated,
+    }));
+  }
+  const res = rvJson({ product, reviews, rstatus }, rstatus === 200 ? DAY : 3600);
+  ctx.waitUntil(cache.put(key, res.clone()));
+  return res;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -53,6 +118,9 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     if (url.pathname === "/api/viator-photos") return viatorPhotos(url, env, ctx);
+    if (url.pathname === "/api/viator/reviews") {
+      try { return await viatorReviews(url, env, ctx); } catch (e) { return rvJson({ product: null, reviews: [], error: "upstream" }, 300); }
+    }
     return env.ASSETS.fetch(request);
   },
 };

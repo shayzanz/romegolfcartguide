@@ -139,6 +139,7 @@ def build(head, NAV, footer, U, SITE, write):
     <div class="crumbs"><a href="/">Home</a> / <a href="/#tours">Tours</a> / {html.escape(t['by'])}</div>
     <h1>{html.escape(t['name'])}</h1>
     <p>{html.escape(t['dur'])} · {kind} · {'Hotel pickup available' if t['pickup'] else 'Meeting point in the center'}</p>
+    {('<div class="rv rv-dark" data-rvcode="' + t['path'].split('/')[-1].split('-',1)[1] + '" data-href="https://www.viator.com/' + t['path'] + '?pid=P00328677&amp;mcid=42383&amp;medium=link&amp;campaign=rgcg-' + t['id'] + '-reviews"></div>') if (not t.get('gyg') and not t.get('wa') and t.get('path')) else ''}
   </div>
 </section>
 <section class="section">

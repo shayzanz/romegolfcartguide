@@ -38,7 +38,7 @@ def head(title, desc, path, img, extra_ld=()):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261208">
+<link rel="stylesheet" href="/assets/style.css?v=20261209">
 {ld}</head>
 <body>
 """
@@ -79,7 +79,7 @@ def footer():
 </footer>
 
 <a class="fab js-wa" href="#" data-msg="Hi! I'd like help choosing a golf cart tour in Rome." aria-label="Chat with us on WhatsApp">{WA_ICON.replace('width="18" height="18" ','')}</a>
-<script src="/assets/tours.js?v=20261209"></script>
+<script src="/assets/tours.js?v=20261209b"></script>
 </body>
 </html>
 """
@@ -252,7 +252,7 @@ def home():
     head = re.sub(r'<link href="https://fonts.googleapis.com/css2[^>]*>', NEWF_HOME, head)
     head = head.replace('<meta name="theme-color" content="#1f4fd1">', '<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">')
     write("assets/home.css", re.search(r"<style>(.*?)</style>", p, re.S).group(1).strip() + "\n" + HOME_EXTRA_CSS)
-    head += '<link rel="stylesheet" href="/assets/home.css?v=20261201c">\n</head>\n'
+    head += '<link rel="stylesheet" href="/assets/home.css?v=20261209">\n</head>\n'
     # 2. body from the draft
     body = p[p.index("<body>"):p.index("</body>")]
     body = body.replace('<nav aria-label="Main"><a href="#tours">Tours</a><a href="/golf-cart-tour-rome-price/">Prices</a><a href="/rome-night-golf-cart-tour/">At night</a><a href="#help">Help</a></nav>',
@@ -264,11 +264,23 @@ def home():
     links = "".join(f'<li><a href="/{q["slug"]}/">{html.escape(q["h1"])}</a></li>' for q in PAGES)
     allg = f'<section id="guides"><div class="wrap"><div class="shead"><div><h2>Guides before you book</h2></div></div><ul class="glist">{links}</ul></div></section>'
     body = body.replace('  <section id="help"', faq + "\n" + allg + "\n  <section id=\"help\"", 1)
-    body = body.replace('<script src="/assets/tours.js?v=20261209"></script>', '<script src="/assets/i18n.js?v=20261202"></script>\n<script src="/assets/tours.js?v=20261209"></script>')
+    body = body.replace('<script src="/assets/tours.js?v=20261209b"></script>', '<script src="/assets/i18n.js?v=20261202"></script>\n<script src="/assets/tours.js?v=20261209b"></script>')
     return head + body + "</body>\n</html>\n"
 
 NEWF_HOME = '<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">'
 HOME_EXTRA_CSS = """
+/* real Viator reviews (reviews.js) */
+.rv{display:block;margin:6px 0 2px;min-height:0}
+.rv-sum{display:inline-block;cursor:pointer;font-size:.86rem;color:#4a5160;text-decoration:underline dotted;text-underline-offset:3px;line-height:1.35}
+.rv-sum strong{color:#16181d;margin:0 3px}.rv-star{color:#f5a623}.rv-prov{display:block;font-size:.74rem;color:#6b7280;text-decoration:none}
+.rv-dark .rv-sum,.rv-dark .rv-sum strong,.rv-dark .rv-prov{color:#fff}
+.rv-pop{position:absolute;z-index:200;background:#fff;color:#16181d;border:1px solid #e3e6ec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.16);padding:14px 16px;font:14px/1.45 Lato,system-ui,sans-serif;text-align:left}
+.rv-pop[hidden]{display:none}.rv-pop p{margin:0}.rv-h{font-weight:700;margin-bottom:4px!important}.rv-h a{color:inherit}
+.rv-score{color:#5b6270;margin-bottom:8px!important}.rv-stars{color:#f5a623;letter-spacing:1px}
+.rv-item{margin:0;padding:10px 0;border-top:1px solid #e3e6ec}.rv-text{margin:4px 0!important}.rv-who{color:#5b6270;font-size:.8rem}
+.rv-ft{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline;border-top:1px solid #e3e6ec;padding-top:10px}
+.rv-all{font-weight:700;color:#1f4fd1}.rv-src{color:#5b6270;font-size:.78rem}
+
 /* added in build.py: language switcher, seasonal strip, FAQ, WhatsApp fab */
 .top nav{align-items:center}
 .top .phone{color:var(--ink)}
@@ -326,26 +338,36 @@ write("sitemap.xml", sm)
 
 write("robots.txt", f"""User-agent: *
 Allow: /
+Disallow: /api/
 
 # AI search and assistants are welcome
 User-agent: GPTBot
 Allow: /
+Disallow: /api/
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /api/
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /api/
 User-agent: PerplexityBot
 Allow: /
+Disallow: /api/
 User-agent: ClaudeBot
 Allow: /
+Disallow: /api/
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /api/
 User-agent: Google-Extended
 Allow: /
+Disallow: /api/
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /api/
 User-agent: Bingbot
 Allow: /
+Disallow: /api/
 
 Sitemap: {SITE}/sitemap.xml
 """)
@@ -413,7 +435,9 @@ for _root, _, _files in os.walk(OUT):
                 _h = _h.replace("</body>", _tag + "\n</body>", 1)
             if "tours.js" in _h and "quiz.js" not in _h:
                 _h = _h.replace("</body>", '<script src="/assets/quiz.js?v=20261201c" defer></script>\n</body>', 1)
-                open(_p, "w").write(_h)
+            if ("tours.js" in _h or "data-rvcode" in _h) and "reviews.js" not in _h:
+                _h = _h.replace("</body>", '<script src="/assets/reviews.js?v=20261209" defer></script>\n</body>', 1)
+            open(_p, "w").write(_h)
 
 # ---- seasonal strip on the guides most related to Christmas ----
 if SEASON_ON:

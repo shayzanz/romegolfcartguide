@@ -245,3 +245,15 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 .xcard span{color:#5b6270;font-size:.9rem}.xcard em{font-style:normal;font-weight:700;color:#1f4fd1;margin-top:auto}
 .seebox{background:#f2f5ff;border:1px solid #d9e2ff;border-radius:12px;padding:16px 18px;margin:24px 0;line-height:1.5}
 .seebox a{font-weight:700;white-space:nowrap}
+
+/* real Viator reviews (reviews.js) */
+.rv{display:block;margin:6px 0 2px;min-height:0}
+.rv-sum{display:inline-block;cursor:pointer;font-size:.86rem;color:#4a5160;text-decoration:underline dotted;text-underline-offset:3px;line-height:1.35}
+.rv-sum strong{color:#16181d;margin:0 3px}.rv-star{color:#f5a623}.rv-prov{display:block;font-size:.74rem;color:#6b7280;text-decoration:none}
+.rv-dark .rv-sum,.rv-dark .rv-sum strong,.rv-dark .rv-prov{color:#fff}
+.rv-pop{position:absolute;z-index:200;background:#fff;color:#16181d;border:1px solid #e3e6ec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.16);padding:14px 16px;font:14px/1.45 Lato,system-ui,sans-serif;text-align:left}
+.rv-pop[hidden]{display:none}.rv-pop p{margin:0}.rv-h{font-weight:700;margin-bottom:4px!important}.rv-h a{color:inherit}
+.rv-score{color:#5b6270;margin-bottom:8px!important}.rv-stars{color:#f5a623;letter-spacing:1px}
+.rv-item{margin:0;padding:10px 0;border-top:1px solid #e3e6ec}.rv-text{margin:4px 0!important}.rv-who{color:#5b6270;font-size:.8rem}
+.rv-ft{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline;border-top:1px solid #e3e6ec;padding-top:10px}
+.rv-all{font-weight:700;color:#1f4fd1}.rv-src{color:#5b6270;font-size:.78rem}

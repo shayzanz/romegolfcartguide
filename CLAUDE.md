@@ -26,6 +26,12 @@ Claude è il responsabile della crescita SEO + GEO/AEO (traffico da Google e dal
   - Regola foto: nella stessa pagina ogni foto compare una sola volta (tours.js: mappa `PHOTO` + `SPARE`, salta le foto già usate nella pagina). Tour Viator: foto reale via API (chiave attiva dal 7/12/2026), sia in home sia nelle guide (tours.js, `img[data-vcode]`). Il widget GYG non si usa più (dal 1/12, decisione di Shay: niente "Powered by GetYourGuide").
   - **Niente nomi GetYourGuide/Viator e niente frasi sulle commissioni nelle pagine visibili** (decisione di Shay, 1/12/2026). Pulsanti neutri ("See dates & book", "See more golf cart tours"). Le informazioni su piattaforme e commissioni stanno solo nella privacy policy (sezione `#how-we-earn`). I link restano `rel="sponsored nofollow"`.
   - Tour Vespa/Fiat 500: card statiche da `src/extra_tours.py` (dati controllati il 1/12/2026).
+  - **Recensioni vere Viator (dal 9/12/2026, richiesta di Shay, stesso codice di amalficoastboatguide PR 20–22):**
+    - Worker `/api/viator/reviews?code=<code>&lang=en|es|de`: rating da `/products/{code}` e testi da `/reviews/product` (Full access). Accetta solo codici presenti in tours.js; cache 1 giorno (1 ora se i testi sono rifiutati); `X-Robots-Tag: noindex`.
+    - robots.txt: `Disallow: /api/` per tutti gli user-agent.
+    - Client: `site/assets/reviews.js` (defer, aggiunto da build.py dove c'è tours.js o `data-rvcode`). Mostra "★ 4.9 (584 reviews) · Reviews from Viator" sotto il titolo dei tour Viator (home, guide, /tour/), con riquadro al passaggio del mouse o al tocco: 2 recensioni e "Read all reviews" (campagna `rgcg-<id>-reviews`).
+    - Se l'API non risponde non mostra niente. Mai recensioni inventate. Nel riquadro la fonte (Viator/Tripadvisor) è indicata: eccezione voluta da Shay alla regola "niente nomi delle piattaforme", ed è richiesta anche da Viator.
+    - I tour GetYourGuide non hanno recensioni Viator: niente riquadro.
 - `site/`: il sito pubblicato. Non c'è build lato host: si genera in locale con build.py e si committa `site/`. Cache degli asset in `site/_headers`.
 - `src/build.py`: genera tutto il sito. Si lancia con `python3 src/build.py` dalla root del repo (serve node per `tourpages.py`).
   - `src/pages.py`: guide in inglese (slug, title, desc, h1, body HTML, faqs, tours, related, immagini Unsplash per ID).

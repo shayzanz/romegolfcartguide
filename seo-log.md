@@ -2,6 +2,12 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-09 (pomeriggio): recensioni vere Viator sulle card (richiesta di Shay)
+- Ripreso il codice di amalficoastboatguide (PR 20–22) e adattato: endpoint `/api/viator/reviews?code=` con whitelist dei codici di tours.js, `reviews.js` con riquadro posizionato fuori dalla card (le card della home sono link `<a>`).
+- Punti di inserimento: home EN/ES/DE (card), elenchi tour delle guide (tours.js), pagine /tour/<id>/ (testata).
+- robots.txt: `Disallow: /api/`. Bugfix in build.py: consent.js ora viene scritto anche nelle pagine senza tours.js (prima il file veniva salvato solo quando si aggiungeva il quiz).
+- Test in locale con risposta finta: riquadro ok con hover su desktop e tocco su mobile, nessuna navigazione involontaria cliccando il voto, link con pid/mcid e campagna `-reviews`.
+
 ## 2026-12-09: GO #11, pagina LivTours e nuovo tour in elenco
 **Dati visti:**
 - GA4 3–8/12: sessioni dalle pagine di Natale e dalla best, nessun `affiliate_click` RGCG; i dati del 7–8/12 arrivano con ritardo.
