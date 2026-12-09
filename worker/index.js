@@ -13,6 +13,15 @@ async function viatorPhotos(url, env, ctx) {
   const cache = caches.default;
   const hit = debug ? null : await cache.match(url.toString());
   if (hit) return hit;
+  if (debug && url.searchParams.get("info") === "1") {
+    const code = (url.searchParams.get("codes") || "").split(",")[0];
+    if (!/^[0-9A-Za-z]{2,20}$/.test(code)) return empty();
+    const r = await fetch(`https://api.viator.com/partner/products/${code}`, { headers: { "exp-api-key": KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" } });
+    if (!r.ok) return new Response(JSON.stringify({ status: r.status }), { headers: { "content-type": "application/json" } });
+    const p = await r.json();
+    const info = { title: p.title, reviews: p.reviews && { total: p.reviews.totalReviews, avg: p.reviews.combinedAverageRating }, duration: p.itinerary && p.itinerary.duration, status: p.status, maxTravelers: p.bookingRequirements && p.bookingRequirements.maxTravelersPerBooking, options: (p.productOptions || []).map(o => o.title), cancel: p.cancellationPolicy && p.cancellationPolicy.description };
+    return new Response(JSON.stringify(info), { headers: { "content-type": "application/json" } });
+  }
   const codes = (url.searchParams.get("codes") || "").split(",").filter(c => /^[0-9A-Za-z]{2,20}$/.test(c)).slice(0, 30);
   const out = {}, status = {};
   await Promise.all(codes.map(async (code) => {
