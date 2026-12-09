@@ -941,7 +941,7 @@ def VI(path, cid, text, cls="btn"):
 PAGES += [
 dict(
 slug="biga-tours-rome-golf-cart",
-modified="2026-11-23",
+modified="2026-12-09",
 nav="Biga Tours compared",
 title="Biga Tours Rome: Golf Cart Tours, Prices & How They Compare (2026)",
 desc="Biga Tours runs small-group golf cart tours from an office by the Pantheon: Express (1.5 h), City Highlights (2.5 h) and Catacombs & Appian Way. Prices, stops, what's included and alternatives.",
@@ -978,6 +978,7 @@ body="""
 <ul>
 <li>You need <b>hotel pickup</b>, for example with older travellers or small children. See <a href="/golf-cart-tour-rome-hotel-pickup/">golf cart tours with hotel pickup</a>.</li>
 <li>You want a <b>cart just for your group</b> and your own pace. See <a href="/private-golf-cart-tour-rome/">private golf cart tours compared</a>.</li>
+<li>You'd like a <b>smaller group</b>: <a href="/livtours-golf-cart-tour-rome/">LivTours</a> caps its shared tour at 6 people.</li>
 <li>You're travelling with a <b>baby under 2</b>. Some private operators accept infants, so ask when you book.</li>
 <li>You want to see Rome <b>after dark</b>. See <a href="/rome-night-golf-cart-tour/">evening golf cart tours</a>.</li>
 </ul>
@@ -1063,5 +1064,64 @@ faqs=[
 ("How do I know a golf cart operator is legal?","Book a tour online with a written confirmation and plenty of reviews, and avoid drivers who offer rides on the street. Police checks in 2026 have focused on carts carrying tourists without the right licence."),
 ],
 related=["best-golf-cart-tours-rome","private-golf-cart-tour-rome","is-a-golf-cart-tour-in-rome-worth-it","golf-cart-tour-rome-hotel-pickup"],
+),
+]
+
+PAGES += [
+dict(
+slug="livtours-golf-cart-tour-rome",
+modified="2026-12-09",
+nav="LivTours compared",
+title="LivTours Golf Cart Tour Rome: Max 6 People, Private Option & How It Compares",
+desc="LivTours' Rome golf cart tour: 3 hours from Piazza della Repubblica, groups of at most 6, a private option and an evening version with drinks. Rated 5.0/5 from 2,892 reviews. What's included and alternatives.",
+h1="LivTours golf cart tour in Rome: what you get and how it compares",
+lead="LivTours runs one of the most reviewed golf cart tours in Rome. Here is how it works, who it suits, and when another tour fits better.",
+img="1654874106386-c81a5cd7007a", img_alt="A square in central Rome",
+answer="LivTours' 'Rome on a Golf Cart' tour lasts 3 hours and starts in front of Palazzo Naiadi in Piazza della Repubblica. Groups are capped at 6 people, and you can upgrade to a private cart for just your group or choose a version with drinks. It's rated 5.0 out of 5 from 2,892 reviews, with free cancellation up to 24 hours before. Hotel pickup isn't included in the standard tour.",
+body="""
+<p class="disclose" style="margin-top:0">We're not affiliated with LivTours. Rating, length, options and cancellation terms come from the tour's booking page and were checked on 9 December 2026. Other details come from the operator's own tour pages. Prices change with dates and group size, so check the final price when you book.</p>
+
+<h2>LivTours' golf cart tours at a glance</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Option</th><th>Length</th><th>Group</th><th>Good to know</th></tr></thead>
+<tbody>
+<tr><td><b>Semi-private tour</b><br><small>Rated 5.0/5 from 2,892 reviews</small></td><td>3 h</td><td>Up to 6 people</td><td>The standard tour: about 20 landmarks and a few panoramic stops</td></tr>
+<tr><td><b>Private tour</b></td><td>3 h</td><td>Just your group</td><td>Start time to suit you. The operator also offers hotel pickup by golf cart as a paid extra</td></tr>
+<tr><td><b>Semi-private tour with drinks</b></td><td>3 h</td><td>Up to 6 people</td><td>Drinks and snacks on board, good in the early evening</td></tr>
+</tbody>
+</table></div>
+
+<h2>How the tour works</h2>
+<ul>
+<li><b>Meeting point:</b> in front of Palazzo Naiadi in Piazza della Repubblica, near Termini station. The guide waits with the cart and a LivTours sign.</li>
+<li><b>Route:</b> the main sights from the outside, such as the Colosseum, Pantheon, Trevi Fountain, Spanish Steps and Piazza Venezia, plus quieter corners and viewpoints you'd skip on foot.</li>
+<li><b>Group size:</b> at most 6 people per guide, which is smaller than many shared tours (some take up to 14 people in two carts).</li>
+<li><b>Cancellation:</b> free up to 24 hours before the start.</li>
+<li><b>Families:</b> the operator also runs a private family version with a games and puzzle booklet for children, and offers a free child seat if you ask when booking.</li>
+</ul>
+
+<h2>Is LivTours a good choice?</h2>
+<p><b>A good fit if</b> you want a small group without paying for a private tour, or you'd like to start near Termini. With a cap of 6 people you can ask questions easily, and the private upgrade is there if you'd rather have the cart to yourselves.</p>
+<p><b>Look at other options if:</b></p>
+<ul>
+<li>You want the <b>lowest price</b> or a shorter ride: shared tours from about 1.5 hours cost less. See <a href="/golf-cart-tour-rome-price/">golf cart tour prices in Rome</a>.</li>
+<li>You're staying near the <b>Pantheon</b> rather than Termini: <a href="/biga-tours-rome-golf-cart/">Biga Tours</a> starts there.</li>
+<li>You need <b>hotel pickup included</b>: see <a href="/golf-cart-tour-rome-hotel-pickup/">golf cart tours with hotel pickup</a>.</li>
+<li>You want to go <b>after dark</b>: compare <a href="/rome-night-golf-cart-tour/">evening golf cart tours</a>.</li>
+</ul>
+
+<h2>See dates for the LivTours tour</h2>
+<p style="display:flex;gap:10px;flex-wrap:wrap">""" + VI("tours/Rome/Rome-on-a-Golf-Cart-Semi-Private-Tour/d511-6718P69", "livtours-semi", "Semi-private or private (3 h): see dates") + """</p>
+""",
+tours="classic", tours_title="Other golf cart tours to compare",
+faqs=[
+("Where does the LivTours golf cart tour start?","In front of Palazzo Naiadi in Piazza della Repubblica, near Termini station. The guide waits there with the golf cart and a LivTours sign."),
+("How many people are on a LivTours golf cart tour?","At most 6 people per group on the semi-private tour. You can also upgrade to a private tour for just your group."),
+("How long is the LivTours golf cart tour?","3 hours, for the semi-private, private and drinks versions."),
+("Is the LivTours golf cart tour worth it?","It's rated 5.0 out of 5 from 2,892 reviews (checked on 9 December 2026). It suits travellers who want a small group and a full 3-hour route. If you want a shorter or cheaper ride, a 1.5-hour shared tour costs less."),
+("Does LivTours pick you up from your hotel?","Not on the standard tour, which starts in Piazza della Repubblica. On the private tour the operator offers golf cart hotel pickup as a paid extra."),
+("Can I cancel a LivTours golf cart tour?","Yes. Cancellation is free up to 24 hours before the start."),
+],
+related=["best-golf-cart-tours-rome","biga-tours-rome-golf-cart","private-golf-cart-tour-rome","golf-cart-tour-rome-price"],
 ),
 ]

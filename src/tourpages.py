@@ -24,6 +24,7 @@ OPERATORS = {"Biga Tours", "Rolling Rome", "IterItaly"}
 def guide_for(t):
     """The guide that best matches a tour, with a descriptive anchor."""
     if t.get("by") == "Biga Tours": return "/biga-tours-rome-golf-cart/", "all Biga Tours golf cart tours compared"
+    if t.get("by") == "LivTours": return "/livtours-golf-cart-tour-rome/", "the LivTours golf cart tour and how it compares"
     if t.get("catacombs"): return "/catacombs-appian-way-golf-cart-tour/", "Appian Way and catacombs golf cart tours compared"
     if t.get("cruise") or t["id"] == "cruise": return "/civitavecchia-cruise-golf-cart-tour-rome/", "golf cart tours from Civitavecchia cruise port"
     if t.get("night") and t["id"] != "custom": return "/rome-night-golf-cart-tour/", "evening and night golf cart tours in Rome"
@@ -74,10 +75,11 @@ ROUTE_FOR = {
  'city-center-private':'classic','four-hours':'vatican','private-gelato':'classic','pinnacle':'borghese',
  'tailorable':'classic','gyg-vip-trevi':'trevi','gyg-private-highlights':'classic','gyg-trevi-group':'trevi',
  'gyg-private-local':'classic','gyg-express':'express','gyg-night':'night','gyg-aperitivo':'evening',
- 'gyg-catacombs-private':'catacombs','gyg-aqueducts':'aqueducts','cruise':'classic',
+ 'gyg-catacombs-private':'catacombs','gyg-aqueducts':'aqueducts','cruise':'classic','livtours-semi':'classic',
 }
 EXTRA = {
  'cruise': "<p>The day starts with a private transfer from Civitavecchia port (about 80 km, 1–1.5 hours each way). The map shows the part of the day spent by golf cart in Rome.</p>",
+ 'livtours-semi': "<p>The tour starts in front of Palazzo Naiadi in Piazza della Repubblica, near Termini station. The map shows the typical sights on the route; the exact order is up to the guide.</p>",
  'biga-express': "<p>The tour starts from the operator's office near the Pantheon and ends outside the Colosseum. Carts seat 7 and a tour runs with up to two carts.</p>",
  'rolling-private': "<p>Because it's private, the route is yours to change: tell the guide which sights matter most. Half-day tours usually cover 6–8 sights; the full-day version covers roughly twice as many with a lunch break.</p>",
 }

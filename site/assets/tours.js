@@ -21,6 +21,13 @@ const TOURS = [
     text:'Pick the sights you care about, or let your guide plan the route. They collect you from your hotel in the center, and bigger families can book two carts (up to 14 people).',
     incl:['Hotel pickup','Your own route','Full-day option with lunch'], note:'Free cancellation 24 h',
     path:'tours/Rome/Rome-by-Golf-Cart-Private-Tour/d511-7377P1' },
+  { id:'livtours-semi', rank:4, badge:'5.0 · 2,892 reviews',
+    name:'Rome on a Golf Cart: Semi-Private Tour', by:'LivTours',
+    type:'both', hours:3, dur:'3 h', price:null, pickup:false, treat:false, maxGroup:6,
+    img:'1654670027962-bbfa198e02f7', alt:'Street in the center of Rome',
+    text:'Small groups of up to 6 people, or book the cart just for your group. Three hours past around 20 landmarks, starting from Piazza della Repubblica. A version with drinks on board is also offered.',
+    incl:['Max 6 per group','Private option','Drinks option'], note:'Free cancellation 24 h',
+    path:'tours/Rome/Rome-on-a-Golf-Cart-Semi-Private-Tour/d511-6718P69' },
   { id:'biga-express', rank:2, badge:'Lowest price',
     name:'Rome Express Golf Cart Tour', by:'Biga Tours',
     type:'group', hours:1.5, dur:'1.5 h', price:69, pickup:false, treat:false, maxGroup:14, kids:true,
@@ -213,7 +220,7 @@ const PHOTO = {
   'gyg-private-local':['1680040436512-8d786dd37758','Narrow street in the historic center'], 'gyg-express':['1610412215329-a4ce5c25b9bb','Bridge over the Tiber'],
   'gyg-night':['1722312864179-d4c4c5ac05bb','The Colosseum lit up at night'], 'gyg-aperitivo':['1647953815782-647b79f68bba','Tables on a Roman street in the evening'],
   'gyg-catacombs-private':['1744743128383-61d87063bbcb','Old street in Rome'], 'gyg-aqueducts':['1678970388666-e50b8006ab51','Roman Forum at night'],
-  'cruise':['1598275452245-bd4ee1a97694','Cruise ship in port'], 'custom':['1640001939171-15abc7db1bd0','Horse carriage on a street in Rome']
+  'cruise':['1598275452245-bd4ee1a97694','Cruise ship in port'], 'livtours-semi':['1654670027962-bbfa198e02f7','Street in the center of Rome'], 'custom':['1640001939171-15abc7db1bd0','Horse carriage on a street in Rome']
 };
 const SPARE = [['1654170480422-685588210ab4','Street in Rome'],['1462747772350-460bb4aad7f4','The Colosseum'],['1645636648681-c4460c78c8c4','City street in Rome'],['1665511089451-2ea8f9116fe4','Busy street in Rome'],['1654670027962-bbfa198e02f7','Street in the center of Rome'],['1662004478019-368457f9a90a','Street in Rome'],['1615413640916-2f377670fac6','Old building in Rome'],['1654874106386-c81a5cd7007a','Square in Rome'],['1691287850810-00fe9fa14c28','Scooters parked on a Roman street']];
 const USED = new Set(((document.body.innerHTML || "").match(/photo-[0-9]+-[0-9a-f]+/g) || []).map(x => x.slice(6)));

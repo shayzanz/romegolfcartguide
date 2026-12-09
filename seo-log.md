@@ -2,6 +2,30 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-09: GO #11, pagina LivTours e nuovo tour in elenco
+**Dati visti:**
+- GA4 3–8/12: sessioni dalle pagine di Natale e dalla best, nessun `affiliate_click` RGCG; i dati del 7–8/12 arrivano con ritardo.
+- Query di confronto (vedi la voce dell'8/12): "liv tours / livtours golf cart rome" pos. 46–52, senza una pagina dedicata.
+
+**Fatto:**
+1. Worker: endpoint di debug `?debug=1&info=1&codes=<code>`, che legge da Viator titolo, recensioni, durata, opzioni e cancellazione di un prodotto. Serve per verificare i rating senza passare dal sito.
+2. **Nuovo tour in tours.js: `livtours-semi`** (Viator 6718P69).
+   - Dati da Viator, controllati il 9/12: "Rome on a Golf Cart Semi-Private Tour Max 6 with Private Option", 5.0 (4.98) su 2,892 recensioni, 3 h, opzioni semi-privato / privato / con drink, cancellazione gratuita 24 h.
+   - Prezzo non mostrato ("see today's price").
+   - Home: 19 tour (testi "19" in EN/ES/DE). Scheda /tour/livtours-semi/ con percorso classico e partenza da Piazza della Repubblica.
+3. **Nuova pagina /livtours-golf-cart-tour-rome/** (EN):
+   - tabella delle opzioni, come funziona (Palazzo Naiadi, max 6, cancellazione), per chi è, alternative;
+   - pulsante Viator `rgcg-livtours-semi`, 6 FAQ, elenco tour "classic".
+   - Fonti: Viator API per rating e opzioni, livtours.com per punto d'incontro, pickup a pagamento sul privato e libretto per famiglie.
+4. Pagina Biga: aggiunto il link a LivTours ("smaller group"). `modified` 2026-12-09.
+
+**URL toccati:** /livtours-golf-cart-tour-rome/ (nuova), /tour/livtours-semi/ (nuova), /biga-tours-rome-golf-cart/, home EN/ES/DE (numero di tour).
+
+**Prossimo GO:**
+- posizione di "livtours golf cart rome";
+- Natale "acceso";
+- idea della pagina "cheapest".
+
 ## 2026-12-08: GO #10, Natale: dalle visite ai clic sui tour
 **Dati visti (Search Console, 7 giorni):**
 - Natale:
