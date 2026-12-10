@@ -15,6 +15,11 @@ GELATO = "1723248954986-5c24d9333f94"
 VATICAN = "1748189748849-bda21f8e1e43"
 CRUISE = "1598275452245-bd4ee1a97694"
 
+def VI(path, cid, text, cls="btn"):
+    return (f'<a class="{cls}" href="https://www.viator.com/{path}?pid=P00328677&mcid=42383&medium=link&campaign=rgcg-{cid}" '
+            f'target="_blank" rel="sponsored nofollow noopener">{text}</a>')
+
+
 PAGES = [
 dict(
 slug="best-golf-cart-tours-rome",
@@ -186,7 +191,7 @@ related=["private-golf-cart-tour-rome","golf-cart-tour-rome-seniors","golf-cart-
 # ------------------------------------------------------------------
 dict(
 slug="golf-cart-tour-rome-price",
-modified="2026-11-20",
+modified="2026-12-10",
 nav="Prices",
 title="How Much Is a Golf Cart Tour in Rome? Prices Compared (2026)",
 desc="Golf cart tour prices in Rome: small group from about $69, private from about $81 per person, full day and cruise excursions. What's included and how to save.",
@@ -208,6 +213,18 @@ body="""
 <tr><td>Cruise day trip from Civitavecchia</td><td>About 8 h</td><td>From about €790 per group</td></tr>
 </tbody></table></div>
 <p>Prices are the lowest "from" prices listed by sellers in 2026. The final price depends on your date, group size and options.</p>
+
+<h2>The cheapest golf cart tours in Rome</h2>
+<p>If price matters most, these are the three lowest-priced tours we compare. Prices are per person, as listed in November 2026.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Tour</th><th>Length</th><th>From</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td><b>Rome Express</b> (shared, Biga Tours)</td><td>1.5 h</td><td>$69 pp</td><td>Short on time or budget: the main sights in one go</td></tr>
+<tr><td><b>Private tour of the city center</b></td><td>About 3 h</td><td>$81 pp</td><td>The cheapest way to have a cart just for your group</td></tr>
+<tr><td><b>4-hour sightseeing tour</b> (private or group)</td><td>3.5–4 h</td><td>$106 pp</td><td>Most sights per dollar, with hotel pickup</td></tr>
+</tbody></table></div>
+<p style="display:flex;gap:10px;flex-wrap:wrap">""" + VI("tours/Rome/Golf-Cart-Driving-Tour-Rome-Express/d511-387632P6", "biga-express", "Rome Express (1.5 h): see dates") + VI("tours/Rome/Golf-Cart-Tour-Private-Experience-of-Romes-City-Center/d511-133237P6", "city-center-private", "Private city center (3 h): see dates", "btn btn-line") + """</p>
+<p>A cheap tour isn't always the best value: per hour, the 4-hour tour costs less than the 1.5-hour express. Shared tours are cheapest for 1–3 people; from 5 people a private cart priced per group often costs less per head.</p>
 
 <h2>What's usually included</h2>
 <ul>
@@ -236,7 +253,7 @@ tours="cheap",
 faqs=[
 ("How much is a golf cart tour in Rome per person?","About $69 per person for a 1.5-hour shared tour, about $100–150 for a classic 3-hour shared tour, and about $81–230 per person on private tours, depending on group size."),
 ("How much is a private golf cart tour in Rome?","Roughly $400–800 for the whole cart for 2.5–3 hours, usually with hotel pickup. Per person it gets cheaper the more people share the cart."),
-("What's the cheapest golf cart tour in Rome?","Shared express tours of about 1.5 hours start from around $69 per person."),
+("What's the cheapest golf cart tour in Rome?","The cheapest is Biga Tours' 1.5-hour shared Rome Express, from about $69 per person (November 2026). The cheapest private option is a 3-hour private tour of the city center from about $81 per person."),
 ("Is a golf cart tour in Rome worth the money?","For most first-time visitors, yes: you see 6–8 major sights in about 3 hours without walking 10+ km, which is especially useful in summer heat or with kids and older travellers."),
 ("Do I need to pay entry tickets?","Not for the standard tour, which stops outside the monuments. Tickets are extra if you want to go inside the Colosseum or museums."),
 ("Should I tip?","It's optional. €5–10 per person, or about 10% on a private tour, is common."),
@@ -933,10 +950,6 @@ faqs=[
 related=["rome-night-golf-cart-tour","rome-golf-cart-food-tour","best-golf-cart-tours-rome","one-day-in-rome-by-golf-cart"],
 ),
 ]
-
-def VI(path, cid, text, cls="btn"):
-    return (f'<a class="{cls}" href="https://www.viator.com/{path}?pid=P00328677&mcid=42383&medium=link&campaign=rgcg-{cid}" '
-            f'target="_blank" rel="sponsored nofollow noopener">{text}</a>')
 
 PAGES += [
 dict(

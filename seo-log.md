@@ -2,6 +2,34 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-10: GO #12, sezione "cheapest" nella pagina prezzi
+**Dati visti (Search Console, 7 giorni):**
+- Natale:
+  - EN 374 impressioni, pos. 8.1, 6 clic;
+  - ES 238 impressioni, pos. 7.1, 4 clic;
+  - DE 66 impressioni, pos. 5.7, 4 clic.
+  - Totale 14 clic Natale.
+- best 108 impressioni, pos. 21.8 (oscilla 16–22). **Notte pos. 11.7** (era 16.7), 46 impressioni. Prezzi: 12 impressioni, pos. 12.2.
+- GA4: nessuna sessione RGCG dopo il 6/12 nei dati Windsor (ritardo, consenso): ricontrollare.
+- Piazza del Popolo: non ho trovato nessuna notizia 2026 che confermi l'accensione dell'8/12, solo il programma di Turismo Roma. Pagine di Natale lasciate così.
+- Viator `availability/schedules`: valuta EUR, "fromPrice" dipende dal tipo di prezzo (a persona o per gruppo). Per questo NON lo uso per aggiornare i prezzi in USD: servirebbe `pricingInfo`. Endpoint di debug lasciato.
+
+**Fatto:**
+1. **/golf-cart-tour-rome-price/** (ultima modifica 20/11):
+   - nuova sezione "The cheapest golf cart tours in Rome": tabella con Rome Express $69, privato centro $81, 4 ore $106, prezzi di novembre 2026;
+   - 2 pulsanti Viator (`rgcg-biga-express`, `rgcg-city-center-private`) e una nota sul valore per ora;
+   - FAQ "cheapest" più precisa; `modified` 2026-12-10.
+   - Obiettivo: la query "cheapest golf cart tour rome" (pos. 17.5).
+2. pages.py: la funzione `VI()` è spostata in cima, così si può usare in tutte le pagine.
+
+**URL toccati:** /golf-cart-tour-rome-price/.
+
+**Prossimo GO:**
+- posizione di "cheapest";
+- LivTours;
+- decisione di Shay sullo split home Viator/GYG;
+- leggere `pricingInfo` per aggiornare i prezzi in modo affidabile.
+
 ## 2026-12-09 (pomeriggio): recensioni vere Viator sulle card (richiesta di Shay)
 - Ripreso il codice di amalficoastboatguide (PR 20–22) e adattato: endpoint `/api/viator/reviews?code=` con whitelist dei codici di tours.js, `reviews.js` con riquadro posizionato fuori dalla card (le card della home sono link `<a>`).
 - Punti di inserimento: home EN/ES/DE (card), elenchi tour delle guide (tours.js), pagine /tour/<id>/ (testata).
