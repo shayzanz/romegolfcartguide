@@ -20,6 +20,11 @@ async function viatorPhotos(url, env, ctx) {
     if (!r.ok) return new Response(JSON.stringify({ status: r.status }), { headers: { "content-type": "application/json" } });
     const p = await r.json();
     const info = { title: p.title, reviews: p.reviews && { total: p.reviews.totalReviews, avg: p.reviews.combinedAverageRating }, duration: p.itinerary && p.itinerary.duration, status: p.status, maxTravelers: p.bookingRequirements && p.bookingRequirements.maxTravelersPerBooking, options: (p.productOptions || []).map(o => o.title), cancel: p.cancellationPolicy && p.cancellationPolicy.description };
+    try {
+      const sr = await fetch(`https://api.viator.com/partner/availability/schedules/${code}`, { headers: { "exp-api-key": KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" } });
+      info.schedStatus = sr.status;
+      if (sr.ok) { const sj = await sr.json(); info.currency = sj.currency; info.summary = sj.summary; }
+    } catch (e) {}
     return new Response(JSON.stringify(info), { headers: { "content-type": "application/json" } });
   }
   const codes = (url.searchParams.get("codes") || "").split(",").filter(c => /^[0-9A-Za-z]{2,20}$/.test(c)).slice(0, 30);
