@@ -28,7 +28,7 @@ LANG = dict(
   help_h="Sag uns deine Reisedaten, wir finden die Tour",
   help_p="Schick uns per WhatsApp Datum, Personenzahl und Hotellage. Wir antworten mit den besten Optionen, auch Nachttouren, Kreuzfahrt-Ausflüge und individuelle Touren.",
   home_faqs=[
-    ("Was kostet eine Golfcart-Tour in Rom?","Express-Touren in der Gruppe beginnen bei ca. 69 $ pro Person. Klassische 3-Stunden-Touren in der Gruppe kosten ca. 100–150 $ pro Person, private ca. 81–230 $ pro Person oder 400–800 $ pro Cart."),
+    ("Was kostet eine Golfcart-Tour in Rom?","Express-Touren in der Gruppe beginnen bei ca. 69 $ pro Person. Klassische 3-Stunden-Touren in der Gruppe kosten ca. 100–150 $ pro Person, private ca. 170–330 € pro Person zu zweit oder ca. 75–100 € pro Person in Gruppen von 4–7."),
     ("Wie lange dauert eine Tour?","Meist 2,5–3 Stunden. Express-Touren 1,5 Stunden, Ganztagestouren 6–8 Stunden."),
     ("Ist eine Hotelabholung inklusive?","Bei den meisten privaten Touren für Hotels im historischen Zentrum. Gruppentouren starten meist an einem Treffpunkt."),
     ("Gibt es Touren auf Deutsch?","Einige, zum Beispiel die private Nachttour mit deutschsprachigen Guides. Schreib uns per WhatsApp, wenn du einen deutschsprachigen Guide brauchst."),
@@ -74,11 +74,11 @@ related=["private-golfcart-tour-rom","golfcart-tour-rom-preise","rom-bei-nacht-g
 dict(
 slug="golfcart-tour-rom-preise", en="golf-cart-tour-rome-price", nav="Preise",
 title="Was kostet eine Golfcart-Tour in Rom? Preise 2026 im Vergleich",
-desc="Preise für Golfcart-Touren in Rom: Gruppentouren ab ca. 69 $, private ab ca. 81 $ pro Person, Ganztagestouren und Kreuzfahrt-Ausflüge. Leistungen und Spartipps.",
+desc="Preise für Golfcart-Touren in Rom: Gruppentouren ab ca. 69 $, private ca. 170–330 € pro Person zu zweit oder 75–100 € in der Gruppe, Ganztagestouren und Kreuzfahrt-Ausflüge. Leistungen und Spartipps.",
 h1="Was kostet eine Golfcart-Tour in Rom?",
 lead="Echte Preise veröffentlichter Touren, was den Preis beeinflusst und wie du sparst.",
 img=TREVI, img_alt="Der Trevi-Brunnen",
-answer="Golfcart-Touren in Rom beginnen bei ca. 69 $ pro Person (1,5-stündige Express-Tour in der Gruppe). Klassische 3-Stunden-Gruppentouren kosten ca. 100–150 $ pro Person, private Touren ca. 81–230 $ pro Person (400–800 $ pro Cart) und Kreuzfahrt-Ausflüge ab Civitavecchia ab ca. 790 € pro Gruppe.",
+answer="Golfcart-Touren in Rom beginnen bei ca. 69 $ pro Person (1,5-stündige Express-Tour in der Gruppe). Klassische 3-Stunden-Gruppentouren kosten ca. 100–150 $ pro Person, private Touren ca. 170–330 € pro Person zu zweit oder 75–100 € pro Person in Gruppen von 4–7 und Kreuzfahrt-Ausflüge ab Civitavecchia ab ca. 790 € pro Gruppe.",
 body="""
 <h2>Preise nach Tourart</h2>
 <div class="tablewrap"><table>
@@ -87,7 +87,7 @@ body="""
 <tr><td>Express in der Gruppe</td><td>1,5 Std.</td><td>Ab 69 $ pro Person</td></tr>
 <tr><td>Klassisch in der Gruppe (max. 7)</td><td>2,5–3 Std.</td><td>100–150 $ pro Person</td></tr>
 <tr><td>Mit Gelato oder Essen</td><td>3 Std.</td><td>Ca. 99–130 $ pro Person</td></tr>
-<tr><td>Privat</td><td>2,5–4 Std.</td><td>81–230 $ pro Person oder 400–800 $ pro Cart</td></tr>
+<tr><td>Privat</td><td>2,5–4 Std.</td><td>Ca. 170–330 € pro Person zu zweit; 75–100 € pro Person in Gruppen von 4–7</td></tr>
 <tr><td>Ganztags</td><td>6–7 Std.</td><td>Ab ca. 204–240 $ pro Person</td></tr>
 <tr><td>Kreuzfahrt ab Civitavecchia</td><td>Ca. 8 Std.</td><td>Ab ca. 790 € pro Gruppe</td></tr>
 </tbody></table></div>
@@ -108,11 +108,11 @@ related=["beste-golfcart-touren-rom","private-golfcart-tour-rom","lohnt-sich-gol
 dict(
 slug="private-golfcart-tour-rom", en="private-golf-cart-tour-rome", nav="Private Touren",
 title="Private Golfcart-Tour in Rom: Preise und Hotelabholung (2026)",
-desc="Private Golfcart-Touren in Rom: ab ca. 81 $ pro Person, Hotelabholung, Dauer, Route und welche Tour sich lohnt.",
+desc="Private Golfcart-Touren in Rom: ca. 170–330 € pro Person zu zweit, ab ca. 75 € in der Gruppe, Hotelabholung, Dauer, Route und welche Tour sich lohnt.",
 h1="Private Golfcart-Touren in Rom",
 lead="Dein Cart, dein Guide, deine Route. Was eine private Tour kostet und welche sich lohnen.",
 img=COLOSSEUM, img_alt="Das Kolosseum in Rom",
-answer="Eine private Golfcart-Tour in Rom dauert meist 2,5–3 Stunden und kostet ca. 81–230 $ pro Person oder 400–800 $ für das ganze Cart. Die meisten beinhalten eine Abholung von Hotels im historischen Zentrum, und du bestimmst die Stopps.",
+answer="Eine private Golfcart-Tour in Rom dauert meist 2,5–3 Stunden und kostet zu zweit ca. 170–330 € pro Person (340–660 € insgesamt), in Gruppen von 4–7 nur ca. 75–100 € pro Person. Die meisten beinhalten eine Abholung von Hotels im historischen Zentrum, und du bestimmst die Stopps.",
 body="""
 <h2>Was eine private Tour ausmacht</h2>
 <ul><li><b>Du wählst die Route.</b> Mehr Zeit am Kolosseum, dafür ohne Spanische Treppe? Einfach sagen.</li><li><b>Du bestimmst das Tempo.</b> Stopps für Fotos, Espresso oder Gelato, wann du willst.</li><li><b>Du wirst abgeholt.</b> Meist von Hotels im Zentrum, oft innerhalb der Aurelianischen Mauer.</li></ul>
@@ -123,7 +123,7 @@ body="""
 """,
 tours="private",
 faqs=[
-("Was kostet eine private Golfcart-Tour in Rom?","Ab ca. 81 $ pro Person bis ca. 230 $ für Premium-Touren; pro Cart ca. 400–800 $."),
+("Was kostet eine private Golfcart-Tour in Rom?","Zu zweit ca. 170–330 € pro Person (340–660 € insgesamt). In Gruppen von 4–7 ca. 75–100 € pro Person. Preise geprüft am 11. Dezember 2026."),
 ("Ist eine Hotelabholung inklusive?","Bei den meisten Touren für Hotels im historischen Zentrum."),
 ("Wie viele Personen passen in ein Cart?","Meist 5–7; manche Anbieter setzen für Gruppen bis 14 Personen zwei Carts ein."),
 ],

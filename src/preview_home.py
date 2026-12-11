@@ -196,7 +196,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     </form>
     <div class="trust">
       <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Free cancellation on most tours</span>
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Prices checked November 2026</span>
+      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Prices checked December 2026</span>
     </div>
   </div>
 
@@ -210,7 +210,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     <div class="grid" id="picks"></div>
     <div class="more">
       <a class="btn btn-line" href="__GYG__" target="_blank" rel="sponsored nofollow noopener" data-src="list">See more golf cart tours</a>
-      <span class="mut" style="font-size:14px">Prices in US dollars, checked in November 2026.</span>
+      <span class="mut" style="font-size:14px">Prices in the currency each tour is sold in (€ or $), checked in December 2026.</span>
     </div>
   </div></section>
 
@@ -225,7 +225,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 <footer><div class="wrap"><span>© 2026 RomeGolfCartGuide.com</span><a href="/privacy.html">Privacy</a><a href="/about/">About</a><span>Photos: Unsplash and tour operators</span></div></footer>
 <div class="dock"><a class="btn btn-line" href="#finder">Filters</a><a class="btn btn-blue" href="#tours">See tours</a></div>
 
-<script src="/assets/tours.js?v=20261209b"></script>
+<script src="/assets/tours.js?v=20261211"></script>
 <script>
 (function(){
   var U = function(i,w){return 'https://images.unsplash.com/photo-'+i+'?auto=format&fit=crop&w='+(w||800)+'&q=70'};
@@ -262,7 +262,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (t.treat||t.food) feats.push('Gelato or food');
     if (t.night) feats.push('Evening');
     if (/free cancellation/i.test(t.note||'')) feats.push('Free cancellation');
-    var price = t.price ? 'From <b>$'+t.price+'</b> per person' : '<b>See today\'s price</b>';
+    var price = t.price ? 'From <b>'+(t.cur||'$')+t.price+'</b> per person'+(t.p2?'<span class="p2">'+(t.cur||'$')+t.p2+' per person for 2</span>':'') : '<b>See today\'s price</b>';
     return '<a class="card" data-id="'+t.id+'"'+(t.gyg?'':' data-code="'+vcode(t)+'"')+' href="'+href(t)+'" target="_blank" rel="sponsored nofollow noopener" data-src="card">'+
       '<div class="ph"><img src="'+U(VPHOTO[t.id]||t.img,700)+'" alt="'+(t.alt||'')+'" loading="lazy">'+(t.badge?'<span class="badge'+(t.rank<=2?' sun':'')+'">'+t.badge+'</span>':'')+'</div>'+
       '<div class="bd"><span class="kind">'+kind+'</span><h3>'+t.name+'</h3>'+(t.gyg?'':'<span class="rv" data-rvcode="'+vcode(t)+'" data-href="'+viator(t.path, t.id+'-reviews')+'"></span>')+
@@ -307,15 +307,15 @@ TR = {
   ("Half a day","Medio día"),("Must have","Imprescindible"),("Nothing special","Nada en especial"),("Hotel pickup","Recogida en el hotel"),
   ("Our own cart","Carrito privado"),("Own cart","Carrito privado"),("After dark","De noche"),("Gelato &amp; food","Helado y comida"),("Gelato & food","Helado y comida"),
   ("Kids on board","Con niños"),("With kids","Con niños"),("Private carts","Carritos privados"),
-  ("Free cancellation on most tours","Cancelación gratuita en la mayoría de tours"),("Prices checked November 2026","Precios revisados en noviembre de 2026"),
+  ("Free cancellation on most tours","Cancelación gratuita en la mayoría de tours"),("Prices checked December 2026","Precios revisados en diciembre de 2026"),
   ("What kind of tour?","¿Qué tipo de tour?"),('id="tours-h">Golf cart tours in Rome','id="tours-h">Tours en carrito de golf por Roma'),
-  ("See more golf cart tours","Ver más tours en carrito de golf"),("Prices in US dollars, checked in November 2026.","Precios en dólares estadounidenses, revisados en noviembre de 2026."),
+  ("See more golf cart tours","Ver más tours en carrito de golf"),("Prices in the currency each tour is sold in (€ or $), checked in December 2026.","Precios en la moneda de cada tour (€ o $), revisados en diciembre de 2026."),
   ("Not sure which tour to pick?","¿No sabes cuál elegir?"),("Send us your dates and who's coming. We reply on WhatsApp the same day.","Envíanos tus fechas y cuántos sois. Te respondemos por WhatsApp el mismo día."),
   ("Ask on WhatsApp","Pregunta por WhatsApp"),('>Privacy<','>Privacidad<'),('>About<','>Quiénes somos<'),("Photos: Unsplash and tour operators","Fotos: Unsplash y operadores de tours"),
   ('>Filters<','>Filtros<'),('>See tours<','>Ver tours<'),
   ("'Private tour'","'Tour privado'"),("'Small group'","'Grupo reducido'"),("'Private or group'","'Privado o en grupo'"),("'Gelato or food'","'Helado o comida'"),
   ("feats.push('Evening')","feats.push('Al atardecer')"),("feats.push('Free cancellation')","feats.push('Cancelación gratuita')"),
-  ("'From <b>$'+t.price+'</b> per person'","'Desde <b>$'+t.price+'</b> por persona'"),("'<b>See today\\'s price</b>'","'<b>Ver el precio de hoy</b>'"),
+  ("'From <b>'+(t.cur||'$')+t.price+'</b> per person'","'Desde <b>'+(t.cur||'$')+t.price+'</b> por persona'"),("' per person for 2</span>'","' por persona para 2</span>'"),("'<b>See today\\'s price</b>'","'<b>Ver el precio de hoy</b>'"),
   ("No tour matches all of that. <a href=\"#help\">Ask us on WhatsApp</a> and we\\'ll find one.","Ningún tour cumple todo. <a href=\"#help\">Pregúntanos por WhatsApp</a> y te buscamos uno."),
   ("n + (n===1?' tour':' tours') + ' match'","n + (n===1?' tour encontrado':' tours encontrados')"),
   ("'Show ' + n + (n===1?' tour':' tours') : 'No exact match'","'Ver ' + n + (n===1?' tour':' tours') : 'Sin coincidencias'"),
@@ -327,15 +327,15 @@ TR = {
   ("Half a day","Halber Tag"),("Must have","Wichtig ist"),("Nothing special","Nichts Besonderes"),("Hotel pickup","Abholung am Hotel"),
   ("Our own cart","Eigenes Cart"),("Own cart","Eigenes Cart"),("After dark","Bei Nacht"),("Gelato &amp; food","Eis &amp; Essen"),("Gelato & food","Eis & Essen"),
   ("Kids on board","Mit Kindern"),("With kids","Mit Kindern"),("Private carts","Private Carts"),
-  ("Free cancellation on most tours","Kostenlose Stornierung bei den meisten Touren"),("Prices checked November 2026","Preise geprüft im November 2026"),
+  ("Free cancellation on most tours","Kostenlose Stornierung bei den meisten Touren"),("Prices checked December 2026","Preise geprüft im Dezember 2026"),
   ("What kind of tour?","Welche Art von Tour?"),('id="tours-h">Golf cart tours in Rome','id="tours-h">Golfcart-Touren in Rom'),
-  ("See more golf cart tours","Weitere Golfcart-Touren ansehen"),("Prices in US dollars, checked in November 2026.","Preise in US-Dollar, geprüft im November 2026."),
+  ("See more golf cart tours","Weitere Golfcart-Touren ansehen"),("Prices in the currency each tour is sold in (€ or $), checked in December 2026.","Preise in der Währung der jeweiligen Tour (€ oder $), geprüft im Dezember 2026."),
   ("Not sure which tour to pick?","Unsicher, welche Tour passt?"),("Send us your dates and who's coming. We reply on WhatsApp the same day.","Schick uns deine Reisedaten und wer mitkommt. Wir antworten am selben Tag auf WhatsApp."),
   ("Ask on WhatsApp","Auf WhatsApp fragen"),('>Privacy<','>Datenschutz<'),('>About<','>Über uns<'),("Photos: Unsplash and tour operators","Fotos: Unsplash und Touranbieter"),
   ('>Filters<','>Filter<'),('>See tours<','>Touren ansehen<'),
   ("'Private tour'","'Private Tour'"),("'Small group'","'Kleine Gruppe'"),("'Private or group'","'Privat oder Gruppe'"),("'Gelato or food'","'Eis oder Essen'"),
   ("feats.push('Evening')","feats.push('Abends')"),("feats.push('Free cancellation')","feats.push('Kostenlose Stornierung')"),
-  ("'From <b>$'+t.price+'</b> per person'","'ab <b>$'+t.price+'</b> pro Person'"),("'<b>See today\\'s price</b>'","'<b>Heutigen Preis ansehen</b>'"),
+  ("'From <b>'+(t.cur||'$')+t.price+'</b> per person'","'ab <b>'+(t.cur||'$')+t.price+'</b> pro Person'"),("' per person for 2</span>'","' pro Person zu zweit</span>'"),("'<b>See today\\'s price</b>'","'<b>Heutigen Preis ansehen</b>'"),
   ("No tour matches all of that. <a href=\"#help\">Ask us on WhatsApp</a> and we\\'ll find one.","Keine Tour passt zu allem. <a href=\"#help\">Frag uns auf WhatsApp</a>, wir finden eine."),
   ("n + (n===1?' tour':' tours') + ' match'","n + (n===1?' Tour passt':' Touren passen')"),
   ("'Show ' + n + (n===1?' tour':' tours') : 'No exact match'","n + (n===1?' Tour zeigen':' Touren zeigen') : 'Keine genaue Übereinstimmung'"),

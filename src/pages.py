@@ -88,14 +88,14 @@ related=["private-golf-cart-tour-rome","golf-cart-tour-rome-price","rome-night-g
 # ------------------------------------------------------------------
 dict(
 slug="private-golf-cart-tour-rome",
-modified="2026-12-01",
+modified="2026-12-11",
 nav="Private tours",
 title="Private Golf Cart Tour in Rome: Prices, Pickup & Best Options (2026)",
-desc="Private golf cart tours in Rome compared: prices from about $81 per person, hotel pickup, how long they last, what you see and which one to book.",
+desc="Private golf cart tours in Rome compared: about €170–330 per person for two, from about €75 per person in groups, hotel pickup, how long they last and which one to book.",
 h1="Private golf cart tours in Rome",
 lead="Your own cart, your own guide and your own route. Here's what a private tour costs and which ones are worth booking.",
 img=COLOSSEUM, img_alt="The Colosseum in Rome",
-answer="A private golf cart tour in Rome usually lasts 2.5–3 hours and costs about $81–230 per person, or roughly $400–800 for the whole cart. Most include pickup at hotels in the historic center, and you can choose the stops.",
+answer="A private golf cart tour in Rome usually lasts 2.5–3 hours. For two people it costs about €170–330 per person (about €340–660 in total); the price per person drops a lot in bigger groups, to about €75–100 per person for 4–7 people. Most include pickup at hotels in the historic center, and you can choose the stops.",
 body="""
 <h2>What makes a tour "private"</h2>
 <p>On a private tour the cart, the driver and the guide are only for your group. In practice that changes three things:</p>
@@ -106,23 +106,23 @@ body="""
 </ul>
 
 <h2>How much a private golf cart tour costs</h2>
-<p>Prices are listed per person but depend heavily on group size, because you're really paying for the cart and the guide's time.</p>
+<p>Prices are listed per person but depend heavily on group size, because you're really paying for the cart and the guide's time. Here is what each tour costs per person for two, and the lowest price per person in a bigger group.</p>
 <div class="tablewrap"><table>
-<thead><tr><th>Tour</th><th>Length</th><th>From</th><th>Hotel pickup</th></tr></thead>
+<thead><tr><th>Tour</th><th>Length</th><th>Per person for 2</th><th>Per person in a group</th><th>Hotel pickup</th></tr></thead>
 <tbody>
-<tr><td>Entry-level private city tour</td><td>About 3 h</td><td>$81 pp</td><td>Meeting point</td></tr>
-<tr><td>Rolling Rome private tour</td><td>2.5–3 h</td><td>$107 pp</td><td>Yes, central hotels</td></tr>
-<tr><td>IterItaly with coffee and gelato</td><td>3 h</td><td>$121 pp</td><td>Yes, free</td></tr>
-<tr><td>Premium private tour</td><td>About 3 h</td><td>$227 pp</td><td>Yes</td></tr>
-<tr><td>Full day with lunch</td><td>About 7 h</td><td>About $236 pp</td><td>Yes</td></tr>
+<tr><td>Private tour of the city center</td><td>About 3 h</td><td>€168</td><td>€75 (6 people)</td><td>Meeting point</td></tr>
+<tr><td>Rolling Rome private tour</td><td>2.5–3 h</td><td>€189</td><td>€99 (4 or more)</td><td>Yes, central hotels</td></tr>
+<tr><td>4-hour sightseeing tour</td><td>3.5–4 h</td><td>€293</td><td>€97 (7 people)</td><td>Yes</td></tr>
+<tr><td>IterItaly with coffee and gelato</td><td>3 h</td><td>€290</td><td>€290 (same price up to 10)</td><td>Yes, free</td></tr>
+<tr><td>Premium private tour</td><td>About 3 h</td><td>€330</td><td>€220 (3 or more)</td><td>Yes</td></tr>
 </tbody></table></div>
-<p>Some operators charge for the cart instead: for example, a 4-hour private tour for up to 7 people with pickup is listed from about $499 in total. For a group of 5–7, that often works out cheaper per person than a shared tour.</p>
+<p>Regular prices as listed on the booking pages on 11 December 2026, before any temporary discount. Your final price depends on the date and the exact number of people.</p>
 
 <h2>Private for two, or for a family? Cost per person</h2>
-<p>How you're charged changes what you pay per head. On per-person tours, two people on the Rolling Rome private tour pay 2 × $107 = $214. On per-cart tours, the 4-hour private tour from about $499 works out at about $125 each for 4 people, $100 each for 5 and $71 each for 7.</p>
+<p>Group size matters more than anything else. Two people on the city center tour pay €168 each (€336 in total), while six people pay €75 each (€450 for the whole group). On the 4-hour tour, two people pay €293 each, seven people €97 each.</p>
 <ul>
-<li><b>Couples:</b> a per-person private tour is usually cheaper.</li>
-<li><b>Families and groups of 5–7:</b> compare per-cart prices. They often cost less per person than a shared tour.</li>
+<li><b>Couples:</b> a private tour costs roughly €340–660 in total. A shared tour (from $69 per person) is much cheaper.</li>
+<li><b>Families and groups of 4–7:</b> private becomes good value, often €75–100 per person, close to the price of a shared tour.</li>
 </ul>
 
 <h2>Private or small group?</h2>
@@ -139,11 +139,11 @@ body="""
 """,
 tours="private",
 faqs=[
-("How much is a private golf cart tour in Rome?","From about $81 per person for an entry-level 3-hour tour, up to around $230 per person for premium options. Priced per cart, expect roughly $400–800."),
+("How much is a private golf cart tour in Rome?","For two people, about €170–330 per person (€340–660 in total). In groups of 4–7 it drops to about €75–100 per person on most tours. Prices checked on 11 December 2026."),
 ("Do private golf cart tours include hotel pickup?","Most do, for hotels in Rome's historic center. If your hotel is further out, the tour starts from a central meeting point."),
 ("How many people fit in a private golf cart?","Carts usually seat 5–7 passengers. Some operators send a second cart so groups of up to 14 can tour together."),
 ("Can we choose the route on a private tour?","Yes. That's the main advantage: tell the guide which sights matter to you, or let them suggest a route."),
-("Is a private golf cart tour worth it for 2 people?","Often yes, if you want your own pace or hotel pickup: per-person private tours start from about $81, not far above shared tours. For groups of 5–7, a tour priced per cart is usually the cheaper option per person."),
+("Is a private golf cart tour worth it for 2 people?","Only if your own pace, hotel pickup or choosing the stops matters a lot: for two, private tours cost about €170–330 per person, against $69–150 for a shared tour. For families and groups of 4–7, private is good value at about €75–100 per person."),
 ("Are private golf cart tours still allowed in Rome?","Yes. Tours run normally; new regional rules being discussed in 2026 may add fixed routes and a cap on carts. See our guide to the golf cart rules in Rome."),
 ],
 related=["are-golf-cart-tours-allowed-in-rome","golf-cart-tour-rome-hotel-pickup","golf-cart-tour-rome-price","golf-cart-tour-rome-seniors","golf-cart-tour-rome-with-kids"],
@@ -194,11 +194,11 @@ slug="golf-cart-tour-rome-price",
 modified="2026-12-10",
 nav="Prices",
 title="How Much Is a Golf Cart Tour in Rome? Prices Compared (2026)",
-desc="Golf cart tour prices in Rome: small group from about $69, private from about $81 per person, full day and cruise excursions. What's included and how to save.",
+desc="Golf cart tour prices in Rome: shared from about $69 per person, private about €170–330 per person for two or €75–100 in groups, full day and cruise excursions. How to save.",
 h1="How much does a golf cart tour in Rome cost?",
 lead="Real prices from listed tours, what changes the price, and how to pay less.",
 img=TREVI, img_alt="The Trevi Fountain in Rome",
-answer="Golf cart tours in Rome start at about $69 per person for a 1.5-hour shared tour. Classic 3-hour shared tours cost about $100–150 per person, private tours about $81–230 per person ($400–800 per cart), and cruise day trips from Civitavecchia start around €790 per group.",
+answer="Golf cart tours in Rome start at about $69 per person for a 1.5-hour shared tour. Classic 3-hour shared tours cost about $100–150 per person. Private tours cost about €170–330 per person for two, or about €75–100 per person in groups of 4–7. Cruise day trips from Civitavecchia start around €790 per group.",
 body="""
 <h2>Price by tour type</h2>
 <div class="tablewrap"><table>
@@ -208,23 +208,23 @@ body="""
 <tr><td>Shared classic (max 7 per cart)</td><td>2.5–3 h</td><td>$100–150 per person</td></tr>
 <tr><td>Shared with gelato or food</td><td>3 h</td><td>About $99–130 per person</td></tr>
 <tr><td>Catacombs and Appian Way</td><td>2.5 h</td><td>From about $108 per person</td></tr>
-<tr><td>Private</td><td>2.5–4 h</td><td>$81–230 per person, or $400–800 per cart</td></tr>
+<tr><td>Private</td><td>2.5–4 h</td><td>About €170–330 per person for 2; €75–100 per person in groups of 4–7</td></tr>
 <tr><td>Full day</td><td>6–7 h</td><td>From about $204–240 per person</td></tr>
 <tr><td>Cruise day trip from Civitavecchia</td><td>About 8 h</td><td>From about €790 per group</td></tr>
 </tbody></table></div>
 <p>Prices are the lowest "from" prices listed by sellers in 2026. The final price depends on your date, group size and options.</p>
 
 <h2>The cheapest golf cart tours in Rome</h2>
-<p>If price matters most, these are the three lowest-priced tours we compare. Prices are per person, as listed in November 2026.</p>
+<p>If price matters most, these are the three lowest-priced tours we compare. Prices are per person, as listed on 11 December 2026.</p>
 <div class="tablewrap"><table>
 <thead><tr><th>Tour</th><th>Length</th><th>From</th><th>Best for</th></tr></thead>
 <tbody>
 <tr><td><b>Rome Express</b> (shared, Biga Tours)</td><td>1.5 h</td><td>$69 pp</td><td>Short on time or budget: the main sights in one go</td></tr>
-<tr><td><b>Private tour of the city center</b></td><td>About 3 h</td><td>$81 pp</td><td>The cheapest way to have a cart just for your group</td></tr>
-<tr><td><b>4-hour sightseeing tour</b> (private or group)</td><td>3.5–4 h</td><td>$106 pp</td><td>Most sights per dollar, with hotel pickup</td></tr>
+<tr><td><b>Private tour of the city center</b></td><td>About 3 h</td><td>€168 pp for 2, €75 pp for 6</td><td>The cheapest private cart, especially for families</td></tr>
+<tr><td><b>4-hour sightseeing tour</b> (private)</td><td>3.5–4 h</td><td>€293 pp for 2, €97 pp for 7</td><td>Groups of 6–7 who want the longest route, with hotel pickup</td></tr>
 </tbody></table></div>
 <p style="display:flex;gap:10px;flex-wrap:wrap">""" + VI("tours/Rome/Golf-Cart-Driving-Tour-Rome-Express/d511-387632P6", "biga-express", "Rome Express (1.5 h): see dates") + VI("tours/Rome/Golf-Cart-Tour-Private-Experience-of-Romes-City-Center/d511-133237P6", "city-center-private", "Private city center (3 h): see dates", "btn btn-line") + """</p>
-<p>A cheap tour isn't always the best value: per hour, the 4-hour tour costs less than the 1.5-hour express. Shared tours are cheapest for 1–3 people; from 5 people a private cart priced per group often costs less per head.</p>
+<p>For 1–3 people the shared express is by far the cheapest. For a family of 5–7, a private cart costs about €75–100 per person, close to a shared tour, with your own guide.</p>
 
 <h2>What's usually included</h2>
 <ul>
@@ -251,9 +251,9 @@ body="""
 """,
 tours="cheap",
 faqs=[
-("How much is a golf cart tour in Rome per person?","About $69 per person for a 1.5-hour shared tour, about $100–150 for a classic 3-hour shared tour, and about $81–230 per person on private tours, depending on group size."),
-("How much is a private golf cart tour in Rome?","Roughly $400–800 for the whole cart for 2.5–3 hours, usually with hotel pickup. Per person it gets cheaper the more people share the cart."),
-("What's the cheapest golf cart tour in Rome?","The cheapest is Biga Tours' 1.5-hour shared Rome Express, from about $69 per person (November 2026). The cheapest private option is a 3-hour private tour of the city center from about $81 per person."),
+("How much is a golf cart tour in Rome per person?","About $69 per person for a 1.5-hour shared tour and about $100–150 for a classic 3-hour shared tour. Private tours cost about €170–330 per person for two, or €75–100 per person in groups of 4–7."),
+("How much is a private golf cart tour in Rome?","For two people about €340–660 in total (€170–330 each) for 2.5–4 hours, usually with hotel pickup. Per person it gets much cheaper the more people share the cart: about €75–100 each for 4–7 people."),
+("What's the cheapest golf cart tour in Rome?","The cheapest is Biga Tours' 1.5-hour shared Rome Express, from about $69 per person (November 2026). The cheapest private option is a 3-hour private tour of the city center: €168 per person for two, €75 per person for six (December 2026)."),
 ("Is a golf cart tour in Rome worth the money?","For most first-time visitors, yes: you see 6–8 major sights in about 3 hours without walking 10+ km, which is especially useful in summer heat or with kids and older travellers."),
 ("Do I need to pay entry tickets?","Not for the standard tour, which stops outside the monuments. Tickets are extra if you want to go inside the Colosseum or museums."),
 ("Should I tip?","It's optional. €5–10 per person, or about 10% on a private tour, is common."),
@@ -567,7 +567,7 @@ body="""
 <div class="tablewrap"><table>
 <thead><tr><th></th><th>Golf cart</th><th>Walking tour</th><th>Hop-on bus</th><th>Vespa / Fiat 500</th></tr></thead>
 <tbody>
-<tr><td>Typical price</td><td>$69–230 pp</td><td>Low, or tip-based</td><td>About $30 pp</td><td>Varies</td></tr>
+<tr><td>Typical price</td><td>$69–150 pp shared; private about €170–330 pp for 2</td><td>Low, or tip-based</td><td>About $30 pp</td><td>Varies</td></tr>
 <tr><td>Sights in 3 hours</td><td>6–8</td><td>3–5</td><td>Many, but from the road</td><td>5–7</td></tr>
 <tr><td>Walking</td><td>Very little</td><td>A lot</td><td>Little</td><td>Little</td></tr>
 <tr><td>Narrow historic streets</td><td>Yes</td><td>Yes</td><td>No</td><td>Yes</td></tr>

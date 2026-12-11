@@ -3,7 +3,7 @@ window.RGCG_I18N = {
   es: {
     ui: {
       private:'Carrito privado', group:'Grupo reducido compartido', both:'Privado o compartido',
-      pickup:'Recogida en el hotel', meeting:'Punto de encuentro', from:'desde', pp:'por persona', price:'precio',
+      pickup:'Recogida en el hotel', meeting:'Punto de encuentro', from:'desde', pp:'por persona', for2:'por persona para 2', price:'precio',
       livePrice:'Ver precio de hoy', book:'Ver fechas y reservar', on:'en', ask:'Preguntar por WhatsApp',
       empty:'Ningún tour cumple todos los filtros. Quita alguno o escríbenos por WhatsApp.',
       langs:{English:'Inglés',Italian:'Italiano',Spanish:'Español',German:'Alemán',French:'Francés'}
@@ -37,7 +37,7 @@ window.RGCG_I18N = {
   de: {
     ui: {
       private:'Privates Golfcart', group:'Kleine Gruppe', both:'Privat oder Gruppe',
-      pickup:'Abholung vom Hotel', meeting:'Treffpunkt', from:'ab', pp:'pro Person', price:'Preis',
+      pickup:'Abholung vom Hotel', meeting:'Treffpunkt', from:'ab', pp:'pro Person', for2:'pro Person zu zweit', price:'Preis',
       livePrice:'Aktuellen Preis ansehen', book:'Termine ansehen & buchen', on:'bei', ask:'Per WhatsApp fragen',
       empty:'Keine Tour passt zu allen Filtern. Entferne einen Filter oder schreib uns per WhatsApp.',
       langs:{English:'Englisch',Italian:'Italienisch',Spanish:'Spanisch',German:'Deutsch',French:'Französisch'}

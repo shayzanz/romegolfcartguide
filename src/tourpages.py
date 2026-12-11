@@ -112,7 +112,7 @@ def build(head, NAV, footer, U, SITE, write):
         else:
             msg = html.escape(t['wa'])
             cta = f'<a class="btn btn-wa js-wa" href="#" data-msg="{msg}">Ask on WhatsApp</a><div class="via">We check availability with local operators</div>'
-        price = f"<small>from</small><strong>${t['price']}</strong><small>per person</small>" if t.get('price') else f"<small>price</small><strong style='font-size:1.3rem'>{html.escape(t.get('priceText') or 'See today’s price')}</strong>"
+        price = f"<small>from</small><strong>{t.get('cur','$')}{t['price']}</strong><small>per person</small>" + (f"<small class='p2'>{t.get('cur','$')}{t['p2']} per person for 2</small>" if t.get('p2') else "") if t.get('price') else f"<small>price</small><strong style='font-size:1.3rem'>{html.escape(t.get('priceText') or 'See today’s price')}</strong>"
         stops_html = "".join(f"<li><b>{html.escape(n)}</b><span>{html.escape(d)}</span></li>" for n,_,_,d in stops)
         pts = json.dumps([[la, ln, n] for n,la,ln,_ in stops])
         others = [x for x in tours if x['id'] != t['id'] and x['id'] != 'custom' and (x['type'] == t['type'])][:4]
@@ -126,7 +126,7 @@ def build(head, NAV, footer, U, SITE, write):
         ld = [{"@context":"https://schema.org","@type":"TouristTrip","name":t['name'],"description":t['text'],
                "touristType":kind,"image":U(t['img'],1200),
                "itinerary":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"item":{"@type":"TouristAttraction","name":n,"geo":{"@type":"GeoCoordinates","latitude":la,"longitude":ln}}} for i,(n,la,ln,_) in enumerate(stops)]},
-               **({"offers":{"@type":"Offer","price":t['price'],"priceCurrency":"USD","url":href}} if t.get('price') and href else {})},
+               **({"offers":{"@type":"Offer","price":t['price'],"priceCurrency":("EUR" if t.get('cur')=='€' else "USD"),"url":href}} if t.get('price') and href else {})},
               {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
                 {"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},
                 {"@type":"ListItem","position":2,"name":"Tours","item":SITE+"/#tours"},

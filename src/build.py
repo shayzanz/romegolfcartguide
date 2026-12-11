@@ -38,7 +38,7 @@ def head(title, desc, path, img, extra_ld=()):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=20261209b">
+<link rel="stylesheet" href="/assets/style.css?v=20261211">
 {ld}</head>
 <body>
 """
@@ -79,7 +79,7 @@ def footer():
 </footer>
 
 <a class="fab js-wa" href="#" data-msg="Hi! I'd like help choosing a golf cart tour in Rome." aria-label="Chat with us on WhatsApp">{WA_ICON.replace('width="18" height="18" ','')}</a>
-<script src="/assets/tours.js?v=20261209b"></script>
+<script src="/assets/tours.js?v=20261211"></script>
 </body>
 </html>
 """
@@ -252,7 +252,7 @@ def home():
     head = re.sub(r'<link href="https://fonts.googleapis.com/css2[^>]*>', NEWF_HOME, head)
     head = head.replace('<meta name="theme-color" content="#1f4fd1">', '<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">')
     write("assets/home.css", re.search(r"<style>(.*?)</style>", p, re.S).group(1).strip() + "\n" + HOME_EXTRA_CSS)
-    head += '<link rel="stylesheet" href="/assets/home.css?v=20261209b">\n</head>\n'
+    head += '<link rel="stylesheet" href="/assets/home.css?v=20261211">\n</head>\n'
     # 2. body from the draft
     body = p[p.index("<body>"):p.index("</body>")]
     body = body.replace('<nav aria-label="Main"><a href="#tours">Tours</a><a href="/golf-cart-tour-rome-price/">Prices</a><a href="/rome-night-golf-cart-tour/">At night</a><a href="#help">Help</a></nav>',
@@ -264,11 +264,13 @@ def home():
     links = "".join(f'<li><a href="/{q["slug"]}/">{html.escape(q["h1"])}</a></li>' for q in PAGES)
     allg = f'<section id="guides"><div class="wrap"><div class="shead"><div><h2>Guides before you book</h2></div></div><ul class="glist">{links}</ul></div></section>'
     body = body.replace('  <section id="help"', faq + "\n" + allg + "\n  <section id=\"help\"", 1)
-    body = body.replace('<script src="/assets/tours.js?v=20261209b"></script>', '<script src="/assets/i18n.js?v=20261202"></script>\n<script src="/assets/tours.js?v=20261209b"></script>')
+    body = body.replace('<script src="/assets/tours.js?v=20261211"></script>', '<script src="/assets/i18n.js?v=20261211"></script>\n<script src="/assets/tours.js?v=20261211"></script>')
     return head + body + "</body>\n</html>\n"
 
 NEWF_HOME = '<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">'
 HOME_EXTRA_CSS = """
+.price .p2,.p2{display:block;font-size:.78rem;color:#5b6270;font-weight:400;margin-top:2px}
+
 /* real Viator reviews (reviews.js) */
 .rv{display:block;margin:6px 0 2px;min-height:0}
 .rv-sum{display:inline-block;cursor:pointer;font-size:.86rem;color:#4a5160;text-decoration:underline dotted;text-underline-offset:3px;line-height:1.35}
@@ -434,7 +436,7 @@ for _root, _, _files in os.walk(OUT):
             if "consent.js" not in _h:
                 _h = _h.replace("</body>", _tag + "\n</body>", 1)
             if "tours.js" in _h and "quiz.js" not in _h:
-                _h = _h.replace("</body>", '<script src="/assets/quiz.js?v=20261201c" defer></script>\n</body>', 1)
+                _h = _h.replace("</body>", '<script src="/assets/quiz.js?v=20261211" defer></script>\n</body>', 1)
             if ("tours.js" in _h or "data-rvcode" in _h) and "reviews.js" not in _h:
                 _h = _h.replace("</body>", '<script src="/assets/reviews.js?v=20261209" defer></script>\n</body>', 1)
             open(_p, "w").write(_h)

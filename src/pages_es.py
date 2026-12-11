@@ -28,7 +28,7 @@ LANG = dict(
   help_h="Dinos tus fechas y te buscamos el tour",
   help_p="Envíanos por WhatsApp fechas, número de personas y zona del hotel. Te respondemos con las mejores opciones, incluidos tours nocturnos, para cruceros y a medida.",
   home_faqs=[
-    ("¿Cuánto cuesta un tour en carrito de golf por Roma?","Los tours exprés compartidos empiezan en unos 69 $ por persona. Los clásicos de 3 horas en grupo cuestan unos 100–150 $ por persona y los privados unos 81–230 $ por persona, o 400–800 $ por carrito."),
+    ("¿Cuánto cuesta un tour en carrito de golf por Roma?","Los tours exprés compartidos empiezan en unos 69 $ por persona. Los clásicos de 3 horas en grupo cuestan unos 100–150 $ por persona y los privados unos 170–330 € por persona si sois dos, o unos 75–100 € por persona en grupos de 4–7."),
     ("¿Cuánto dura?","La mayoría dura entre 2,5 y 3 horas. Los exprés, 1,5 horas; los de día completo, 6–8 horas."),
     ("¿Incluyen recogida en el hotel?","La mayoría de los privados incluye recogida en hoteles del centro histórico. Los compartidos suelen salir de un punto de encuentro."),
     ("¿Hay tours con guía en español?","Algunos sí, por ejemplo el tour nocturno privado con guías en español. Si necesitas guía en español, escríbenos por WhatsApp y lo buscamos."),
@@ -74,11 +74,11 @@ related=["tour-privado-carrito-golf-roma","precio-tour-carrito-golf-roma","roma-
 dict(
 slug="precio-tour-carrito-golf-roma", en="golf-cart-tour-rome-price", nav="Precios",
 title="¿Cuánto cuesta un tour en carrito de golf por Roma? Precios 2026",
-desc="Precios de los tours en carrito de golf por Roma: compartidos desde unos 69 $, privados desde unos 81 $ por persona, día completo y cruceros. Qué incluye y cómo ahorrar.",
+desc="Precios de los tours en carrito de golf por Roma: compartidos desde unos 69 $, privados unos 170–330 € por persona para dos o 75–100 € en grupo, día completo y cruceros. Qué incluye y cómo ahorrar.",
 h1="¿Cuánto cuesta un tour en carrito de golf por Roma?",
 lead="Precios reales de tours publicados, qué cambia el precio y cómo pagar menos.",
 img=TREVI, img_alt="La Fontana di Trevi",
-answer="Los tours en carrito de golf por Roma empiezan en unos 69 $ por persona (exprés compartido de 1,5 horas). Los clásicos de 3 horas en grupo cuestan unos 100–150 $ por persona, los privados unos 81–230 $ por persona (400–800 $ por carrito) y las excursiones desde el puerto de Civitavecchia desde unos 790 € por grupo.",
+answer="Los tours en carrito de golf por Roma empiezan en unos 69 $ por persona (exprés compartido de 1,5 horas). Los clásicos de 3 horas en grupo cuestan unos 100–150 $ por persona, los privados unos 170–330 € por persona para dos o 75–100 € por persona en grupos de 4–7 y las excursiones desde el puerto de Civitavecchia desde unos 790 € por grupo.",
 body="""
 <h2>Precio según el tipo de tour</h2>
 <div class="tablewrap"><table>
@@ -87,7 +87,7 @@ body="""
 <tr><td>Exprés compartido</td><td>1,5 h</td><td>Desde 69 $ por persona</td></tr>
 <tr><td>Clásico compartido (máx. 7)</td><td>2,5–3 h</td><td>100–150 $ por persona</td></tr>
 <tr><td>Con helado o comida</td><td>3 h</td><td>Unos 99–130 $ por persona</td></tr>
-<tr><td>Privado</td><td>2,5–4 h</td><td>81–230 $ por persona o 400–800 $ por carrito</td></tr>
+<tr><td>Privado</td><td>2,5–4 h</td><td>Unos 170–330 € por persona para 2; 75–100 € por persona en grupos de 4–7</td></tr>
 <tr><td>Día completo</td><td>6–7 h</td><td>Desde unos 204–240 $ por persona</td></tr>
 <tr><td>Crucero desde Civitavecchia</td><td>Unas 8 h</td><td>Desde unos 790 € por grupo</td></tr>
 </tbody></table></div>
@@ -108,11 +108,11 @@ related=["mejores-tours-carrito-golf-roma","tour-privado-carrito-golf-roma","val
 dict(
 slug="tour-privado-carrito-golf-roma", en="private-golf-cart-tour-rome", nav="Tours privados",
 title="Tour privado en carrito de golf por Roma: precios y recogida (2026)",
-desc="Tours privados en carrito de golf por Roma: desde unos 81 $ por persona, recogida en el hotel, duración, qué se ve y cuál reservar.",
+desc="Tours privados en carrito de golf por Roma: unos 170–330 € por persona para dos y desde unos 75 € en grupo, recogida en el hotel, duración, qué se ve y cuál reservar.",
 h1="Tours privados en carrito de golf por Roma",
 lead="Tu carrito, tu guía y tu ruta. Esto es lo que cuesta y cuáles merecen la pena.",
 img=COLOSSEUM, img_alt="El Coliseo de Roma",
-answer="Un tour privado en carrito de golf por Roma dura normalmente 2,5–3 horas y cuesta unos 81–230 $ por persona, o 400–800 $ por carrito completo. La mayoría incluye recogida en hoteles del centro histórico y puedes elegir las paradas.",
+answer="Un tour privado en carrito de golf por Roma dura normalmente 2,5–3 horas y cuesta unos 170–330 € por persona si sois dos (340–660 € en total), y baja a unos 75–100 € por persona en grupos de 4–7. La mayoría incluye recogida en hoteles del centro histórico y puedes elegir las paradas.",
 body="""
 <h2>Qué cambia en un tour privado</h2>
 <ul><li><b>Eliges la ruta.</b> ¿Más tiempo en el Coliseo y sin la Plaza de España? Solo tienes que decirlo.</li><li><b>Eliges el ritmo.</b> Paradas para fotos, un café o un helado cuando quieras.</li><li><b>Te recogen.</b> La mayoría recoge en hoteles del centro, a menudo dentro de las Murallas Aurelianas.</li></ul>
@@ -123,7 +123,7 @@ body="""
 """,
 tours="private",
 faqs=[
-("¿Cuánto cuesta un tour privado en carrito de golf por Roma?","Desde unos 81 $ por persona hasta unos 230 $ en opciones premium; por carrito, unos 400–800 $."),
+("¿Cuánto cuesta un tour privado en carrito de golf por Roma?","Para dos personas, unos 170–330 € por persona (340–660 € en total). En grupos de 4–7, unos 75–100 € por persona. Precios comprobados el 11 de diciembre de 2026."),
 ("¿Incluyen recogida en el hotel?","La mayoría sí, para hoteles del centro histórico."),
 ("¿Cuántas personas caben?","Normalmente 5–7 por carrito; algunos operadores usan dos carritos para grupos de hasta 14."),
 ],

@@ -2,6 +2,42 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-11: GO #13, prezzi corretti con l'API Viator (importante)
+**Problema trovato:**
+- Prezzi verificati via API (`pricingInfo` + `availability/schedules`, prezzi di listino RRP). Quasi tutti i tour Viator sono in **EUR**, solo Biga è in USD.
+- Il prezzo "da" che mostravamo valeva solo per **gruppi grandi**, e in $. Per due persone i privati costano molto di più. Esempi:
+  - centro città: "$81" contro €168 a testa in 2 / €75 in 6;
+  - 4 ore: "$106" contro €293 in 2 / €97 in 7;
+  - Rolling: "$107" contro €189 in 2 / €99 da 4 in su.
+- La frase "$400–800 per cart" e "$499 for up to 7" non erano più corrette.
+
+**Fatto:**
+1. tours.js:
+   - nuovi campi `cur` (€/$) e `p2` (prezzo a persona in 2);
+   - `price` = prezzo più basso a persona (gruppo grande);
+   - key-sights → null (fasce di prezzo poco chiare);
+   - tailorable €130/€250 (0 recensioni).
+   - Card (guide, home EN/ES/DE, quiz, schede /tour/) ora mostrano "from €75 per person · €168 per person for 2".
+2. Testi corretti, solo le frasi con i prezzi dei privati:
+   - EN: private (tabella nuova con le colonne "per 2" e "in gruppo"), price (tabella, cheapest, FAQ), vs-walking;
+   - ES/DE: prezzi e privati;
+   - FAQ della home (template).
+   - Nuova formula: "€170–330 a persona per due, €75–100 a persona in gruppi di 4–7".
+   - Lo shared express resta $69 (confermato dall'API).
+3. Home: "Prices checked December 2026" e nota sulla valuta (€ o $).
+4. Worker debug: `pricing` e `items` (fasce di prezzo) in `?debug=1&info=1`.
+
+**Nota:** modifiche ai testi di price (toccata il 10/12) e private (1/12) fatte prima dei 10–14 giorni, perché sono correzioni di fatti.
+
+**URL toccati:**
+- /private-golf-cart-tour-rome/, /golf-cart-tour-rome-price/, /golf-cart-vs-walking-tour-rome/;
+- ES/DE price e private, home EN/ES/DE;
+- tutte le card.
+
+**Prossimo GO:**
+- controllare le pagine ES/DE con i nuovi prezzi;
+- valutare un controllo automatico dei prezzi via API a ogni build (oggi i dati sono fissi in tours.js).
+
 ## 2026-12-10: GO #12, sezione "cheapest" nella pagina prezzi
 **Dati visti (Search Console, 7 giorni):**
 - Natale:
