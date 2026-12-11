@@ -19,11 +19,11 @@ async function viatorPhotos(url, env, ctx) {
     const r = await fetch(`https://api.viator.com/partner/products/${code}`, { headers: { "exp-api-key": KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" } });
     if (!r.ok) return new Response(JSON.stringify({ status: r.status }), { headers: { "content-type": "application/json" } });
     const p = await r.json();
-    const info = { title: p.title, reviews: p.reviews && { total: p.reviews.totalReviews, avg: p.reviews.combinedAverageRating }, duration: p.itinerary && p.itinerary.duration, status: p.status, maxTravelers: p.bookingRequirements && p.bookingRequirements.maxTravelersPerBooking, options: (p.productOptions || []).map(o => o.title), cancel: p.cancellationPolicy && p.cancellationPolicy.description };
+    const info = { title: p.title, reviews: p.reviews && { total: p.reviews.totalReviews, avg: p.reviews.combinedAverageRating }, duration: p.itinerary && p.itinerary.duration, status: p.status, maxTravelers: p.bookingRequirements && p.bookingRequirements.maxTravelersPerBooking, options: (p.productOptions || []).map(o => o.title), cancel: p.cancellationPolicy && p.cancellationPolicy.description, pricing: p.pricingInfo };
     try {
       const sr = await fetch(`https://api.viator.com/partner/availability/schedules/${code}`, { headers: { "exp-api-key": KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" } });
       info.schedStatus = sr.status;
-      if (sr.ok) { const sj = await sr.json(); info.currency = sj.currency; info.summary = sj.summary; }
+      if (sr.ok) { const sj = await sr.json(); info.currency = sj.currency; info.summary = sj.summary; info.items = (sj.bookableItems || []).map(b => ({ opt: b.productOptionCode, seasons: (b.seasons || []).slice(-1).map(se => ({ from: se.startDate, to: se.endDate, prices: ((se.pricingRecords || [])[0] || {}).pricingDetails })) })).slice(0, 4); }
     } catch (e) {}
     return new Response(JSON.stringify(info), { headers: { "content-type": "application/json" } });
   }
