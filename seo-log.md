@@ -12,6 +12,7 @@ Le voci più recenti stanno in cima.
 - GA4: pochissime sessioni con consenso.
 
 **Fatto:**
+- Prezzi di riserva in tours.js aggiornati ai prezzi Viator del 14/12 (LivTours 139→111 €, IterItaly 290→270 €, city-center 75→60 €, four-hours 97→75 €, gelato 117→97 €).
 - Prezzi automatici dei tour Viator: endpoint `/api/viator/prices` più aggiornamento lato client delle card (vedi CLAUDE.md). Le card mostrano sempre il prezzo di listino del giorno; se Viator non risponde restano i prezzi verificati l'11/12.
 
 **URL toccati:** nessun testo; solo tours.js, la home (data-pmin) e il worker.
@@ -19,6 +20,7 @@ Le voci più recenti stanno in cima.
 **Prossimo GO:**
 - Natale: dopo il picco, testo per "Christmas Eve / New Year in Rome by golf cart"?
 - best (pos. 18): rivedere title e intro dopo il 16/12;
+- Ricontrollare le tabelle di testo (pagina prezzi, LivTours, private) con i nuovi prezzi Viator (non toccate oggi per la regola dei 10–14 giorni).
 - seniors: arriva un clic da Bing, la pagina è a pos. 50 su Google.
 
 ## 2026-12-11: GO #13, prezzi corretti con l'API Viator (importante)
