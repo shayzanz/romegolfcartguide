@@ -32,6 +32,10 @@ Claude è il responsabile della crescita SEO + GEO/AEO (traffico da Google e dal
     - Client: `site/assets/reviews.js` (defer, aggiunto da build.py dove c'è tours.js o `data-rvcode`). Mostra "★ 4.9 (584 reviews) · Reviews from Viator" sotto il titolo dei tour Viator (home, guide, /tour/), con riquadro al passaggio del mouse o al tocco: 2 recensioni e "Read all reviews" (campagna `rgcg-<id>-reviews`).
     - Se l'API non risponde non mostra niente. Mai recensioni inventate. Nel riquadro la fonte (Viator/Tripadvisor) è indicata: eccezione voluta da Shay alla regola "niente nomi delle piattaforme", ed è richiesta anche da Viator.
     - I tour GetYourGuide non hanno recensioni Viator: niente riquadro.
+  - **Prezzi Viator automatici (dal 14/12/2026):**
+    - Worker `/api/viator/prices?codes=`: prezzo di listino adulto a persona, minimo (`min`) e per 2 persone (`p2`), con la valuta; cache 24 h, solo codici di tours.js.
+    - tours.js `rgcgLivePrices()` aggiorna `[data-pmin]` e `[data-p2]` nelle card (home, guide). Se Viator non risponde restano i valori di tours.js (`price`, `p2`, `cur`, controllati l'11/12).
+    - I testi delle pagine (tabelle prezzi) restano fissi con la data: ricontrollarli ogni tanto con `/api/viator-photos?codes=<code>&debug=1&info=1`.
 - `site/`: il sito pubblicato. Non c'è build lato host: si genera in locale con build.py e si committa `site/`. Cache degli asset in `site/_headers`.
 - `src/build.py`: genera tutto il sito. Si lancia con `python3 src/build.py` dalla root del repo (serve node per `tourpages.py`).
   - `src/pages.py`: guide in inglese (slug, title, desc, h1, body HTML, faqs, tours, related, immagini Unsplash per ID).

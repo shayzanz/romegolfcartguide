@@ -2,6 +2,25 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-14: GO #14, prezzi automatici
+**Dati visti (Search Console, 7 giorni):**
+- **Pagina prezzi: 58 impressioni, pos. 8.8** (era 12 impressioni, pos. 12): la sezione "cheapest" del 10/12 funziona.
+- **LivTours: 11 impressioni, pos. 10.9** (era circa 50 senza pagina).
+- Notte: 59 impressioni, pos. 12.5. best: 135 impressioni, pos. 18. Worth-it: 20 impressioni, pos. 9.7, 1 clic.
+- Natale: EN 211 impressioni, pos. 8.8, 0 clic (cala dopo l'8/12); ES 162 impressioni, 5 clic; DE 56 impressioni, 1 clic.
+- **Bing: primi dati!** 3 query, 1 clic ("golf cart tours rome best for seniors").
+- GA4: pochissime sessioni con consenso.
+
+**Fatto:**
+- Prezzi automatici dei tour Viator: endpoint `/api/viator/prices` più aggiornamento lato client delle card (vedi CLAUDE.md). Le card mostrano sempre il prezzo di listino del giorno; se Viator non risponde restano i prezzi verificati l'11/12.
+
+**URL toccati:** nessun testo; solo tours.js, la home (data-pmin) e il worker.
+
+**Prossimo GO:**
+- Natale: dopo il picco, testo per "Christmas Eve / New Year in Rome by golf cart"?
+- best (pos. 18): rivedere title e intro dopo il 16/12;
+- seniors: arriva un clic da Bing, la pagina è a pos. 50 su Google.
+
 ## 2026-12-11: GO #13, prezzi corretti con l'API Viator (importante)
 **Problema trovato:**
 - Prezzi verificati via API (`pricingInfo` + `availability/schedules`, prezzi di listino RRP). Quasi tutti i tour Viator sono in **EUR**, solo Biga è in USD.

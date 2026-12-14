@@ -225,7 +225,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 <footer><div class="wrap"><span>© 2026 RomeGolfCartGuide.com</span><a href="/privacy.html">Privacy</a><a href="/about/">About</a><span>Photos: Unsplash and tour operators</span></div></footer>
 <div class="dock"><a class="btn btn-line" href="#finder">Filters</a><a class="btn btn-blue" href="#tours">See tours</a></div>
 
-<script src="/assets/tours.js?v=20261211"></script>
+<script src="/assets/tours.js?v=20261214"></script>
 <script>
 (function(){
   var U = function(i,w){return 'https://images.unsplash.com/photo-'+i+'?auto=format&fit=crop&w='+(w||800)+'&q=70'};
@@ -262,7 +262,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     if (t.treat||t.food) feats.push('Gelato or food');
     if (t.night) feats.push('Evening');
     if (/free cancellation/i.test(t.note||'')) feats.push('Free cancellation');
-    var price = t.price ? 'From <b>'+(t.cur||'$')+t.price+'</b> per person'+(t.p2?'<span class="p2">'+(t.cur||'$')+t.p2+' per person for 2</span>':'') : '<b>See today\'s price</b>';
+    var price = t.price ? 'From <b'+(t.gyg?'':' data-pmin="'+vcode(t)+'"')+'>'+(t.cur||'$')+t.price+'</b> per person'+(t.p2?'<span class="p2"><span'+(t.gyg?'':' data-p2="'+vcode(t)+'"')+'>'+(t.cur||'$')+t.p2+'</span>'+' per person for 2</span>':'') : '<b>See today\'s price</b>';
     return '<a class="card" data-id="'+t.id+'"'+(t.gyg?'':' data-code="'+vcode(t)+'"')+' href="'+href(t)+'" target="_blank" rel="sponsored nofollow noopener" data-src="card">'+
       '<div class="ph"><img src="'+U(VPHOTO[t.id]||t.img,700)+'" alt="'+(t.alt||'')+'" loading="lazy">'+(t.badge?'<span class="badge'+(t.rank<=2?' sun':'')+'">'+t.badge+'</span>':'')+'</div>'+
       '<div class="bd"><span class="kind">'+kind+'</span><h3>'+t.name+'</h3>'+(t.gyg?'':'<span class="rv" data-rvcode="'+vcode(t)+'" data-href="'+viator(t.path, t.id+'-reviews')+'"></span>')+
@@ -315,7 +315,7 @@ TR = {
   ('>Filters<','>Filtros<'),('>See tours<','>Ver tours<'),
   ("'Private tour'","'Tour privado'"),("'Small group'","'Grupo reducido'"),("'Private or group'","'Privado o en grupo'"),("'Gelato or food'","'Helado o comida'"),
   ("feats.push('Evening')","feats.push('Al atardecer')"),("feats.push('Free cancellation')","feats.push('Cancelación gratuita')"),
-  ("'From <b>'+(t.cur||'$')+t.price+'</b> per person'","'Desde <b>'+(t.cur||'$')+t.price+'</b> por persona'"),("' per person for 2</span>'","' por persona para 2</span>'"),("'<b>See today\\'s price</b>'","'<b>Ver el precio de hoy</b>'"),
+  ("'</b> per person'","'</b> por persona'"),("? 'From <b'","? 'Desde <b'"),("' per person for 2</span>'","' por persona para 2</span>'"),("'<b>See today\\'s price</b>'","'<b>Ver el precio de hoy</b>'"),
   ("No tour matches all of that. <a href=\"#help\">Ask us on WhatsApp</a> and we\\'ll find one.","Ningún tour cumple todo. <a href=\"#help\">Pregúntanos por WhatsApp</a> y te buscamos uno."),
   ("n + (n===1?' tour':' tours') + ' match'","n + (n===1?' tour encontrado':' tours encontrados')"),
   ("'Show ' + n + (n===1?' tour':' tours') : 'No exact match'","'Ver ' + n + (n===1?' tour':' tours') : 'Sin coincidencias'"),
@@ -335,7 +335,7 @@ TR = {
   ('>Filters<','>Filter<'),('>See tours<','>Touren ansehen<'),
   ("'Private tour'","'Private Tour'"),("'Small group'","'Kleine Gruppe'"),("'Private or group'","'Privat oder Gruppe'"),("'Gelato or food'","'Eis oder Essen'"),
   ("feats.push('Evening')","feats.push('Abends')"),("feats.push('Free cancellation')","feats.push('Kostenlose Stornierung')"),
-  ("'From <b>'+(t.cur||'$')+t.price+'</b> per person'","'ab <b>'+(t.cur||'$')+t.price+'</b> pro Person'"),("' per person for 2</span>'","' pro Person zu zweit</span>'"),("'<b>See today\\'s price</b>'","'<b>Heutigen Preis ansehen</b>'"),
+  ("'</b> per person'","'</b> pro Person'"),("? 'From <b'","? 'ab <b'"),("' per person for 2</span>'","' pro Person zu zweit</span>'"),("'<b>See today\\'s price</b>'","'<b>Heutigen Preis ansehen</b>'"),
   ("No tour matches all of that. <a href=\"#help\">Ask us on WhatsApp</a> and we\\'ll find one.","Keine Tour passt zu allem. <a href=\"#help\">Frag uns auf WhatsApp</a>, wir finden eine."),
   ("n + (n===1?' tour':' tours') + ' match'","n + (n===1?' Tour passt':' Touren passen')"),
   ("'Show ' + n + (n===1?' tour':' tours') : 'No exact match'","n + (n===1?' Tour zeigen':' Touren zeigen') : 'Keine genaue Übereinstimmung'"),

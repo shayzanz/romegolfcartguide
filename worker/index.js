@@ -115,6 +115,48 @@ async function viatorReviews(url, env, ctx) {
   return res;
 }
 
+
+// ---- Live "from" prices for our Viator tours (regular retail prices, adult, per person) ----
+// Returns { code: { cur, min, p2 } }: min = lowest adult price per person (any group size),
+// p2 = adult price per person when 2 people book. Only codes in tours.js. Cached 24 h. Nothing if Viator fails.
+async function viatorPrices(url, env, ctx) {
+  const ours = await ourCodes(env);
+  const codes = [...new Set((url.searchParams.get("codes") || "").split(","))].filter(c => /^[0-9A-Za-z]{2,20}$/.test(c) && ours.has(c)).sort().slice(0, 30);
+  if (!codes.length || !env.VIATOR_API_KEY) return rvJson({}, 600);
+  const cache = caches.default;
+  const key = new Request(`https://cache.internal/rgcg-prices-v1?codes=${codes.join(",")}`);
+  const hit = await cache.match(key);
+  if (hit) return hit;
+  const KEY = String(env.VIATOR_API_KEY).trim();
+  const out = {};
+  await Promise.all(codes.map(async (code) => {
+    try {
+      const r = await fetch(`https://api.viator.com/partner/availability/schedules/${code}`, { headers: { "exp-api-key": KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" } });
+      if (!r.ok) return;
+      const j = await r.json();
+      const today = new Date().toISOString().slice(0, 10);
+      let min = null, p2 = null;
+      for (const it of (j.bookableItems || [])) {
+        for (const se of (it.seasons || [])) {
+          if (se.endDate && se.endDate < today) continue;
+          for (const pr of (se.pricingRecords || [])) for (const d of (pr.pricingDetails || [])) {
+            if (d.pricingPackageType !== "PER_PERSON" || (d.ageBand && d.ageBand !== "ADULT")) continue;
+            const v = d.price && d.price.original && d.price.original.recommendedRetailPrice;
+            if (!v) continue;
+            if (min === null || v < min) min = v;
+            const lo = d.minTravelers || 1, hi = d.maxTravelers || 99;
+            if (lo <= 2 && 2 <= hi && (p2 === null || v < p2)) p2 = v;
+          }
+        }
+      }
+      if (min !== null) out[code] = { cur: j.currency, min: Math.round(min), p2: p2 !== null && Math.round(p2) !== Math.round(min) ? Math.round(p2) : null };
+    } catch (e) {}
+  }));
+  const res = rvJson(out, Object.keys(out).length ? DAY : 600);
+  if (Object.keys(out).length) ctx.waitUntil(cache.put(key, res.clone()));
+  return res;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -123,6 +165,9 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
     if (url.pathname === "/api/viator-photos") return viatorPhotos(url, env, ctx);
+    if (url.pathname === "/api/viator/prices") {
+      try { return await viatorPrices(url, env, ctx); } catch (e) { return rvJson({}, 300); }
+    }
     if (url.pathname === "/api/viator/reviews") {
       try { return await viatorReviews(url, env, ctx); } catch (e) { return rvJson({ product: null, reviews: [], error: "upstream" }, 300); }
     }

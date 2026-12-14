@@ -231,13 +231,14 @@ function photoFor(t){
   return p;
 }
 
+function vc(t){ return (!t.gyg && !t.wa && t.path) ? t.path.split('/').pop().replace(/^d\d+-/,'') : ''; }
 function tourRow(t){
   const ph = photoFor(t);
   const isWa = !!t.wa;
   const href = isWa ? waLink(t.wa) : t.gyg ? gyg(t.gyg, t.id) : viator(t.path, t.id);
   const kind = UI[t.type];
   const price = t.price !== null
-    ? `<div class="price"><small>${UI.from}</small><strong>${t.cur || '$'}${t.price}</strong><small>${UI.pp}</small>${t.p2 ? `<small class="p2">${t.cur || '$'}${t.p2} ${UI.for2}</small>` : ''}</div>`
+    ? `<div class="price"><small>${UI.from}</small><strong${vc(t) ? ` data-pmin="${vc(t)}"` : ''}>${t.cur || '$'}${t.price}</strong><small>${UI.pp}</small>${t.p2 ? `<small class="p2"><span${vc(t) ? ` data-p2="${vc(t)}"` : ''}>${t.cur || '$'}${t.p2}</span> ${UI.for2}</small>` : ''}</div>`
     : `<div class="price"><small>${UI.price}</small><strong style="font-size:1.2rem">${t.priceText || UI.livePrice}</strong></div>`;
   const btn = isWa
     ? `<a class="btn btn-wa" href="${href}" target="_blank" rel="noopener">${UI.ask}</a>`
@@ -342,3 +343,17 @@ if ($('#list')) {
 /* WhatsApp links and footer year */
 document.querySelectorAll('.js-wa').forEach(a => { a.href = waLink(a.dataset.msg || 'Hi!'); a.target = '_blank'; a.rel = 'noopener'; });
 document.querySelectorAll('.yr').forEach(e => e.textContent = new Date().getFullYear());
+
+/* Live prices for Viator tours (regular price per person, via our Worker); keeps the checked price if unavailable */
+window.rgcgLivePrices = function(){
+  const els = [...document.querySelectorAll('[data-pmin]')];
+  if (!els.length || !window.fetch) return;
+  const codes = [...new Set(els.map(e => e.dataset.pmin))].join(',');
+  const sym = c => c === 'EUR' ? '€' : c === 'USD' ? '$' : c === 'GBP' ? '£' : '';
+  fetch('/api/viator/prices?codes=' + codes).then(r => r.ok ? r.json() : {}).then(m => {
+    els.forEach(e => { const v = m[e.dataset.pmin]; if (v && v.min && sym(v.cur)) e.textContent = sym(v.cur) + v.min; });
+    document.querySelectorAll('[data-p2]').forEach(e => { const v = m[e.dataset.p2]; if (!v || !sym(v.cur)) return;
+      const box = e.closest('.p2'); if (v.p2) e.textContent = sym(v.cur) + v.p2; else if (box) box.remove(); });
+  }).catch(() => {});
+};
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', window.rgcgLivePrices); else window.rgcgLivePrices();
