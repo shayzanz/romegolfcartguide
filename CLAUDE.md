@@ -36,6 +36,10 @@ Claude è il responsabile della crescita SEO + GEO/AEO (traffico da Google e dal
     - Worker `/api/viator/prices?codes=`: prezzo di listino adulto a persona, minimo (`min`) e per 2 persone (`p2`), con la valuta; cache 24 h, solo codici di tours.js.
     - tours.js `rgcgLivePrices()` aggiorna `[data-pmin]` e `[data-p2]` nelle card (home, guide). Se Viator non risponde restano i valori di tours.js (`price`, `p2`, `cur`, aggiornati il 14/12).
     - I testi delle pagine (tabelle prezzi) restano fissi con la data: ricontrollarli ogni tanto con `/api/viator-photos?codes=<code>&debug=1&info=1`.
+- **Link partner per hotel (dal 14/12/2026):**
+  - Link da dare all'hotel: `https://romegolfcartguide.com/h/<codice>/` (il worker fa 302 a `/?ref=<codice>`, noindex). Primo hotel: `effeluxury`.
+  - consent.js salva il codice in sessionStorage (solo per la visita) e aggiunge `-h-<codice>` alla campagna di tutti i link Viator (`campaign`) e GYG (`cmp`), più "(ref: <codice>)" al messaggio WhatsApp. Eventi GA4 con parametro `ref`.
+  - Shay vede le prenotazioni di ogni hotel filtrando per campagna nelle dashboard Viator/GYG. Spiegato nella privacy policy ("Partner links").
 - `site/`: il sito pubblicato. Non c'è build lato host: si genera in locale con build.py e si committa `site/`. Cache degli asset in `site/_headers`.
 - `src/build.py`: genera tutto il sito. Si lancia con `python3 src/build.py` dalla root del repo (serve node per `tourpages.py`).
   - `src/pages.py`: guide in inglese (slug, title, desc, h1, body HTML, faqs, tours, related, immagini Unsplash per ID).

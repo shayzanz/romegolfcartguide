@@ -164,6 +164,8 @@ export default {
       url.hostname = "romegolfcartguide.com";
       return Response.redirect(url.toString(), 301);
     }
+    const h = url.pathname.match(/^\/h\/([a-z0-9-]{2,24})\/?$/);
+    if (h) return new Response(null, { status: 302, headers: { Location: "/?ref=" + h[1], "X-Robots-Tag": "noindex", "Cache-Control": "no-store" } });
     if (url.pathname === "/api/viator-photos") return viatorPhotos(url, env, ctx);
     if (url.pathname === "/api/viator/prices") {
       try { return await viatorPrices(url, env, ctx); } catch (e) { return rvJson({}, 300); }

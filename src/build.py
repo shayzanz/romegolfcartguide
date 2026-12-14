@@ -428,7 +428,7 @@ _cj = os.path.join(OUT, "assets", "consent.js")
 _c = open(_cj).read()
 _c = re.sub(r"var GA_ID = '[^']*';", f"var GA_ID = '{GA_ID}';", _c, count=1)
 open(_cj, "w").write(_c)
-_tag = '<script src="/assets/consent.js?v=20261201" defer></script>'
+_tag = '<script src="/assets/consent.js?v=20261214" defer></script>'
 for _root, _, _files in os.walk(OUT):
     for _f in _files:
         if _f.endswith(".html"):

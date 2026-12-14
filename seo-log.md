@@ -2,6 +2,10 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-14 (sera): link partner per hotel
+- Richiesta di Shay: link tracciato per l'hotel effeluxury. Link: https://romegolfcartguide.com/h/effeluxury/ → campagne `rgcg-<tour>-h-effeluxury`. QR code inviato a Shay.
+- Toccati: worker (route /h/), consent.js, privacy policy. Nessuna pagina SEO.
+
 ## 2026-12-14: GO #14, prezzi automatici
 **Dati visti (Search Console, 7 giorni):**
 - **Pagina prezzi: 58 impressioni, pos. 8.8** (era 12 impressioni, pos. 12): la sezione "cheapest" del 10/12 funziona.

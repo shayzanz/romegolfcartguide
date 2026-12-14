@@ -47,11 +47,33 @@
   }
 
   // ---- conversion events (sent only when consent was given) ----
-  function track(name, params) { if (loaded && window.gtag) gtag('event', name, params); }
+  // ---- partner referral (e.g. hotels): /h/<code>/ or ?ref=<code> adds -h-<code> to booking campaigns, for this visit only ----
+  var REF = '';
+  try {
+    var q = new URLSearchParams(location.search).get('ref');
+    if (q && /^[a-z0-9-]{2,24}$/.test(q)) sessionStorage.setItem('rgcg_ref', q);
+    REF = sessionStorage.getItem('rgcg_ref') || '';
+  } catch (e) {}
+  function refLink(a) {
+    if (!REF || !a.href || a.dataset.ref) return;
+    try {
+      var u = new URL(a.href), k = /viator\.com$/.test(u.hostname) ? 'campaign' : /getyourguide\.com$/.test(u.hostname) ? 'cmp' : '';
+      if (k) { u.searchParams.set(k, (u.searchParams.get(k) || 'rgcg') + '-h-' + REF); a.href = u.toString(); a.dataset.ref = '1'; }
+      else if (/wa\.me$/.test(u.hostname)) { u.searchParams.set('text', (u.searchParams.get('text') || 'Hi!') + ' (ref: ' + REF + ')'); a.href = u.toString(); a.dataset.ref = '1'; }
+    } catch (e) {}
+  }
+  if (REF) {
+    var fixAll = function () { document.querySelectorAll('a[href*="viator.com"],a[href*="getyourguide.com"],a[href*="wa.me"]').forEach(refLink); };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fixAll); else fixAll();
+    new MutationObserver(fixAll).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['href'] });
+    ['mousedown', 'touchstart', 'keydown'].forEach(function (ev) { document.addEventListener(ev, function (e) { var a = e.target.closest && e.target.closest('a'); if (a) refLink(a); }, true); });
+  }
+  function track(name, params) { if (loaded && window.gtag) { if (REF) params.ref = REF; gtag('event', name, params); } }
   window.rgcgTrack = track; // used by quiz.js
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a');
     if (!a) return;
+    refLink(a);
     var href = a.href || '';
     var where = location.pathname;
     if (/viator\.com/.test(href) || /getyourguide\.com/.test(href)) {
