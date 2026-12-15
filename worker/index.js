@@ -124,7 +124,7 @@ async function viatorPrices(url, env, ctx) {
   const codes = [...new Set((url.searchParams.get("codes") || "").split(","))].filter(c => /^[0-9A-Za-z]{2,20}$/.test(c) && ours.has(c)).sort().slice(0, 30);
   if (!codes.length || !env.VIATOR_API_KEY) return rvJson({}, 600);
   const cache = caches.default;
-  const key = new Request(`https://cache.internal/rgcg-prices-v1?codes=${codes.join(",")}`);
+  const key = new Request(`https://cache.internal/rgcg-prices-v2?codes=${codes.join(",")}`);
   const hit = await cache.match(key);
   if (hit) return hit;
   const KEY = String(env.VIATOR_API_KEY).trim();
@@ -135,10 +135,13 @@ async function viatorPrices(url, env, ctx) {
       if (!r.ok) return;
       const j = await r.json();
       const today = new Date().toISOString().slice(0, 10);
+      // skip past seasons and one-off promos shorter than a week (single-date offers), unless nothing else is left
+      const days = se => se.endDate ? (Date.parse(se.endDate) - Date.parse(se.startDate)) / 864e5 + 1 : 999;
+      const all = (j.bookableItems || []).flatMap(it => (it.seasons || []).filter(se => !se.endDate || se.endDate >= today));
+      const long = all.filter(se => days(se) >= 7);
       let min = null, p2 = null;
-      for (const it of (j.bookableItems || [])) {
-        for (const se of (it.seasons || [])) {
-          if (se.endDate && se.endDate < today) continue;
+      {
+        for (const se of (long.length ? long : all)) {
           for (const pr of (se.pricingRecords || [])) for (const d of (pr.pricingDetails || [])) {
             if (d.pricingPackageType !== "PER_PERSON" || (d.ageBand && d.ageBand !== "ADULT")) continue;
             const v = d.price && d.price.original && d.price.original.recommendedRetailPrice;

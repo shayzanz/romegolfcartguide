@@ -2,6 +2,26 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-15: GO #15, prezzi corretti per stagione
+**Dati visti (Search Console, 7 giorni, query):**
+- La pagina best compare per le query principali: "golf cart tours in rome" pos. 11.8, "rome golf cart tour" pos. 21.6 (22 impressioni), "golf cart tour rome" pos. 27. Serve autorità (backlink) più che testo.
+- Notte: "rome golf cart night tour" pos. 12, "rome evening golf cart tour" pos. 10.7.
+- Brand: "biga tours" (pagina tour biga-express pos. 22), "rolling rome" pos. 14.
+- Seniors: query "tours of rome for seniors" pos. 58–68: la pagina è lontana.
+- Link hotel effeluxury: verificato da Shay su GYG e Viator (campagna `...-h-effeluxury`).
+
+**Fatto:**
+- Scoperto che i prezzi Viator cambiano per stagione (city-center: 159 € per 2 / 60 € per 7 in inverno, fino a 185/78 € in estate) e per giorno (LivTours 111–154 €). Il prezzo automatico prendeva anche offerte di un solo giorno (four-hours "da 75 €" solo il 17/12): il worker ora ignora le stagioni sotto i 7 giorni (cache v2).
+- Pagine private e prezzi (EN): tabelle e FAQ con fasce di prezzo per stagione/opzione, data 15/12. Correzione di dati, non riscrittura: eccezione alla regola dei 10–14 giorni.
+- tours.js: fallback four-hours 97/173 €, LivTours 116 €.
+- Debug worker: `&full=1` mostra tutte le stagioni e fasce.
+
+**URL toccati:** /private-golf-cart-tour-rome/, /golf-cart-tour-rome-price/.
+
+**Prossimo GO:**
+- best: lavorare sui backlink (testi A, B, C pronti) più che sul testo.
+- notte: pagina toccabile dal 17/12 (pos. 11–12 su più varianti).
+
 ## 2026-12-14 (sera): link partner per hotel
 - Richiesta di Shay: link tracciato per l'hotel effeluxury. Link: https://romegolfcartguide.com/h/effeluxury/ → campagne `rgcg-<tour>-h-effeluxury`. QR code inviato a Shay.
 - Toccati: worker (route /h/), consent.js, privacy policy. Nessuna pagina SEO.
