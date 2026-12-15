@@ -78,7 +78,7 @@ Titolo: *Are golf cart tours still allowed in Rome? What's changing in 2026*
 >
 > **What's already decided.** In April 2025 Rome's city assembly approved guidelines for traffic in the historic center: tourist golf carts should be inside the UNESCO area only for the time needed to pick up and carry passengers, with detailed rules to follow.
 >
-> **What's being discussed.** On 16 September 2026 a bill (no. 302) was filed in the Lazio regional council. It would let cities set fixed routes, stops, time slots and a maximum number of carts in historic centers, and create a regional register of authorised operators. Committee hearings started at the end of September. As of early December 2026 I haven't found news that it has been approved.
+> **What's being discussed.** On 16 September 2026 a bill (no. 302) was filed in the Lazio regional council. It would let cities set fixed routes, stops, time slots and a maximum number of carts in historic centers, and create a regional register of authorised operators. Committee hearings started at the end of September. As of mid-December 2026 I haven't found news that it has been approved.
 >
 > **What it means for visitors.** Tours are running and can be booked. Pick an established operator with reviews and a written confirmation, check the free cancellation terms, and avoid drivers who offer rides on the street.
 >
@@ -87,3 +87,10 @@ Titolo: *Are golf cart tours still allowed in Rome? What's changing in 2026*
 ## Bing: pagine da inviare con "Request indexing" (5 al giorno)
 - 2/12 (fatte da Shay): best, private, price, are-golf-cart-tours-allowed, night, biga.
 - 3/12: /golf-cart-tour-rome-with-kids/, /golf-cart-tour-rome-seniors/, /is-a-golf-cart-tour-in-rome-worth-it/, /rome-christmas-lights-tour/, /es/
+
+## Aggiornamento del 15/12/2026
+- Shay vuole solo azioni digitali, senza contattare persone: niente email a blog/operatori.
+- Fatto: link incrociati tra i due siti (Amalfi home 5 lingue → Rome, PR #27 da unire; Rome "One day in Rome" → Amalfi).
+- Medium: testo C aggiornato a metà dicembre (nessuna notizia di approvazione della PdL 302 al 15/12).
+- Reddit, risposta D su "Is a golf cart tour in Rome worth it?":
+> Depends on your group and budget. A classic tour is about 3 hours and covers 6–8 big sights (Colosseum and Forum from outside, Pantheon, Trevi, Navona, Spanish Steps, usually a viewpoint like Giardino degli Aranci), with stops for photos but not inside the monuments. Shared seats start around $69 pp for a 1.5-hour express ride. Private carts are priced per person but get much cheaper with more people: around €159 pp for 2 in winter vs about €60 pp for 7 on the cheapest private tour I've seen. Worth it if you have only 1–2 days, older travellers or kids, or it's summer heat. If you're young, on a budget and like walking, the same loop is doable on foot in a day. Book online with free cancellation and skip drivers offering rides on the street near Trevi/Pantheon. I keep a comparison with prices here (my own site): https://romegolfcartguide.com/is-a-golf-cart-tour-in-rome-worth-it/
