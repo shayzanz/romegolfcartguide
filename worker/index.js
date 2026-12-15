@@ -23,7 +23,7 @@ async function viatorPhotos(url, env, ctx) {
     try {
       const sr = await fetch(`https://api.viator.com/partner/availability/schedules/${code}`, { headers: { "exp-api-key": KEY, "Accept-Language": "en-US", "Accept": "application/json;version=2.0" } });
       info.schedStatus = sr.status;
-      if (sr.ok) { const sj = await sr.json(); info.currency = sj.currency; info.summary = sj.summary; info.items = (sj.bookableItems || []).map(b => ({ opt: b.productOptionCode, seasons: (b.seasons || []).slice(-1).map(se => ({ from: se.startDate, to: se.endDate, prices: ((se.pricingRecords || [])[0] || {}).pricingDetails })) })).slice(0, 4); }
+      if (sr.ok) { const sj = await sr.json(); info.currency = sj.currency; info.summary = sj.summary; info.items = (sj.bookableItems || []).map(b => ({ opt: b.productOptionCode, seasons: (b.seasons || []).slice(-1).map(se => ({ from: se.startDate, to: se.endDate, prices: ((se.pricingRecords || [])[0] || {}).pricingDetails })) })).slice(0, 4); if (url.searchParams.get("full")) info.full = (sj.bookableItems || []).map(b => b.productOptionCode + ': ' + (b.seasons || []).map(se => se.startDate + '>' + (se.endDate || '') + ' [' + (se.pricingRecords || []).map(pr => (pr.daysOfWeek || []).length + 'd ' + (pr.pricingDetails || []).filter(d => d.ageBand === 'ADULT').map(d => d.minTravelers + '-' + (d.maxTravelers || '') + '=' + (d.price && d.price.original && d.price.original.recommendedRetailPrice)).join(',')).join(' / ') + ']').join(' ')); }
     } catch (e) {}
     return new Response(JSON.stringify(info), { headers: { "content-type": "application/json" } });
   }
