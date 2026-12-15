@@ -635,6 +635,9 @@ body="""
 
 <h2>Evening: Trastevere</h2>
 <p>Cross the river to Trastevere for an aperitivo and dinner among ivy-covered streets. In summer, consider swapping the morning for a <a href="/rome-night-golf-cart-tour/">night golf cart tour</a> instead.</p>
+
+<h2>Heading to the Amalfi Coast next?</h2>
+<p>Rome and the Amalfi Coast are often done in one trip: the fast train to Naples takes about 70 minutes, then it's a ferry or transfer to Sorrento, Positano or Amalfi. If a boat day to Capri is on your list, our sister site <a href="https://amalficoastboatguide.com/">Amalfi Coast Boat Guide</a> compares the boat tours, shared and private.</p>
 """,
 tours="classic",
 faqs=[
