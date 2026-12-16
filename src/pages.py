@@ -263,27 +263,32 @@ related=["private-golf-cart-tour-rome","golf-cart-vs-walking-tour-rome","one-day
 # ------------------------------------------------------------------
 dict(
 slug="rome-night-golf-cart-tour",
-modified="2026-12-03",
+modified="2026-12-16",
 nav="Night tours",
-title="Rome Golf Cart Tour at Night: Best Evening Tours & Start Times (2026)",
-desc="Evening and night golf cart tours in Rome compared: a 2-hour private tour with hotel pickup or a 3-hour sunset tour with aperitivo. Sunset times by month, routes and tips.",
+title="Rome Golf Cart Tour at Night: 3 Evening Tours, Prices & Start Times (2026)",
+desc="Night golf cart tours in Rome compared: a shared 3-hour tour from about €75, a 2-hour private tour with hotel pickup and a sunset tour with aperitivo. Prices, sunset times, tips.",
 h1="Rome by night: evening golf cart tours",
 lead="Cooler air, quieter streets and the monuments lit up. Rome after dark is a different city.",
 img=COLOSSEUM_NIGHT, img_alt="The Colosseum lit up at night",
-answer="Night golf cart tours in Rome usually run for about 2 hours, starting around sunset. You see the Colosseum, Trevi Fountain, Piazza Navona and other landmarks lit up, with fewer crowds and cooler temperatures. They're most popular from May to September, and private evening tours can be arranged year-round.",
+answer="Night golf cart tours in Rome last 2–3 hours and start around sunset. The cheapest is a shared 3-hour tour from about €75 per person; private tours with hotel pickup cost more. You see the Colosseum, Trevi Fountain, Piazza Navona and other landmarks lit up, with fewer crowds and cooler temperatures. They're most popular from May to September, and private evening tours can be arranged year-round.",
 body="""
-<h2>The two evening tours worth booking</h2>
+<h2>Three evening tours compared</h2>
 <div class="tablewrap"><table>
-<thead><tr><th></th><th>Rome by Night (private)</th><th>Sunset tour with aperitivo</th></tr></thead>
+<thead><tr><th></th><th>Rome by Night (private)</th><th>Sunset tour with aperitivo</th><th>Rome by Night (shared)</th></tr></thead>
 <tbody>
-<tr><td>Length</td><td>2 hours</td><td>3 hours</td></tr>
-<tr><td>Type</td><td>Private cart, just your group</td><td>Small group or private</td></tr>
-<tr><td>Hotel pickup</td><td>Yes, in the center</td><td>No, meeting point</td></tr>
-<tr><td>Food and drink</td><td>No</td><td>Italian aperitivo at the end</td></tr>
-<tr><td>Rating</td><td>4.9/5 (162 reviews)</td><td>4.8/5 (391 reviews)</td></tr>
-<tr><td>Best for</td><td>Families, older travellers, anyone tired after a day of walking</td><td>Couples and friends who want a drink with the view</td></tr>
+<tr><td>Length</td><td>2 hours</td><td>3 hours</td><td>3 hours</td></tr>
+<tr><td>Type</td><td>Private cart, just your group</td><td>Small group or private</td><td>Shared, up to 15 per booking</td></tr>
+<tr><td>Hotel pickup</td><td>Yes, in the center</td><td>No, meeting point</td><td>Optional (costs more); otherwise Piazza del Popolo</td></tr>
+<tr><td>Food and drink</td><td>No</td><td>Italian aperitivo at the end</td><td>No</td></tr>
+<tr><td>Price</td><td>See today's price</td><td>See today's price</td><td>From about €75–80 per person</td></tr>
+<tr><td>Rating</td><td>4.9/5 (162 reviews)</td><td>4.8/5 (391 reviews)</td><td>4.6/5 (1,632 reviews)</td></tr>
+<tr><td>Best for</td><td>Families, older travellers, anyone tired after a day of walking</td><td>Couples and friends who want a drink with the view</td><td>Budget travellers and solo travellers</td></tr>
 </tbody></table></div>
-<p>Ratings as shown on the booking pages on 2 December 2026. Both tours are listed below with today's prices and dates.</p>
+<p>Ratings as shown on the booking pages on 2 December 2026 (private and aperitivo tours) and 16 December 2026 (shared tour). All three are listed below with today's prices and dates.</p>
+<p style="display:flex;gap:10px;flex-wrap:wrap">""" + VI("tours/Rome/Tour-of-Rome-in-Golf-Cart-Rome-by-night/d511-439081P3", "night-popolo", "Shared night tour (3 h): see dates") + """</p>
+
+<h2>How much does a night golf cart tour cost?</h2>
+<p>A seat on the shared 3-hour night tour costs about €75–80 per person (December 2026), a little less in January and February. Adding hotel pickup costs extra. Private night tours are priced per person but depend on group size: they get cheaper per head the more people share the cart, so they are often the better deal for families of 4 or more. Check the exact price for your date before you book.</p>
 
 <h2>What time does it get dark in Rome?</h2>
 <p>Night tours start around sunset, so the time changes a lot through the year. Approximate sunset in the middle of each month:</p>
@@ -328,7 +333,8 @@ tours="night",
 faqs=[
 ("Is an evening golf cart tour in Rome worth it?","Yes, if you want to see the main sights lit up without walking: in about 2 hours you pass the Colosseum, Piazza Venezia, Trevi and Navona after dark, when it is cooler and less crowded than in the day."),
 ("Do night golf cart tours pick you up at your hotel?","Private night tours usually include pickup at hotels in the historic center. Small-group evening tours tend to start from a meeting point."),
-("How long is a night golf cart tour in Rome?","Usually about 2 hours, sometimes longer on private tours."),
+("How long is a night golf cart tour in Rome?","Usually 2–3 hours: about 2 hours for the private Rome by Night tour, 3 hours for the shared night tour and the sunset tour with aperitivo."),
+("How much is a night golf cart tour in Rome?","The cheapest is a shared 3-hour tour from about €75–80 per person (December 2026), with hotel pickup available at extra cost. Private night tours cost more for couples but get cheaper per person in bigger groups."),
 ("What time do night tours start?","Typically around sunset: about 8–9pm in summer and 5–6pm in winter. In December it's dark by about 4:45pm."),
 ("Which is better: the private night tour or the sunset aperitivo tour?","The private Rome by Night tour (2 hours, hotel pickup, 4.9/5 from 162 reviews) is better for families and anyone who's tired. The sunset tour with aperitivo (3 hours, 4.8/5 from 391 reviews) suits couples and friends who want a drink at the end."),
 ("Can I combine a night tour with dinner?","Yes. Many guides will drop you at a restaurant in the center at the end, and some food tours run in the evening."),

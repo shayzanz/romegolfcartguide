@@ -43,7 +43,7 @@ HTML = r'''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Golf Cart Tours in Rome: Compare the Best Ones (2026)</title>
-<meta name="description" content="19 golf cart tours in Rome compared: private or shared, hotel pickup, night and food tours. Most with free cancellation.">
+<meta name="description" content="20 golf cart tours in Rome compared: private or shared, hotel pickup, night and food tours. Most with free cancellation.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -180,7 +180,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     <img src="__HERO__" alt="Tourists on an electric golf cart in a street in central Rome" fetchpriority="high">
     <div class="wrap">
       <h1>Golf cart tours in Rome that are worth it</h1>
-      <p>We compared 19 tours so you don't have to. Tell us what you need and see the ones that fit.</p>
+      <p>We compared 20 tours so you don't have to. Tell us what you need and see the ones that fit.</p>
     </div>
   </section>
 
@@ -192,7 +192,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
         <select id="s-hours"><option value="">Any length</option><option value="short">Under 2 hours</option><option value="mid">2–3 hours</option><option value="long">Half a day</option></select></div>
       <div class="field"><label for="s-must">Must have</label>
         <select id="s-must"><option value="">Nothing special</option><option value="pickup">Hotel pickup</option><option value="private">Our own cart</option><option value="night">After dark</option><option value="food">Gelato &amp; food</option><option value="kids">Kids on board</option></select></div>
-      <a class="btn btn-blue" href="#tours" id="show">Show 19 tours</a>
+      <a class="btn btn-blue" href="#tours" id="show">Show 20 tours</a>
     </form>
     <div class="trust">
       <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Free cancellation on most tours</span>
@@ -225,7 +225,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
 <footer><div class="wrap"><span>© 2026 RomeGolfCartGuide.com</span><a href="/privacy.html">Privacy</a><a href="/about/">About</a><span>Photos: Unsplash and tour operators</span></div></footer>
 <div class="dock"><a class="btn btn-line" href="#finder">Filters</a><a class="btn btn-blue" href="#tours">See tours</a></div>
 
-<script src="/assets/tours.js?v=20261215"></script>
+<script src="/assets/tours.js?v=20261216"></script>
 <script>
 (function(){
   var U = function(i,w){return 'https://images.unsplash.com/photo-'+i+'?auto=format&fit=crop&w='+(w||800)+'&q=70'};
@@ -253,7 +253,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}
     'private-gelato':'1569397906655-7a1fce6866d2','pinnacle':'1704841632993-148afae64231','tailorable':'1586102724225-3503518c3b1c','livtours-semi':'1654670027962-bbfa198e02f7',
     'gyg-vip-trevi':'1761733133824-ab5b1d81e493','gyg-private-highlights':'1514897083766-6d22cf909486','gyg-trevi-group':'1696407868324-460a69a81c11',
     'gyg-private-local':'1680040436512-8d786dd37758','gyg-express':'1610412215329-a4ce5c25b9bb','gyg-night':'1722312864179-d4c4c5ac05bb',
-    'gyg-aperitivo':'1647953815782-647b79f68bba','gyg-catacombs-private':'1744743128383-61d87063bbcb','gyg-aqueducts':'1678970388666-e50b8006ab51'};
+    'gyg-aperitivo':'1647953815782-647b79f68bba','gyg-catacombs-private':'1744743128383-61d87063bbcb','gyg-aqueducts':'1678970388666-e50b8006ab51','night-popolo':'1654874106386-c81a5cd7007a'};
   var vcode = function(t){ return (t.path||'').split('/').pop().replace(/^d\d+-/,''); };
   function card(t){
     var kind = (t.type==='private'?'Private tour':(t.type==='group'?'Small group':'Private or group')) + ' · ' + t.dur;
@@ -319,7 +319,7 @@ TR = {
   ("No tour matches all of that. <a href=\"#help\">Ask us on WhatsApp</a> and we\\'ll find one.","Ningún tour cumple todo. <a href=\"#help\">Pregúntanos por WhatsApp</a> y te buscamos uno."),
   ("n + (n===1?' tour':' tours') + ' match'","n + (n===1?' tour encontrado':' tours encontrados')"),
   ("'Show ' + n + (n===1?' tour':' tours') : 'No exact match'","'Ver ' + n + (n===1?' tour':' tours') : 'Sin coincidencias'"),
-  ("Show 19 tours","Ver 19 tours"),
+  ("Show 20 tours","Ver 20 tours"),
  ],
  "de": [
   ("Who's coming","Wer kommt mit?"),("Any group","Beliebige Gruppe"),("1–2 people","1–2 Personen"),("3–4 people","3–4 Personen"),("5–6 people","5–6 Personen"),
@@ -339,7 +339,7 @@ TR = {
   ("No tour matches all of that. <a href=\"#help\">Ask us on WhatsApp</a> and we\\'ll find one.","Keine Tour passt zu allem. <a href=\"#help\">Frag uns auf WhatsApp</a>, wir finden eine."),
   ("n + (n===1?' tour':' tours') + ' match'","n + (n===1?' Tour passt':' Touren passen')"),
   ("'Show ' + n + (n===1?' tour':' tours') : 'No exact match'","n + (n===1?' Tour zeigen':' Touren zeigen') : 'Keine genaue Übereinstimmung'"),
-  ("Show 19 tours","19 Touren zeigen"),
+  ("Show 20 tours","20 Touren zeigen"),
  ],
 }
 WA_L = {"es": "https://wa.me/393938552086?text=%C2%A1Hola%21%20%C2%BFMe%20ayud%C3%A1is%20a%20elegir%20un%20tour%20en%20carrito%20de%20golf%20por%20Roma%3F",

@@ -2,6 +2,23 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-16: GO #16, pagina notturna + nuovo tour notturno
+**Dati visti (Search Console):**
+- 7 giorni: best 122 impressioni pos. 18.9; Natale EN 101 imp. pos. 9.8 (in calo dopo l'8/12), ES 74 imp. 2 clic; prezzi 62 imp. pos. 8.9; notte 55 imp. pos. 14.9; LivTours 19 imp. pos. 11.
+- Notte, 28 giorni: circa 19 varianti di query tra pos. 10 e 20 ("rome golf cart tour at night" 18 imp. pos. 20; "golf cart tour rome night" 10 imp. pos. 17.6; "rome evening golf cart tour" pos. 11).
+- GA4 (3 giorni, con consenso): pochissime sessioni, nessuna da Reddit/Medium ancora.
+
+**Fatto:**
+- Nuovo tour Viator `night-popolo` (Luxurbe, "Rome by Night: Golf Cart Tour", 439081P3): condiviso, 3 h, 4.6/5 da 1.632 recensioni (16/12), da circa 75–80 € a persona, pickup opzionale. In tours.js (night:true), i18n ES/DE, pagina /tour/night-popolo/, home "20 tours".
+- Pagina notturna: title e meta con "3 tour, prezzi", tabella a 3 colonne con riga prezzo, sezione "How much does a night golf cart tour cost?", FAQ prezzo e durata aggiornate. Ultimo tocco precedente: 3/12.
+- Worker debug: productUrl, inclusions, pickup, punto di partenza.
+
+**URL toccati:** /rome-night-golf-cart-tour/, /tour/night-popolo/, / (e ES/DE home per il conteggio).
+
+**Prossimo GO:**
+- notte: posizione delle query "at night"/"night" dopo 7–10 giorni.
+- Reddit: controllare che il commento sia ancora visibile; visite da reddit.com/medium.com in GA4.
+
 ## 2026-12-15: GO #15, prezzi corretti per stagione
 **Dati visti (Search Console, 7 giorni, query):**
 - La pagina best compare per le query principali: "golf cart tours in rome" pos. 11.8, "rome golf cart tour" pos. 21.6 (22 impressioni), "golf cart tour rome" pos. 27. Serve autorità (backlink) più che testo.

@@ -134,6 +134,13 @@ const TOURS = [
     text:'A sunset-to-evening tour that ends with an Italian aperitivo. Small group or private. Rated 4.8 out of 5 from 391 reviews.',
     incl:['Evening','Drinks & aperitivo','Small group or private'], note:'Rated 4.8/5',
     gyg:'rome-l33/rome-evening-golf-cart-tour-with-drinks-t214599/' },
+  { id:'night-popolo', rank:8.7, badge:'Cheapest night tour',
+    name:'Rome by Night: Golf Cart Tour', by:'Luxurbe',
+    type:'group', hours:3, dur:'3 h', price:75, cur:'€', pickup:true, treat:false, maxGroup:15, night:true,
+    img:'1678970388666-e50b8006ab51', alt:'The Roman Forum lit up at night',
+    text:'A shared 3-hour evening ride past the main sights lit up, with an English-speaking driver-guide and photo stops. Start at Piazza del Popolo, or pay a bit more for hotel pickup and drop-off.',
+    incl:['Night','Shared','Pickup option'], note:'Free cancellation 24 h',
+    path:'tours/Rome/Tour-of-Rome-in-Golf-Cart-Rome-by-night/d511-439081P3' },
   { id:'gyg-catacombs-private', rank:9.5, src:'gyg',
     name:'Private Golf Cart Tour of the Appian Way & Catacombs', by:'Private tour',
     type:'private', hours:2.5, dur:'About 2–3 h', price:null, pickup:true, treat:false, maxGroup:6, catacombs:true,
@@ -220,7 +227,7 @@ const PHOTO = {
   'gyg-private-local':['1680040436512-8d786dd37758','Narrow street in the historic center'], 'gyg-express':['1610412215329-a4ce5c25b9bb','Bridge over the Tiber'],
   'gyg-night':['1722312864179-d4c4c5ac05bb','The Colosseum lit up at night'], 'gyg-aperitivo':['1647953815782-647b79f68bba','Tables on a Roman street in the evening'],
   'gyg-catacombs-private':['1744743128383-61d87063bbcb','Old street in Rome'], 'gyg-aqueducts':['1678970388666-e50b8006ab51','Roman Forum at night'],
-  'cruise':['1598275452245-bd4ee1a97694','Cruise ship in port'], 'livtours-semi':['1654670027962-bbfa198e02f7','Street in the center of Rome'], 'custom':['1640001939171-15abc7db1bd0','Horse carriage on a street in Rome']
+  'cruise':['1598275452245-bd4ee1a97694','Cruise ship in port'], 'livtours-semi':['1654670027962-bbfa198e02f7','Street in the center of Rome'], 'night-popolo':['1654874106386-c81a5cd7007a','Square in Rome'], 'custom':['1640001939171-15abc7db1bd0','Horse carriage on a street in Rome']
 };
 const SPARE = [['1654170480422-685588210ab4','Street in Rome'],['1462747772350-460bb4aad7f4','The Colosseum'],['1645636648681-c4460c78c8c4','City street in Rome'],['1665511089451-2ea8f9116fe4','Busy street in Rome'],['1654670027962-bbfa198e02f7','Street in the center of Rome'],['1662004478019-368457f9a90a','Street in Rome'],['1615413640916-2f377670fac6','Old building in Rome'],['1654874106386-c81a5cd7007a','Square in Rome'],['1691287850810-00fe9fa14c28','Scooters parked on a Roman street']];
 const USED = new Set(((document.body.innerHTML || "").match(/photo-[0-9]+-[0-9a-f]+/g) || []).map(x => x.slice(6)));
