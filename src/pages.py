@@ -459,7 +459,7 @@ related=["private-golf-cart-tour-rome","one-day-in-rome-by-golf-cart","golf-cart
 # ------------------------------------------------------------------
 dict(
 slug="golf-cart-tour-rome-seniors",
-modified="2026-11-22",
+modified="2026-12-17",
 nav="Seniors & limited mobility",
 title="Rome Tours for Seniors & Limited Mobility (2026): Easy Options",
 desc="Rome for seniors and visitors with limited mobility: golf cart tours with hotel pickup, the Colosseum and Vatican lifts and free wheelchairs, and tips to see the city without long walks.",
@@ -476,6 +476,20 @@ body="""
 <li><b>Book the morning or the early evening</b> from May to September to avoid the heat. The cart's roof gives shade, but the stops don't always.</li>
 <li><b>Tell the operator about any needs when you book:</b> a wheelchair, a walker, how far you can walk. They'll plan the stops around it.</li>
 </ul>
+
+<h2>Senior-friendly golf cart tours compared</h2>
+<p>These are the private tours we'd look at first for an older traveller or someone who can't walk far. All four are private, so the pace is yours.</p>
+<table>
+<thead><tr><th>Tour</th><th>Length</th><th>Hotel pickup</th><th>Price per person</th><th>Rating</th></tr></thead>
+<tbody>
+<tr><td>Private tour by golf cart (Rolling Rome)</td><td>2.5–3 h</td><td>Yes, in the center</td><td>€189 for 2, €99 from 4 people</td><td>5.0/5 (5,255 reviews)</td></tr>
+<tr><td>4-hour sightseeing tour</td><td>3.5–4 h</td><td>Yes</td><td>€173 for 2–5, about €97 for 7</td><td>5.0/5 (1,096 reviews)</td></tr>
+<tr><td>Private highlights with gelato</td><td>About 3 h</td><td>No, meeting point</td><td>€127 for 2–5</td><td>4.9/5 (962 reviews)</td></tr>
+<tr><td>Private city highlights</td><td>2–3 h</td><td>Yes</td><td>See today's price</td><td>4.9/5 (254 reviews)</td></tr>
+</tbody>
+</table>
+<p>Prices and ratings as listed on the booking pages on 17 December 2026 (the last tour: rating from December 2026). Your final price depends on the date and the number of people.</p>
+<p>If 3–4 hours sounds like too much, pick the shortest option and ask for fewer stops: a private guide will cut the route to the sights you care about. If you're tired by the evening, a 2-hour night tour with hotel pickup is another gentle option (see <a href="/rome-night-golf-cart-tour/">night tours</a>).</p>
 
 <h2>Wheelchairs and walkers on a golf cart</h2>
 <ul>
@@ -513,6 +527,7 @@ faqs=[
 ("Can I bring a wheelchair on a golf cart tour?","Usually a folded manual wheelchair, which takes about two seats. Electric wheelchairs and scooters usually don't fit. Tell the operator when you book."),
 ("Is the Colosseum accessible for wheelchairs?","Partly. A lift connects the first and second tiers, and the accessible path covers most of the first tier and all of the second. A few wheelchairs are available at the first-tier reception."),
 ("Do the Vatican Museums lend wheelchairs?","Yes, for free at the cloakroom while available, with an ID and a deposit. There's also a barrier-free route, and free entry with a certified disability of at least 67%."),
+("How much does a private golf cart tour cost for two seniors?","Around €170–190 per person for a couple on the best-reviewed private tours with hotel pickup (December 2026). The price per person drops a lot in groups of 4 or more."),
 ("Do you have to walk at all on a golf cart tour?","Very little. Most sights are seen from the cart or a few steps away. The Pantheon usually needs a short walk."),
 ],
 related=["golf-cart-tour-rome-hotel-pickup","private-golf-cart-tour-rome","see-rome-without-walking","golf-cart-vs-walking-tour-rome"],

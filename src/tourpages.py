@@ -19,7 +19,7 @@ def load_lists():
     """Tour ids for each list key used by data-tours (same filters as tours.js)."""
     return json.loads(subprocess.check_output(["node", "-e", _JS, TOURS_JS, "lists"]))
 
-OPERATORS = {"Biga Tours", "Rolling Rome", "IterItaly"}
+OPERATORS = {"Biga Tours", "Rolling Rome", "IterItaly", "LivTours", "Luxurbe"}
 
 def guide_for(t):
     """The guide that best matches a tour, with a descriptive anchor."""
@@ -120,10 +120,10 @@ def build(head, NAV, footer, U, SITE, write):
         rel = "".join(f'<a href="/tour/{x["id"]}/"><img loading="lazy" src="{U(x["img"],200)}" alt="{html.escape(x.get("alt",""))}" width="72" height="56">{html.escape(x["name"])}</a>' for x in others)
         path = f"/tour/{t['id']}/"
         urls.append(path)
-        title = (f"{t['name']} by {t['by']} – Route & Details" if t['by'] in OPERATORS
+        title = (f"{t['by']} – {t['name']} (Price & Route)" if t['by'] in OPERATORS
                  else f"{t['name']} – Route, Price & Details | Rome Golf Cart Guide")
         gurl, ganchor = guide_for(t)
-        desc = f"{t['name']}: {t['dur']}, {kind.lower()}, {'hotel pickup available' if t['pickup'] else 'meeting point in the center'}. See the indicative route on a map, what's included and how to book."
+        desc = f"{t['name']}: {t['dur']}, {kind.lower()}, {'hotel pickup available' if t['pickup'] else 'meeting point in the center'}. See today's price, the indicative route on a map, what's included and how to book."
         ld = [{"@context":"https://schema.org","@type":"TouristTrip","name":t['name'],"description":t['text'],
                "touristType":kind,"image":U(t['img'],1200),
                "itinerary":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"item":{"@type":"TouristAttraction","name":n,"geo":{"@type":"GeoCoordinates","latitude":la,"longitude":ln}}} for i,(n,la,ln,_) in enumerate(stops)]},

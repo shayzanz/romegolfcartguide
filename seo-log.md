@@ -2,6 +2,24 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-17: GO #17, pagina anziani + titoli delle schede tour
+**Dati visti (Search Console, 7 giorni):**
+- best: "golf cart tours in rome" pos. 11.1, "golf cart tours rome" 12.8, "rome golf cart tour" 23.9 (16 imp.), "golf cart tour rome" 29.
+- Notte (dopo le modifiche del 16/12, ancora presto): pos. 9.7–24.
+- Anziani: "rome tours for seniors with limited mobility" pos. 61, "rome tours for limited mobility" 58, "tours of rome for seniors" 67. Bing: 1 clic su "golf cart tours rome best for seniors".
+- Brand: "biga tours" pos. 22 (scheda biga-express), "rolling rome" pos. 12.6, "livtours golf cart rome" pos. 18.
+- Natale ES: query "encendido luces roma 2026" pos. 6–10.
+
+**Fatto:**
+- Pagina anziani (ultimo tocco 22/11): tabella "Senior-friendly golf cart tours compared" con 4 tour privati (durata, pickup, prezzo per persona e rating Viator verificati il 17/12), consiglio sui tour brevi, nuova FAQ sul costo per una coppia.
+- Schede /tour/: il title dei tour con operatore noto ora inizia dal brand ("Rolling Rome – … (Price & Route)"), operatori aggiunti LivTours e Luxurbe; la meta description dice "See today's price".
+
+**URL toccati:** /golf-cart-tour-rome-seniors/, tutte le /tour/<id>/ (solo title e meta).
+
+**Prossimo GO:**
+- Anziani: posizione delle query "seniors"/"limited mobility" tra 2 settimane.
+- Brand: "biga tours" e "rolling rome" dopo il cambio dei title.
+
 ## 2026-12-16: GO #16, pagina notturna + nuovo tour notturno
 **Dati visti (Search Console):**
 - 7 giorni: best 122 impressioni pos. 18.9; Natale EN 101 imp. pos. 9.8 (in calo dopo l'8/12), ES 74 imp. 2 clic; prezzi 62 imp. pos. 8.9; notte 55 imp. pos. 14.9; LivTours 19 imp. pos. 11.
