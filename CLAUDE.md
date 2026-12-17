@@ -87,8 +87,9 @@ Shay scrive GO circa ogni 1–2 giorni. A ogni GO, nell'ordine:
 3. **Lavoro**: modifiche al sito o contenuti nuovi.
    - Non riscrivere la stessa pagina più di una volta ogni 10–14 giorni: Google ha bisogno di tempo per rivalutarla. Annota nel log quando una pagina è stata toccata.
 4. **Verifica e pubblicazione**: build, controlli, commit e push su `main` (Cloudflare pubblica da solo in circa 1 minuto; verifica su workers.dev), ping IndexNow. Dal workspace api.indexnow.org non è raggiungibile: usa il browser dell'app con richieste GET `?url=...&key=...` in modalità no-cors.
-5. **Log**: aggiorna `seo-log.md`.
-6. **Report a Shay** in italiano semplice, 5–10 righe: cosa è cambiato nei dati, cosa ho fatto, cosa gli chiedo (solo se serve un suo ok per azioni esterne, con il testo esatto pronto da approvare).
+5. **Forum** (dal 17/12, vedi `seo/forum-scan.md`): cerca discussioni nuove su Reddit, Tripadvisor, Quora, Cruise Critic e prepara fino a 2 risposte pronte da incollare. Shay pubblica.
+6. **Log**: aggiorna `seo-log.md`.
+7. **Report a Shay** in italiano semplice, 5–10 righe: cosa è cambiato nei dati, cosa ho fatto, le risposte per i forum (se ci sono), cosa gli chiedo (solo se serve un suo ok per azioni esterne, con il testo esatto pronto da approvare).
 
 ## Quiz "Find your tour" (dal 23/11/2026)
 - File: `site/assets/quiz.js`, caricato da build.py su tutte le pagine che usano tours.js.
