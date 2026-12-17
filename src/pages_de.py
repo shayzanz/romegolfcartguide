@@ -155,7 +155,7 @@ related=["rom-ohne-laufen","private-golfcart-tour-rom","rom-golfcart-tour-mit-ki
 dict(
 slug="rom-golfcart-tour-mit-kindern", en="golf-cart-tour-rome-with-kids", nav="Mit Kindern",
 title="Golfcart-Tour in Rom mit Kindern: Familien-Ratgeber (2026)",
-desc="Golfcart-Touren in Rom für Familien: Kindersitze, Mindestalter, Gelato-Stopps und Hotelabholung.",
+desc="Golfcart-Touren in Rom mit Kindern: Kindersitze, Mindestalter, Preise für Familien, Gelato-Stopps und Hotelabholung. Welche Tour für Familien mit kleinen Kindern passt.",
 h1="Golfcart-Touren in Rom mit Kindern",
 lead="Kinder lieben das Golfcart, und Eltern müssen niemanden tragen.",
 img=GELATO, img_alt="Gelato in einer italienischen Eisdiele",
@@ -176,7 +176,7 @@ related=["beste-golfcart-touren-rom","private-golfcart-tour-rom","rom-golfcart-t
 dict(
 slug="lohnt-sich-golfcart-tour-rom", en="is-a-golf-cart-tour-in-rome-worth-it", nav="Lohnt es sich?",
 title="Lohnt sich eine Golfcart-Tour in Rom? Ehrliche Vor- und Nachteile",
-desc="Lohnt sich eine Golfcart-Tour in Rom? Ehrliche Vor- und Nachteile, für wen sie ideal ist und wer sie auslassen kann.",
+desc="Lohnt sich eine Golfcart-Tour in Rom? Ehrliche Vor- und Nachteile, Preise, was du in 3 Stunden siehst, für wen sie ideal ist und wer sie besser auslässt.",
 h1="Lohnt sich eine Golfcart-Tour in Rom?",
 lead="Was du bekommst, was nicht, und wer buchen sollte.",
 img=TREVI, img_alt="Der Trevi-Brunnen",

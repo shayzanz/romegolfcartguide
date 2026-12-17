@@ -673,7 +673,7 @@ related=["golf-cart-vs-walking-tour-rome","rome-night-golf-cart-tour","private-g
 ABOUT = dict(
 slug="about",
 title="About Rome Golf Cart Guide: How We Compare Tours",
-desc="Who runs Rome Golf Cart Guide, how we compare golf cart tours in Rome, and how we make money.",
+desc="Who runs Rome Golf Cart Guide, how we pick and compare golf cart tours in Rome (reviews, price, pickup, route), how often we check prices and how the site makes money.",
 h1="About this guide",
 lead="Run from Rome, to help visitors find the right golf cart tour quickly.",
 img=TRASTEVERE, img_alt="Street in Trastevere, Rome",
