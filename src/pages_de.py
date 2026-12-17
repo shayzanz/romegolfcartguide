@@ -155,7 +155,7 @@ related=["rom-ohne-laufen","private-golfcart-tour-rom","rom-golfcart-tour-mit-ki
 dict(
 slug="rom-golfcart-tour-mit-kindern", en="golf-cart-tour-rome-with-kids", nav="Mit Kindern",
 title="Golfcart-Tour in Rom mit Kindern: Familien-Ratgeber (2026)",
-desc="Golfcart-Touren in Rom mit Kindern: Kindersitze, Mindestalter, Preise für Familien, Gelato-Stopps und Hotelabholung. Welche Tour für Familien mit kleinen Kindern passt.",
+desc="Golfcart-Touren in Rom mit Kindern: Kindersitze, Mindestalter, Gelato-Stopps und Hotelabholung. Welche Tour für Familien mit kleinen Kindern passt und worauf du bei der Buchung achten solltest.",
 h1="Golfcart-Touren in Rom mit Kindern",
 lead="Kinder lieben das Golfcart, und Eltern müssen niemanden tragen.",
 img=GELATO, img_alt="Gelato in einer italienischen Eisdiele",
