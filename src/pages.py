@@ -901,7 +901,7 @@ related=["golf-cart-vs-walking-tour-rome","best-golf-cart-tours-rome","golf-cart
 dict(
 slug="rome-christmas-lights-tour",
 nav="Christmas lights 2026",
-modified="2026-12-08",
+modified="2026-12-19",
 title="Rome Christmas Lights 2026: Dates, Best Spots & Evening Tours",
 desc="Rome Christmas 2026: St. Peter's tree lit on 7 December, Piazza Navona market from early December to 6 January, the best streets for lights and an easy route by golf cart.",
 h1="Rome's Christmas lights 2026: dates, best spots and how to see them",
@@ -954,6 +954,22 @@ body="""
 <li>Most carts have a roof, and some operators provide blankets. Ask when you book.</li>
 </ul>
 
+<h2>What's open over Christmas and New Year</h2>
+<p>The big monuments close on a few holidays, but the streets, squares and lights don't. Checked on 19 December 2026 on the official sites.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Date</th><th>Vatican Museums</th><th>Colosseum, Forum, Palatine</th></tr></thead>
+<tbody>
+<tr><td>24 December</td><td>Open</td><td>Open</td></tr>
+<tr><td>25 December</td><td>Closed</td><td>Closed</td></tr>
+<tr><td>26 December</td><td>Closed</td><td>Open</td></tr>
+<tr><td>31 December</td><td>Open</td><td>Open</td></tr>
+<tr><td>1 January</td><td>Closed</td><td>Usually closed (on 1 January 2026 it opened as an exception; check the official site)</td></tr>
+<tr><td>6 January</td><td>Closed</td><td>Open</td></tr>
+</tbody>
+</table></div>
+<p>Sources: <a href="https://www.museivaticani.va/content/museivaticani-mobile/en/info/orari-musei-vaticani.html" rel="nofollow noopener" target="_blank">Vatican Museums closing days</a>, <a href="https://colosseo.it/en/" rel="nofollow noopener" target="_blank">Colosseum archaeological park</a>.</p>
+<p>On these days a golf cart tour is a good plan B: it shows the outside of the Colosseum, St. Peter's Square, the Pantheon and the decorated squares, all reachable whether the museums are open or not. Availability on 25 December and 1 January depends on the operator, so check your date in the booking calendar early.</p>
+
 <h2>Tips</h2>
 <ul>
 <li>Book a start time around <b>5–6pm</b>, just after sunset (about 4:40pm in December).</li>
@@ -969,6 +985,7 @@ faqs=[
 ("When does the Piazza Navona Christmas market open in 2026?","The official period is from Tuesday 1 December 2026 to Wednesday 6 January 2027. Stalls often fill up over the first days, and the market is at its liveliest from 8 December and on the Epiphany weekend."),
 ("Where are the best Christmas lights in Rome?","Via del Corso, Via dei Condotti and the Spanish Steps, Piazza del Popolo, Piazza Navona, St. Peter's Square and Trastevere."),
 ("Where does the 2026 Vatican Christmas tree come from?","It's a 24-metre white fir from the Pollino National Park, a gift from the town of Terranova di Pollino."),
+("Is the Colosseum open on Christmas Day and New Year's Day?","The Colosseum, Forum and Palatine are closed on 25 December and usually on 1 January (in 2026 they opened on 1 January as an exception). They're open on 26 December and 6 January. The Vatican Museums are closed on 25 and 26 December and on 1 and 6 January."),
 ("Is a golf cart tour a good idea in December?","Yes, if you dress warmly. An evening tour links the lights in 2–3 hours, instead of 6–7 km on foot in the cold."),
 ],
 related=["rome-night-golf-cart-tour","rome-golf-cart-food-tour","best-golf-cart-tours-rome","one-day-in-rome-by-golf-cart"],

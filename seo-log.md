@@ -2,6 +2,19 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-19: GO #18, Natale e Capodanno: cosa è aperto
+**Dati:** non disponibili. Windsor.ai ha messo in pausa le letture: il piano Free include 1 account e ne sono collegati 7 (Search Console 2, GA4 2, Bing 2, Pinterest 1). Serve una decisione di Shay (piano a pagamento o scollegare gli account in più). Browser dell'app non disponibile in questa sessione: niente verifica dal browser né ping IndexNow.
+
+**Fatto:**
+- Pagine Natale EN, ES, DE (ultimo tocco 8/12): nuova sezione "What's open over Christmas and New Year" con tabella 24/12–6/1 (Musei Vaticani chiusi 25, 26/12, 1 e 6/1; Colosseo chiuso 25/12 e di solito 1/1, aperto in via eccezionale il 1/1/2026), fonti ufficiali, golf cart come piano B; FAQ EN aggiunta.
+- Forum: nessuna discussione nuova trovata (Reddit, Tripadvisor, Cruise Critic).
+
+**URL toccati:** /rome-christmas-lights-tour/, /es/luces-navidad-roma-carrito-golf/, /de/weihnachtsbeleuchtung-rom-golfcart/.
+
+**Prossimo GO:**
+- Ping IndexNow per questi 3 URL (oggi non possibile).
+- Dopo il 6/1: togliere la striscia stagionale e aggiornare le pagine di Natale al passato.
+
 ## 2026-12-17: GO #17, pagina anziani + titoli delle schede tour
 **Dati visti (Search Console, 7 giorni):**
 - best: "golf cart tours in rome" pos. 11.1, "golf cart tours rome" 12.8, "rome golf cart tour" 23.9 (16 imp.), "golf cart tour rome" 29.

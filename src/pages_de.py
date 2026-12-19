@@ -270,7 +270,7 @@ related=["private-golfcart-tour-rom","beste-golfcart-touren-rom","rom-golfcart-t
 ),
 dict(
 slug="weihnachtsbeleuchtung-rom-golfcart", en="rome-christmas-lights-tour", nav="Weihnachtsbeleuchtung 2026",
-modified="2026-12-08",
+modified="2026-12-19",
 title="Weihnachtsbeleuchtung Rom 2026: Termine, beste Orte & Abendtour",
 desc="Weihnachten 2026 in Rom: Baum am Petersplatz leuchtet ab 7. Dezember, Weihnachtsmarkt Piazza Navona bis 6. Januar, die schönsten Lichterstraßen und eine einfache Route im Golfcart.",
 h1="Weihnachtsbeleuchtung in Rom 2026: Termine, die besten Orte und wie du sie siehst",
@@ -315,6 +315,22 @@ body="""
 <li><b>Trastevere:</b> Abendessen zum Abschluss.</li>
 </ol>
 <p>Zu Fuß sind das etwa 6–7 km. Im Golfcart passt die Route in 2–3 Stunden, mit Fotostopps.</p>
+
+<h2>Was über Weihnachten und Neujahr geöffnet ist</h2>
+<p>Die großen Sehenswürdigkeiten schließen an einigen Feiertagen, die Straßen, Plätze und Lichter nicht. Geprüft am 19. Dezember 2026 auf den offiziellen Seiten.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Datum</th><th>Vatikanische Museen</th><th>Kolosseum, Forum, Palatin</th></tr></thead>
+<tbody>
+<tr><td>24. Dezember</td><td>Geöffnet</td><td>Geöffnet</td></tr>
+<tr><td>25. Dezember</td><td>Geschlossen</td><td>Geschlossen</td></tr>
+<tr><td>26. Dezember</td><td>Geschlossen</td><td>Geöffnet</td></tr>
+<tr><td>31. Dezember</td><td>Geöffnet</td><td>Geöffnet</td></tr>
+<tr><td>1. Januar</td><td>Geschlossen</td><td>Normalerweise geschlossen (am 1. Januar 2026 ausnahmsweise geöffnet; bitte offizielle Seite prüfen)</td></tr>
+<tr><td>6. Januar</td><td>Geschlossen</td><td>Geöffnet</td></tr>
+</tbody>
+</table></div>
+<p>Quellen: <a href="https://www.museivaticani.va/content/museivaticani-mobile/en/info/orari-musei-vaticani.html" rel="nofollow noopener" target="_blank">Vatikanische Museen</a>, <a href="https://colosseo.it/en/" rel="nofollow noopener" target="_blank">Archäologischer Park Kolosseum</a>.</p>
+<p>An diesen Tagen ist eine Golfcart-Tour ein guter Plan B: Kolosseum, Petersplatz, Pantheon und die geschmückten Plätze siehst du von außen, egal ob die Museen offen sind. Ob am 25. Dezember und 1. Januar Touren fahren, hängt vom Anbieter ab: prüfe dein Datum früh im Buchungskalender.</p>
 
 <h2>Tipps</h2>
 <ul>

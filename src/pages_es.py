@@ -270,7 +270,7 @@ related=["tour-privado-carrito-golf-roma","mejores-tours-carrito-golf-roma","rom
 ),
 dict(
 slug="luces-navidad-roma-carrito-golf", en="rome-christmas-lights-tour", nav="Luces de Navidad 2026",
-modified="2026-12-08",
+modified="2026-12-19",
 title="Luces de Navidad en Roma 2026: fechas, dónde verlas y tour nocturno",
 desc="Navidad 2026 en Roma: el árbol de San Pedro se enciende el 7 de diciembre, el mercadillo de Piazza Navona hasta el 6 de enero, las mejores calles con luces y una ruta fácil en carrito de golf.",
 h1="Luces de Navidad en Roma 2026: fechas, dónde verlas y cómo recorrerlas",
@@ -315,6 +315,22 @@ body="""
 <li><b>Trastevere:</b> cena para terminar.</li>
 </ol>
 <p>A pie son unos 6–7 km. En carrito de golf cabe en 2–3 horas, con paradas para fotos.</p>
+
+<h2>Qué abre en Navidad y Año Nuevo</h2>
+<p>Los grandes monumentos cierran algunos festivos, pero las calles, las plazas y las luces no. Comprobado el 19 de diciembre de 2026 en las webs oficiales.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Fecha</th><th>Museos Vaticanos</th><th>Coliseo, Foro, Palatino</th></tr></thead>
+<tbody>
+<tr><td>24 de diciembre</td><td>Abiertos</td><td>Abiertos</td></tr>
+<tr><td>25 de diciembre</td><td>Cerrados</td><td>Cerrados</td></tr>
+<tr><td>26 de diciembre</td><td>Cerrados</td><td>Abiertos</td></tr>
+<tr><td>31 de diciembre</td><td>Abiertos</td><td>Abiertos</td></tr>
+<tr><td>1 de enero</td><td>Cerrados</td><td>Normalmente cerrados (el 1 de enero de 2026 abrieron de forma excepcional; consultad la web oficial)</td></tr>
+<tr><td>6 de enero</td><td>Cerrados</td><td>Abiertos</td></tr>
+</tbody>
+</table></div>
+<p>Fuentes: <a href="https://www.museivaticani.va/content/museivaticani-mobile/en/info/orari-musei-vaticani.html" rel="nofollow noopener" target="_blank">Museos Vaticanos</a>, <a href="https://colosseo.it/en/" rel="nofollow noopener" target="_blank">Parque arqueológico del Coliseo</a>.</p>
+<p>Esos días un tour en carrito de golf es un buen plan B: veis por fuera el Coliseo, la plaza de San Pedro, el Panteón y las plazas decoradas, estén abiertos o no los museos. La disponibilidad del 25 de diciembre y del 1 de enero depende del operador: comprobad vuestra fecha en el calendario de reservas con tiempo.</p>
 
 <h2>Consejos</h2>
 <ul>
