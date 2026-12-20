@@ -31,3 +31,7 @@ Le AI citano spesso i forum: vogliamo esserci con risposte utili. Claude cerca e
 - Trovate solo discussioni vecchie (Tripadvisor "Golf cart tours rome": circa 1 anno e mezzo; altre 3–11 anni): nessuna da rispondere.
 - Nelle discussioni l'operatore più citato è Rolling Rome (lo abbiamo come tour n. 1).
 - Siti concorrenti di confronto visti: italytripinsider.com (10 tour, novembre 2026), romeinaday.tours.
+
+## Scansione 20/12/2026
+- Nessuna discussione nuova nei forum (solo recensioni su Tripadvisor; thread Tripadvisor e Rick Steves vecchi).
+- Idea per il sito: su GYG esiste un tour "Private Christmas Lights & Market Golf Cart Tour" (5 stelle): valutare di aggiungerlo alla pagina di Natale l'anno prossimo o se resta disponibile.
