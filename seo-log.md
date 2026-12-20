@@ -2,6 +2,19 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-20: GO #19, link interni verso la pagina best
+**Dati:** ancora bloccati (Windsor.ai: piano Free con 7 account collegati). Search Console nel browser dell'app chiede il login Google: non fatto. Lavoro sugli ultimi dati del 17/12 (best: "golf cart tours in rome" pos. 11, "rome golf cart tour" pos. 24).
+- Verificata online la tabella di Natale (EN) e inviato IndexNow per le 3 pagine di Natale del 19/12.
+
+**Fatto:**
+- Link interni con testo descrittivo verso /best-golf-cart-tours-rome/ da 4 guide mai toccate dopo la creazione (worth-it, kids, hotel pickup, catacombs): una frase finale con "the best golf cart tours in Rome" / "golf cart tours in Rome".
+- Nome della pagina best nel footer e nel breadcrumb: "Best golf cart tours 2026" (era "Best tours 2026"); l'header resta corto.
+- Forum: nessuna discussione nuova.
+
+**URL toccati:** /is-a-golf-cart-tour-in-rome-worth-it/, /golf-cart-tour-rome-with-kids/, /golf-cart-tour-rome-hotel-pickup/, /catacombs-appian-way-golf-cart-tour/ (una frase ciascuna), footer di tutte le pagine EN.
+
+**Prossimo GO:** posizione di best su "golf cart tours in rome" / "rome golf cart tour" appena tornano i dati.
+
 ## 2026-12-19: GO #18, Natale e Capodanno: cosa è aperto
 **Dati:** non disponibili. Windsor.ai ha messo in pausa le letture: il piano Free include 1 account e ne sono collegati 7 (Search Console 2, GA4 2, Bing 2, Pinterest 1). Serve una decisione di Shay (piano a pagamento o scollegare gli account in più). Browser dell'app non disponibile in questa sessione: niente verifica dal browser né ping IndexNow.
 

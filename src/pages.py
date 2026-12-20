@@ -24,7 +24,7 @@ PAGES = [
 dict(
 slug="best-golf-cart-tours-rome",
 modified="2026-12-02",
-nav="Best tours 2026",
+nav="Best golf cart tours 2026",
 title="The 8 Best Golf Cart (Golf Buggy) Tours in Rome, Ranked for 2026",
 desc="The best golf cart tours in Rome for 2026: best private tour, best value, best for families, best night tour, best catacombs tour and more, with ratings and prices.",
 h1="The best golf cart tours in Rome for 2026",
@@ -179,6 +179,7 @@ body="""
 <li>Save the operator's WhatsApp number from your confirmation in case of traffic delays.</li>
 <li>Many tours can also drop you somewhere else at the end, like a restaurant in the center.</li>
 </ul>
+<p>To compare every option, not only those with pickup, see <a href="/best-golf-cart-tours-rome/">the best golf cart tours in Rome</a>.</p>
 """,
 tours="pickup",
 faqs=[
@@ -405,6 +406,7 @@ body="""
 <li>Wear shoes with grip: the catacomb steps can be uneven.</li>
 <li>Combine it with a classic tour on another day, or ask about full-day options that do both.</li>
 </ul>
+<p>If you'd rather stay in the center, see <a href="/best-golf-cart-tours-rome/">the best golf cart tours in Rome</a>.</p>
 """,
 tours="catacombs",
 faqs=[
@@ -564,6 +566,7 @@ body="""
 <li>Bring hats and water in summer.</li>
 <li>Larger families can book two carts on some tours, up to 14 people.</li>
 </ul>
+<p>For the full list, see our comparison of <a href="/best-golf-cart-tours-rome/">golf cart tours in Rome</a>.</p>
 """,
 tours="kids",
 faqs=[
@@ -888,6 +891,7 @@ body="""
 <li>Use it on <b>day one</b> to get your bearings, then pick one monument to visit inside.</li>
 <li>Check the <b>cancellation policy</b>: most tours have free cancellation up to 24 hours before.</li>
 </ul>
+<p>If you've decided to go, here are <a href="/best-golf-cart-tours-rome/">the best golf cart tours in Rome</a>, compared by price, length and pickup.</p>
 """,
 tours="best", tours_title="Our top-rated picks",
 faqs=[
