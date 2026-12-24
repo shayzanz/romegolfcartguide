@@ -2,6 +2,26 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-24: GO #20, primo export CSV di Search Console + pagina Biga
+**Dati (CSV di Shay, ultimi 28 giorni al 22/12, salvato in seo/gsc/2026-12-24/):** 31 clic, 3.235 impressioni.
+- Natale: 20 clic su 31 (ES 8 clic pos. 7.5; EN 7 clic, 685 imp. pos. 8.5; DE 5 clic, CTR 3.4%, pos. 5.9). Calerà dopo il 6/1: i contenuti legati a un evento funzionano, ES/DE soprattutto.
+- best: 515 imp., 2 clic, pos. 23.3 (testa: "golf cart tour rome" pos. 28, "golf cart tours in rome" 12).
+- Query n. 1: "biga tours", 86 imp. pos. 18.8 (pagina Biga pos. 8.5, scheda biga-express 19.6); "biga tours rome" pos. 7.3.
+- Notte: 215 imp. pos. 15 ("rome golf cart tour at night" 40 imp. pos. 24.5). Fiat 500: 106 imp. pos. 37.7. Vespa: 65 imp. pos. 46.
+- ES: "tour cultural privado en carrito de golf por el centro de roma" 21 imp. pos. 21.9 (nome di un tour Viator).
+- Paesi: Italia 870 imp., USA 854 (pos. 25.7), Spagna 421. Mobile 1.921 imp. pos. 10.5 vs desktop pos. 35.
+- 21/12: picco di 406 impressioni a pos. 56 (molte query nuove lontane).
+
+**Fatto:**
+- Pagina Biga (ultimo tocco 9/12): title "…Prices & Reviews", meta con prezzi e voti, prezzi aggiornati da Viator (Express $69, City Highlights $85, era $104), rating 4.9 da 1.586 e da 149 recensioni, inclusi aggiornati (acqua e snack), punto d'incontro preciso (Via di Monterone 19), sezione "Biga Tours reviews", FAQ su recensioni e punto di partenza.
+- Forum: nessuna discussione nuova.
+
+**URL toccati:** /biga-tours-rome-golf-cart/.
+
+**Prossimo GO:**
+- Preparare per tempo i contenuti stagionali 2027 (Pasqua 28/3/2027) visto il successo di Natale.
+- Pagina notte di nuovo modificabile dal 27/12; Fiat 500 (pos. 37) da valutare.
+
 ## 2026-12-20: GO #19, link interni verso la pagina best
 **Dati:** ancora bloccati (Windsor.ai: piano Free con 7 account collegati). Search Console nel browser dell'app chiede il login Google: non fatto. Lavoro sugli ultimi dati del 17/12 (best: "golf cart tours in rome" pos. 11, "rome golf cart tour" pos. 24).
 - Verificata online la tabella di Natale (EN) e inviato IndexNow per le 3 pagine di Natale del 19/12.
