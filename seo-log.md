@@ -2,6 +2,12 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-24 (sera): da fare al prossimo GO (ok di Shay)
+Analisi regex "query lunghe" (8+ parole) sul CSV del 24/12: compaiono domande di assistenti AI ("my main motivations: kid-friendly. where can i book a golf cart tour in rome?" pos. 10; "evaluate the ota company klook on where can i book a golf cart tour in rome?" pos. 3) e "tour cultural privado en carrito de golf por el centro de roma" (21 imp., pos. 22).
+1. Pagina best: risposta diretta "Where can I book a golf cart tour in Rome?" con varianti bambini e gruppi, senza nomi delle piattaforme.
+2. Pagina prezzi ES: riga con il nome esatto del tour privato in centro (Viator 133237P6), prezzo verificato e link.
+Rifare il filtro regex a ogni nuovo CSV.
+
 ## 2026-12-24: GO #20, primo export CSV di Search Console + pagina Biga
 **Dati (CSV di Shay, ultimi 28 giorni al 22/12, salvato in seo/gsc/2026-12-24/):** 31 clic, 3.235 impressioni.
 - Natale: 20 clic su 31 (ES 8 clic pos. 7.5; EN 7 clic, 685 imp. pos. 8.5; DE 5 clic, CTR 3.4%, pos. 5.9). Calerà dopo il 6/1: i contenuti legati a un evento funzionano, ES/DE soprattutto.
