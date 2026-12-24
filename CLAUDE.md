@@ -65,6 +65,7 @@ Claude è il responsabile della crescita SEO + GEO/AEO (traffico da Google e dal
 - WhatsApp: +39 393 855 2086.
 
 ## Dati e strumenti
+- **Dal 24/12/2026 Windsor.ai non si usa più** (piano Free bloccato, Shay non lo paga). Search Console arriva da Shay come **CSV export** (Rendimento, ultimi 28 giorni): chiederglielo 1–2 volte a settimana quando scrive GO, con i passi per esportarlo. Negli altri GO lavorare senza aspettare il file, sui dati dell'ultimo CSV. Salvare ogni export in `seo/gsc/AAAA-MM-GG/` per confrontare i periodi.
 - Search Console: proprietà `sc-domain:romegolfcartguide.com`, letta tramite Windsor.ai (connettore `searchconsole`).
 - GA4: via Windsor.ai (connettore `googleanalytics4`). Eventi: `affiliate_click` (partner, tour_id, page_path), `whatsapp_click`, `tour_details_click`, `finder_search`. Il banner cookie raccoglie i dati solo dopo "Accetta", quindi GA vede solo una parte delle visite. I clic dentro il widget GYG (iframe) non sono tracciati.
 - Bing Webmaster via Windsor (connettore `bing_webmaster`, account `https://romegolfcartguide.com/`): utile per la parte GEO, perché ChatGPT e Copilot usano l'indice di Bing.
@@ -75,8 +76,8 @@ Claude è il responsabile della crescita SEO + GEO/AEO (traffico da Google e dal
 ## Procedura di ogni GO
 Shay scrive GO circa ogni 1–2 giorni. A ogni GO, nell'ordine:
 1. **Dati**:
-   - Search Console via Windsor: ultimi 7 e 28 giorni contro il periodo precedente, per query e per pagina;
-   - GA4 via Windsor (proprietà `565301251`): eventi `affiliate_click` e `whatsapp_click` per pagina e tour, pagine di ingresso;
+   - Search Console: CSV di Shay (1–2 volte a settimana, vedi sopra), per query e per pagina, confrontato con l'export precedente;
+   - GA4 e Bing: non disponibili via Windsor; usare solo se Shay manda un export;
    - Ahrefs e Ubersuggest dove il piano gratuito lo permette (DR, volumi, idee di keyword).
 2. **Scelta**: 1–3 interventi a più alto impatto, partendo dal piano in `seo/audit-2026-11-20.md` e dai dati nuovi. Cosa guardare:
    - query in posizione 5–20;
