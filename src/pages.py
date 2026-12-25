@@ -23,7 +23,7 @@ def VI(path, cid, text, cls="btn"):
 PAGES = [
 dict(
 slug="best-golf-cart-tours-rome",
-modified="2026-12-02",
+modified="2026-12-25",
 nav="Best golf cart tours 2026",
 title="The 8 Best Golf Cart (Golf Buggy) Tours in Rome, Ranked for 2026",
 desc="The best golf cart tours in Rome for 2026: best private tour, best value, best for families, best night tour, best catacombs tour and more, with ratings and prices.",
@@ -58,6 +58,14 @@ body="""
 <h2>8. Best beyond the center: Appian Way, Catacombs and Aqueducts</h2>
 <p>A 4-hour small-group tour (max 5 people) out along the ancient Appian Way, with a catacomb visit and the Roman aqueducts, <b>4.8 out of 5</b>. See our <a href="/catacombs-appian-way-golf-cart-tour/">catacombs guide</a>.</p>
 
+<h2>Where can I book a golf cart tour in Rome?</h2>
+<p>Online, a few days ahead. The tours on this page can all be booked online with free cancellation up to 24 hours before, and the buttons take you straight to each tour's booking page. You can also book directly with some operators, but you won't always see the same reviews or cancellation terms. Avoid drivers who offer rides on the street near Trevi or the Pantheon: you can't check their license or insurance.</p>
+<ul>
+<li><b>With kids:</b> book a private tour with hotel pickup and ask for child seats when you book (give the children's ages). A gelato stop keeps everyone happy: see our <a href="/golf-cart-tour-rome-with-kids/">family guide</a>.</li>
+<li><b>For a group of 4–7:</b> a private cart is usually cheaper per person than shared seats. For 8–14 people, choose an operator that can send two carts.</li>
+<li><b>For two people on a budget:</b> a shared tour from about $69 per person.</li>
+</ul>
+
 <h2>Golf cart, golf buggy or electric cart: is it the same tour?</h2>
 <p>Yes. "Golf cart" is the American name, "golf buggy" the British one, and Italians say <i>golf car</i>. In Rome they all mean the same thing: a small open electric vehicle for 4–7 passengers, driven by a guide who talks you through the sights. So if you searched for a golf buggy tour in Rome, every tour on this list is one.</p>
 <ul>
@@ -78,6 +86,7 @@ body="""
 tours="best",
 faqs=[
 ("Is a golf buggy tour the same as a golf cart tour?","Yes. \"Golf buggy\" is the British term for the same small electric vehicle. In Rome the tours are identical: an open cart for 4–7 people with a driver-guide."),
+("Where can I book a golf cart tour in Rome?","Online, a few days ahead, choosing a tour with free cancellation. All the tours on this page can be booked online. For kids, pick a private tour with hotel pickup and ask for child seats; for groups of 4–7, a private cart is usually cheaper per person."),
 ("What is the best golf cart tour in Rome?","For most visitors, a private city highlights tour with hotel pickup. The Private Guided City Highlights Tour by Golf Cart is rated 4.9/5 from 254 reviews."),
 ("What's the best golf cart tour in Rome for families?","The VIP golf cart tour with Trevi skip-the-line, gelato and supplì: private, 2–2.5 hours, rated 4.8/5 from 869 reviews."),
 ("What's the cheapest good golf cart tour in Rome?","The Biga Tours Rome Express, about 1.5 hours from $69 per person."),

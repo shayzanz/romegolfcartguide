@@ -1,4 +1,4 @@
-from pages import COLOSSEUM, COLOSSEUM2, COLOSSEUM_NIGHT, PANTHEON, TREVI, NAVONA, TRASTEVERE, GELATO, CRUISE, VATICAN, FORUM_NIGHT
+from pages import VI, COLOSSEUM, COLOSSEUM2, COLOSSEUM_NIGHT, PANTHEON, TREVI, NAVONA, TRASTEVERE, GELATO, CRUISE, VATICAN, FORUM_NIGHT
 
 LANG = dict(
   code="es", name="Español", locale="es_ES",
@@ -74,11 +74,11 @@ related=["tour-privado-carrito-golf-roma","precio-tour-carrito-golf-roma","roma-
 dict(
 slug="precio-tour-carrito-golf-roma", en="golf-cart-tour-rome-price", nav="Precios",
 title="¿Cuánto cuesta un tour en carrito de golf por Roma? Precios 2026",
-desc="Precios de los tours en carrito de golf por Roma: compartidos desde unos 69 $, privados unos 170–330 € por persona para dos o 75–100 € en grupo, día completo y cruceros. Qué incluye y cómo ahorrar.",
+desc="Precios de los tours en carrito de golf por Roma: compartidos desde unos 69 $, privados unos 160–330 € por persona para dos o 60–100 € en grupo, día completo y cruceros. Qué incluye y cómo ahorrar.",
 h1="¿Cuánto cuesta un tour en carrito de golf por Roma?",
 lead="Precios reales de tours publicados, qué cambia el precio y cómo pagar menos.",
 img=TREVI, img_alt="La Fontana di Trevi",
-answer="Los tours en carrito de golf por Roma empiezan en unos 69 $ por persona (exprés compartido de 1,5 horas). Los clásicos de 3 horas en grupo cuestan unos 100–150 $ por persona, los privados unos 170–330 € por persona para dos o 75–100 € por persona en grupos de 4–7 y las excursiones desde el puerto de Civitavecchia desde unos 790 € por grupo.",
+answer="Los tours en carrito de golf por Roma empiezan en unos 69 $ por persona (exprés compartido de 1,5 horas). Los clásicos de 3 horas en grupo cuestan unos 100–150 $ por persona, los privados unos 160–330 € por persona para dos o 60–100 € por persona en grupos de 4–7 y las excursiones desde el puerto de Civitavecchia desde unos 790 € por grupo.",
 body="""
 <h2>Precio según el tipo de tour</h2>
 <div class="tablewrap"><table>
@@ -87,10 +87,23 @@ body="""
 <tr><td>Exprés compartido</td><td>1,5 h</td><td>Desde 69 $ por persona</td></tr>
 <tr><td>Clásico compartido (máx. 7)</td><td>2,5–3 h</td><td>100–150 $ por persona</td></tr>
 <tr><td>Con helado o comida</td><td>3 h</td><td>Unos 99–130 $ por persona</td></tr>
-<tr><td>Privado</td><td>2,5–4 h</td><td>Unos 170–330 € por persona para 2; 75–100 € por persona en grupos de 4–7</td></tr>
+<tr><td>Privado</td><td>2,5–4 h</td><td>Unos 160–330 € por persona para 2; 60–100 € por persona en grupos de 4–7</td></tr>
 <tr><td>Día completo</td><td>6–7 h</td><td>Desde unos 204–240 $ por persona</td></tr>
 <tr><td>Crucero desde Civitavecchia</td><td>Unas 8 h</td><td>Desde unos 790 € por grupo</td></tr>
 </tbody></table></div>
+<h2>El tour privado más económico: 3 horas por el centro de Roma</h2>
+<p>Es un tour cultural privado en carrito de golf por el centro de Roma, de 3 horas, con recogida en el hotel y solo para vuestro grupo (hasta 7 personas). Tiene una valoración de 4,9 sobre 5 con 411 opiniones. El precio es por persona y baja cuantos más seáis:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Fechas</th><th>2 personas</th><th>4 personas</th><th>7 personas</th></tr></thead>
+<tbody>
+<tr><td>26 dic – 6 ene</td><td>176 € p.p.</td><td>97 € p.p.</td><td>74 € p.p.</td></tr>
+<tr><td>7 – 31 de enero</td><td>159 € p.p.</td><td>83 € p.p.</td><td>60 € p.p.</td></tr>
+<tr><td>Febrero</td><td>160 € p.p.</td><td>88 € p.p.</td><td>67 € p.p.</td></tr>
+<tr><td>Mayo – mediados de julio</td><td>185 € p.p.</td><td>102 € p.p.</td><td>78 € p.p.</td></tr>
+</tbody></table></div>
+<p>Precios de tarifa comprobados el 25 de diciembre de 2026 en la página de reserva; pueden cambiar.</p>
+<p>""" + VI("tours/Rome/Golf-Cart-Tour-Private-Experience-of-Romes-City-Center/d511-133237P6", "city-center-es", "Ver fechas y precio") + """</p>
+
 <h2>Qué suele incluir</h2>
 <ul><li>Carrito eléctrico y conductor-guía, normalmente en inglés</li><li>A menudo agua y auriculares</li><li>En algunos tours: helado, café, degustación de pasta o recogida en el hotel</li></ul>
 <p>Normalmente <b>no</b> incluye entradas a los monumentos (el tour para fuera), comidas salvo que se indique, ni propinas.</p>

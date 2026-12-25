@@ -2,6 +2,18 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-25: GO #21, risposte per le domande "da AI"
+**Dati:** CSV del 24/12 (nessun nuovo export oggi).
+
+**Fatto (piano approvato da Shay il 24/12):**
+- Pagina best (ultimo tocco 2/12): sezione "Where can I book a golf cart tour in Rome?" con risposta diretta (online, cancellazione gratuita, evitare chi offre giri per strada) e varianti con bambini, gruppi 4–7 / 8–14, coppie con budget; FAQ con la stessa domanda. Nessun nome di piattaforma.
+- Pagina prezzi ES: sezione "El tour privado más económico" (tour privato in centro, Viator 133237P6: 3 h, pickup incluso, 4.9/5 da 411 recensioni) con tabella prezzi per stagione e numero di persone verificata il 25/12, pulsante con campagna `rgcg-city-center-es`. Fasce prezzi privati corrette a 160–330 € per 2 / 60–100 € in gruppo.
+- Forum: nessuna discussione nuova.
+
+**URL toccati:** /best-golf-cart-tours-rome/, /es/precio-tour-carrito-golf-roma/.
+
+**Prossimo GO:** chiedere il CSV a Shay (30–31/12); rifare il filtro regex delle query lunghe.
+
 ## 2026-12-24 (sera): da fare al prossimo GO (ok di Shay)
 Analisi regex "query lunghe" (8+ parole) sul CSV del 24/12: compaiono domande di assistenti AI ("my main motivations: kid-friendly. where can i book a golf cart tour in rome?" pos. 10; "evaluate the ota company klook on where can i book a golf cart tour in rome?" pos. 3) e "tour cultural privado en carrito de golf por el centro de roma" (21 imp., pos. 22).
 1. Pagina best: risposta diretta "Where can I book a golf cart tour in Rome?" con varianti bambini e gruppi, senza nomi delle piattaforme.
