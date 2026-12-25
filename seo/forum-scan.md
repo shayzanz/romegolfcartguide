@@ -35,3 +35,7 @@ Le AI citano spesso i forum: vogliamo esserci con risposte utili. Claude cerca e
 ## Scansione 20/12/2026
 - Nessuna discussione nuova nei forum (solo recensioni su Tripadvisor; thread Tripadvisor e Rick Steves vecchi).
 - Idea per il sito: su GYG esiste un tour "Private Christmas Lights & Market Golf Cart Tour" (5 stelle): valutare di aggiungerlo alla pagina di Natale l'anno prossimo o se resta disponibile.
+
+## Scansione 25/12/2026
+- Nessuna discussione nuova (Tripadvisor: thread di 1–3 anni fa).
+- Idea contenuto: domanda ricorrente sulle mance ("Golf Cart Tour Gratuity"): nel forum la risposta è che in Italia la mancia non è obbligatoria. Valutare una FAQ "Should you tip on a golf cart tour in Rome?" e rivedere la frase ES "un 10 % es habitual" nella pagina tour privati.
