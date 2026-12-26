@@ -7,7 +7,7 @@ EXTRA = {
     "977450": ("Vespa Sidecar Tour: 90-Minute Panoramic Experience", 1.5, None, "4.9", "739"),
     "701881": ("Vespa Sidecar Tour with Hotel Transfers & Gelato", 3, None, "5.0", "269"),
     "26098":  ("Rome by Night Vespa Tour with Driver", 3, None, "4.9", "91"),
-    "951294": ("City Tour in a Retro Fiat 500 with Photo Stops", 1.5, None, "4.9", "982"),
+    "951294": ("City Tour in a Retro Fiat 500 with Photo Stops", 1.5, None, "4.9", "992"),
     "38619":  ("2-Hour Self-Drive Tour in a Vintage Fiat 500", 2, None, "4.9", "244"),
     "463578": ("Vintage Fiat 500 Cabriolet Small-Group City Tour", 2, None, "4.9", "180"),
     "429799": ("Vintage Fiat 500 Guided City Tour", 3, None, "5.0", "13"),

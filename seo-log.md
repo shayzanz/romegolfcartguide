@@ -2,6 +2,17 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-26: GO #22, pagina Fiat 500 con prezzi
+**Dati:** CSV del 24/12 (Fiat 500 EN: 106 imp., pos. 37.7; query "fiat 500 tour rome" pos. 30, "fiat tours rome" pos. 19.8, "vintage fiat 500 tour rome" pos. 59).
+
+**Fatto:**
+- Pagina Fiat 500 EN (mai toccata dopo la creazione): title "…Prices & Best Options", meta con prezzi, colonna "From" nella tabella (prezzi letti sulle pagine GYG il 26/12: photo tour $48–54 a persona, in sconto; self-drive $177 a persona; gli altri "See today's price"), rating aggiornato 4.9 da 992, nuova FAQ "How much is a Fiat 500 tour in Rome?". Card extra_tours: 992 recensioni.
+- Forum: scansione fatta il 25/12, niente di nuovo.
+
+**URL toccati:** /fiat-500-tour-rome/.
+
+**Prossimo GO:** pagina notte modificabile (dal 27/12); chiedere il CSV (30–31/12); idea FAQ mance (vedi seo/forum-scan.md).
+
 ## 2026-12-26: link verso gianoztl.eu (richiesta di Shay, fuori dal ciclo GO)
 - Pagina Fiat 500 EN (/fiat-500-tour-rome/): aggiunto un punto "Renting your own car?" sulla ZTL di Roma con link a gianoztl.eu/en/ztl/centro-storico (sito di Shay, app Giano). Link normale, non affiliato.
 - Nessun'altra pagina toccata. Pagina Fiat EN di nuovo modificabile dal 9/01.

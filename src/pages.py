@@ -803,15 +803,16 @@ related=["fiat-500-tour-rome","see-rome-without-walking","best-golf-cart-tours-r
 # ------------------------------------------------------------------
 dict(
 slug="fiat-500-tour-rome",
+modified="2026-12-26",
 nav="Fiat 500 tours",
-title="Vintage Fiat 500 Tour in Rome: Best Options & Prices (2026)",
-desc="Vintage Fiat 500 tours in Rome: with a driver or driving yourself in a convoy, photo tours, evening tours. Ratings, duration and tips.",
+title="Vintage Fiat 500 Tour in Rome: Prices & Best Options (2026)",
+desc="Vintage Fiat 500 tours in Rome: with a driver from about $50 per person, or drive one yourself in a convoy (about $177). Photo tours, cabriolet and evening tours, ratings and tips.",
 h1="Vintage Fiat 500 tours in Rome",
 lead="The little 1960s car that became a symbol of Italy, with a local behind the wheel. Here's how to pick the right tour.",
 img=NAVONA, img_alt="Fountain in Piazza Navona",
-answer="Vintage Fiat 500 tours in Rome usually last 1.5–3 hours with a local driver, and cars take 2–3 guests. The most reviewed is the City Tour in a Retro Fiat 500 with Photo Stops (4.9/5 from 982 reviews). If you want to drive yourself, there are convoy tours, which require a valid driving licence.",
+answer="Vintage Fiat 500 tours in Rome usually last 1.5–3 hours with a local driver, and cars take 2–3 guests. The most reviewed is the City Tour in a Retro Fiat 500 with Photo Stops (4.9/5 from 992 reviews), from about $50 per person. If you want to drive yourself, there are convoy tours, which require a valid driving licence.",
 body=f"""
-<p>Ratings and review counts as shown on the booking pages in November 2026.</p>
+<p>Ratings, review counts and prices as shown on the booking pages on 26 December 2026.</p>
 
 <h2>With a driver or behind the wheel?</h2>
 <ul>
@@ -822,13 +823,13 @@ body=f"""
 
 <h2>Highly rated Fiat 500 tours</h2>
 <div class="tablewrap"><table>
-<thead><tr><th>Tour</th><th>Length</th><th>Rating</th></tr></thead>
+<thead><tr><th>Tour</th><th>Length</th><th>From</th><th>Rating</th></tr></thead>
 <tbody>
-<tr><td>{G('rome-retro-fiat-500-and-photography-service-t951294','fiat-photo','City Tour in a Retro Fiat 500 with Photo Stops')}</td><td>1.5 h</td><td>4.9 (982 reviews)</td></tr>
-<tr><td>{G('drive-a-fiat-500-vintage-car-in-rome-in-a-convoy-tour-t38619','fiat-drive','Driving Tour with a Vintage Fiat 500 (self-drive)')}</td><td>About 1.5–2 h</td><td>4.9 (244 reviews)</td></tr>
-<tr><td>{G('rome-vintage-fiat-500-cabriolet-semi-private-city-tour-t463578','fiat-cabrio','Small-Group Tour in a Fiat 500 Cabriolet')}</td><td>2 h</td><td>4.9 (180 reviews)</td></tr>
-<tr><td>{G('rome-vintage-fiat-500-guided-city-tour-t429799','fiat-guided','Vintage Fiat 500 Guided City Tour')}</td><td>3 h</td><td>5.0 (13 reviews)</td></tr>
-<tr><td>{G('evening-tour-of-rome-in-vintage-fiat-500-t595473','fiat-evening','Evening Tour aboard a Vintage Fiat 500')}</td><td>2 h</td><td>5.0 (4 reviews)</td></tr>
+<tr><td>{G('rome-retro-fiat-500-and-photography-service-t951294','fiat-photo','City Tour in a Retro Fiat 500 with Photo Stops')}</td><td>1.5 h</td><td>About $48–54 per person</td><td>4.9 (992 reviews)</td></tr>
+<tr><td>{G('drive-a-fiat-500-vintage-car-in-rome-in-a-convoy-tour-t38619','fiat-drive','Driving Tour with a Vintage Fiat 500 (self-drive)')}</td><td>About 2 h</td><td>About $177 per person (you drive)</td><td>4.9 (244 reviews)</td></tr>
+<tr><td>{G('rome-vintage-fiat-500-cabriolet-semi-private-city-tour-t463578','fiat-cabrio','Small-Group Tour in a Fiat 500 Cabriolet')}</td><td>2 h</td><td>See today's price</td><td>4.9 (180 reviews)</td></tr>
+<tr><td>{G('rome-vintage-fiat-500-guided-city-tour-t429799','fiat-guided','Vintage Fiat 500 Guided City Tour')}</td><td>3 h</td><td>See today's price</td><td>5.0 (13 reviews)</td></tr>
+<tr><td>{G('evening-tour-of-rome-in-vintage-fiat-500-t595473','fiat-evening','Evening Tour aboard a Vintage Fiat 500')}</td><td>2 h</td><td>See today's price</td><td>5.0 (4 reviews)</td></tr>
 </tbody></table></div>
 
 <h2>Fiat 500 or golf cart?</h2>
@@ -846,7 +847,8 @@ faqs=[
 ("How long is a Fiat 500 tour in Rome?","Usually 1.5 to 3 hours."),
 ("Can I drive the Fiat 500 myself?","Yes, on convoy tours, with a valid driving licence. Most tours have a local driver instead."),
 ("How many people fit in a vintage Fiat 500?","Usually 2–3 guests plus the driver."),
-("What's the most popular Fiat 500 tour in Rome?","The City Tour in a Retro Fiat 500 with Photo Stops is the most reviewed, rated 4.9/5 from 982 reviews."),
+("What's the most popular Fiat 500 tour in Rome?","The City Tour in a Retro Fiat 500 with Photo Stops is the most reviewed, rated 4.9/5 from 992 reviews."),
+("How much is a Fiat 500 tour in Rome?","With a driver, from about $50 per person for the 1.5-hour photo tour. Driving a vintage Fiat 500 yourself in a convoy costs about $177 per person for 2 hours (prices on 26 December 2026)."),
 ],
 related=["vespa-tour-rome","see-rome-without-walking","best-golf-cart-tours-rome","golf-cart-vs-walking-tour-rome"],
 ),
