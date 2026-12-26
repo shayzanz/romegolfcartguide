@@ -2,6 +2,11 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-26 (sera): piano approvato da Shay per i prossimi GO
+1. **Analisi delle recensioni**: leggere tramite API Viator (Full access) centinaia di recensioni dei tour in tours.js (serve un endpoint debug che ne restituisca di più, non pubblico, noindex), trovare le lamentele ricorrenti (pickup, freddo, gruppi, monumenti da fuori…) e usarle per una sezione "What reviewers complain about and how to avoid it" e per consigli migliori per bambini/anziani/notte. Solo conclusioni riassunte, niente testi copiati.
+2. **Fonti che leggono le AI**: 15–20 ricerche commerciali ("best golf cart tour rome", "rome with elderly parents"…), annotare quali siti vengono consultati (directory, blog, forum) e frequenza; lista dei posti dove essere citati, separando quelli possibili senza contattare persone.
+3. Scartato: sistema multi-fonte di rank tracking (costi, non serve a un sito piccolo).
+
 ## 2026-12-26: GO #22, pagina Fiat 500 con prezzi
 **Dati:** CSV del 24/12 (Fiat 500 EN: 106 imp., pos. 37.7; query "fiat 500 tour rome" pos. 30, "fiat tours rome" pos. 19.8, "vintage fiat 500 tour rome" pos. 59).
 
