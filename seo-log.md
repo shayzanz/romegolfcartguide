@@ -2,6 +2,10 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-26: link verso gianoztl.eu (richiesta di Shay, fuori dal ciclo GO)
+- Pagina Fiat 500 EN (/fiat-500-tour-rome/): aggiunto un punto "Renting your own car?" sulla ZTL di Roma con link a gianoztl.eu/en/ztl/centro-storico (sito di Shay, app Giano). Link normale, non affiliato.
+- Nessun'altra pagina toccata. Pagina Fiat EN di nuovo modificabile dal 9/01.
+
 ## 2026-12-25: GO #21, risposte per le domande "da AI"
 **Dati:** CSV del 24/12 (nessun nuovo export oggi).
 
