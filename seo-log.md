@@ -2,6 +2,12 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-29: GO #23, analisi delle recensioni negative
+- Lette 255 recensioni 1–3 stelle dei tour Viator (endpoint temporaneo, già rimosso). Risultati in seo/review-analysis-2026-12-29.md.
+- Scoperta importante: il tour notturno Luxurbe (night-popolo, aggiunto il 16/12 con badge "Cheapest night tour") ha circa il 12% di recensioni 1–3 stelle (112 da 1 stella), contro meno dell'1,5% degli altri: pickup non effettuati, sedili all'indietro, microfono rotto, veicolo a tre ruote, un incidente.
+- Nessuna modifica al sito: in attesa delle decisioni di Shay (sezione "lamentele e come evitarle"; cosa fare con night-popolo).
+- Chiesto a Shay il nuovo CSV di Search Console.
+
 ## 2026-12-26 (sera): piano approvato da Shay per i prossimi GO
 1. **Analisi delle recensioni**: leggere tramite API Viator (Full access) centinaia di recensioni dei tour in tours.js (serve un endpoint debug che ne restituisca di più, non pubblico, noindex), trovare le lamentele ricorrenti (pickup, freddo, gruppi, monumenti da fuori…) e usarle per una sezione "What reviewers complain about and how to avoid it" e per consigli migliori per bambini/anziani/notte. Solo conclusioni riassunte, niente testi copiati.
 2. **Fonti che leggono le AI**: 15–20 ricerche commerciali ("best golf cart tour rome", "rome with elderly parents"…), annotare quali siti vengono consultati (directory, blog, forum) e frequenza; lista dei posti dove essere citati, separando quelli possibili senza contattare persone.
