@@ -116,21 +116,6 @@ async function viatorReviews(url, env, ctx) {
 }
 
 
-// ---- TEMPORARY (29/12/2026): review analysis for internal research, not linked anywhere; remove after use ----
-async function viatorReviewsRaw(url, env) {
-  const code = url.searchParams.get("code") || "";
-  if (!/^[0-9A-Za-z]{2,20}$/.test(code) || !(await ourCodes(env)).has(code) || !env.VIATOR_API_KEY) return rvJson({ error: "no" }, 0);
-  const H = { "exp-api-key": env.VIATOR_API_KEY, "Accept-Language": "en-US", Accept: "application/json;version=2.0" };
-  const start = Math.max(1, parseInt(url.searchParams.get("start") || "1", 10));
-  const body = { productCode: code, count: 50, start, provider: "ALL", sortBy: "MOST_RECENT", reviewsForNonPrimaryLocale: true, showMachineTranslated: true };
-  const rt = (url.searchParams.get("ratings") || "").split(",").map(Number).filter(n => n >= 1 && n <= 5);
-  if (rt.length) body.ratings = rt;
-  const r = await fetch("https://api.viator.com/partner/reviews/product", { method: "POST", headers: { ...H, "Content-Type": "application/json" }, body: JSON.stringify(body) });
-  if (!r.ok) return rvJson({ status: r.status, err: (await r.text()).slice(0, 300) }, 0);
-  const d = await r.json();
-  return rvJson({ total: d.totalReviewsSummary || d.totalCount || null, reviews: (d.reviews || []).map(x => ({ r: x.rating, d: String(x.publishedDate || "").slice(0, 10), t: clip(x.text, 700) })) }, 0);
-}
-
 // ---- Live "from" prices for our Viator tours (regular retail prices, adult, per person) ----
 // Returns { code: { cur, min, p2 } }: min = lowest adult price per person (any group size),
 // p2 = adult price per person when 2 people book. Only codes in tours.js. Cached 24 h. Nothing if Viator fails.
@@ -185,7 +170,6 @@ export default {
     const h = url.pathname.match(/^\/h\/([a-z0-9-]{2,24})\/?$/);
     if (h) return new Response(null, { status: 302, headers: { Location: "/?ref=" + h[1], "X-Robots-Tag": "noindex", "Cache-Control": "no-store" } });
     if (url.pathname === "/api/viator-photos") return viatorPhotos(url, env, ctx);
-    if (url.pathname === "/api/viator/reviews-raw") { try { return await viatorReviewsRaw(url, env); } catch (e) { return rvJson({ error: String(e) }, 0); } }
     if (url.pathname === "/api/viator/prices") {
       try { return await viatorPrices(url, env, ctx); } catch (e) { return rvJson({}, 300); }
     }
