@@ -2,6 +2,15 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-30: secondo CSV di Search Console (28 giorni al 28/12), seo/gsc/2026-12-30/
+- Pagine: 46 clic, 5.087 impressioni (24/12: 31 clic, 3.268).
+- Natale: ES 10 clic pos. 7.6, EN 8 clic pos. 8.6, DE 6 clic pos. 6.2.
+- best: 7 clic (prima 2), 867 imp., pos. media 29 (molte impressioni nuove in basso); "golf cart tours in rome" peggiorata (12 → 27.6), "biga tours" 127 imp. pos. 19.
+- worth-it: 3 clic, pos. 9.5. Prezzi EN: 285 imp. pos. 14.2. Notte: 307 imp. pos. 16.2, 1 clic.
+- In crescita: catacombe ("appian way golf cart tour" 45 imp. pos. 18, era 5 imp.), Vespa 199 imp. pos. 46, food tour 170 imp. pos. 55, bambini 135 imp. pos. 43.
+- Query lunghe "da AI": nuova "my main motivations: for couples… where can i book a golf cart tour in rome?" (pos. 11); "evaluate the ota company viator on where can i book…" pos. 1.
+**Da fare:** best page, aggiungere la variante "coppie" alla risposta "Where can I book" (dopo il 4/1); catacombe: verificare i prezzi GYG (fermi al 23/11) e rafforzare per "appian way golf cart tour".
+
 ## 2026-12-30: GO #23 (seguito), decisioni di Shay sull'analisi recensioni
 - night-popolo (Luxurbe): tenuto ma in fondo (rank 10), tolto il badge "Cheapest night tour", nota "Mixed reviews: confirm pickup the day before" (EN/ES/DE). Pagina notte: riga "Watch out" in tabella e risposta iniziale aggiornata. Scheda /tour/night-popolo/: avviso onesto (circa 1 recensione su 8 da 1–3 stelle, dicembre 2026).
 - Pagina "worth it" (solo questa, scelta di Shay): sezione "What unhappy reviewers complain about, and how to avoid it" con 7 consigli; FAQ "safe" corretta (prima diceva carrelli tutti autorizzati, non verificato) e nuova FAQ sulle lamentele.
