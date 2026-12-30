@@ -10,7 +10,7 @@ window.RGCG_I18N = {
     },
     by:{'Private tour':'Tour privado','Small group':'Grupo reducido','Private or small group':'Privado o grupo reducido','Private or group':'Privado o en grupo','Private group':'Grupo privado','Small group (max 5)':'Grupo reducido (máx. 5)','Small group or private':'Grupo reducido o privado','Arranged by us with a local operator':'Organizado por nosotros con un operador local'},
     badges:{'Most reviewed':'Más reseñas','Lowest price':'Precio más bajo','Great for families':'Ideal para familias','Night':'Nocturno','Cruise passengers':'Cruceristas'},
-    notes:{'Free cancellation 24 h':'Cancelación gratuita 24 h','Free cancellation':'Cancelación gratuita'},
+    notes:{'Mixed reviews: confirm pickup the day before':'Opiniones dispares: confirma la recogida el día antes','Free cancellation 24 h':'Cancelación gratuita 24 h','Free cancellation':'Cancelación gratuita'},
     tours:{
       'rolling-private':{name:'Roma en carrito de golf: tour privado', dur:'2,5–3 h o día completo', text:'Elige los lugares que te interesan o deja que el guía organice la ruta. Te recogen en tu hotel del centro y las familias grandes pueden reservar dos carritos (hasta 14 personas).', incl:['Recogida en el hotel','Ruta a tu medida','Opción de día completo con comida']},
       'biga-express':{name:'Tour exprés en carrito de golf por Roma', dur:'1,5 h', text:'La forma más rápida de ver lo imprescindible: Panteón, Fontana di Trevi, Piazza Navona y el Coliseo desde fuera. Sale cerca del Panteón. Sillas infantiles gratis de 2 a 12 años.', incl:['Máx. 7 por carrito','Auriculares','Agua']},
@@ -45,7 +45,7 @@ window.RGCG_I18N = {
     },
     by:{'Private tour':'Private Tour','Small group':'Kleine Gruppe','Private or small group':'Privat oder kleine Gruppe','Private or group':'Privat oder Gruppe','Private group':'Private Gruppe','Small group (max 5)':'Kleine Gruppe (max. 5)','Small group or private':'Kleine Gruppe oder privat','Arranged by us with a local operator':'Organisiert von uns mit einem lokalen Anbieter'},
     badges:{'Most reviewed':'Meiste Bewertungen','Lowest price':'Günstigster Preis','Great for families':'Ideal für Familien','Night':'Nachttour','Cruise passengers':'Kreuzfahrtgäste'},
-    notes:{'Free cancellation 24 h':'Kostenlose Stornierung bis 24 h','Free cancellation':'Kostenlose Stornierung'},
+    notes:{'Mixed reviews: confirm pickup the day before':'Gemischte Bewertungen: Abholung am Vortag bestätigen','Free cancellation 24 h':'Kostenlose Stornierung bis 24 h','Free cancellation':'Kostenlose Stornierung'},
     tours:{
       'rolling-private':{name:'Rom im Golfcart: Private Tour', dur:'2,5–3 Std. oder ganztags', text:'Wähle die Sehenswürdigkeiten, die dich interessieren, oder lass den Guide die Route planen. Abholung vom Hotel im Zentrum; größere Familien können zwei Carts buchen (bis 14 Personen).', incl:['Abholung vom Hotel','Eigene Route','Ganztags mit Mittagessen möglich']},
       'biga-express':{name:'Express-Golfcart-Tour durch Rom', dur:'1,5 Std.', text:'Der schnellste Weg zu den Highlights: Pantheon, Trevi-Brunnen, Piazza Navona und das Kolosseum von außen. Start nahe dem Pantheon. Kindersitze für 2–12 Jahre kostenlos.', incl:['Max. 7 pro Cart','Kopfhörer','Wasser']},

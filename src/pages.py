@@ -273,14 +273,14 @@ related=["private-golf-cart-tour-rome","golf-cart-vs-walking-tour-rome","one-day
 # ------------------------------------------------------------------
 dict(
 slug="rome-night-golf-cart-tour",
-modified="2026-12-16",
+modified="2026-12-30",
 nav="Night tours",
 title="Rome Golf Cart Tour at Night: 3 Evening Tours, Prices & Start Times (2026)",
 desc="Night golf cart tours in Rome compared: a shared 3-hour tour from about €75, a 2-hour private tour with hotel pickup and a sunset tour with aperitivo. Prices, sunset times, tips.",
 h1="Rome by night: evening golf cart tours",
 lead="Cooler air, quieter streets and the monuments lit up. Rome after dark is a different city.",
 img=COLOSSEUM_NIGHT, img_alt="The Colosseum lit up at night",
-answer="Night golf cart tours in Rome last 2–3 hours and start around sunset. The cheapest is a shared 3-hour tour from about €75 per person; private tours with hotel pickup cost more. You see the Colosseum, Trevi Fountain, Piazza Navona and other landmarks lit up, with fewer crowds and cooler temperatures. They're most popular from May to September, and private evening tours can be arranged year-round.",
+answer="Night golf cart tours in Rome last 2–3 hours and start around sunset. The cheapest is a shared 3-hour tour from about €75 per person, but its reviews are mixed; the 2-hour private tour with hotel pickup has fewer complaints. You see the Colosseum, Trevi Fountain, Piazza Navona and other landmarks lit up, with fewer crowds and cooler temperatures. They're most popular from May to September, and private evening tours can be arranged year-round.",
 body="""
 <h2>Three evening tours compared</h2>
 <div class="tablewrap"><table>
@@ -293,6 +293,7 @@ body="""
 <tr><td>Price</td><td>See today's price</td><td>See today's price</td><td>From about €75–80 per person</td></tr>
 <tr><td>Rating</td><td>4.9/5 (162 reviews)</td><td>4.8/5 (391 reviews)</td><td>4.6/5 (1,632 reviews)</td></tr>
 <tr><td>Best for</td><td>Families, older travellers, anyone tired after a day of walking</td><td>Couples and friends who want a drink with the view</td><td>Budget travellers and solo travellers</td></tr>
+<tr><td>Watch out</td><td>Few complaints</td><td>Few complaints</td><td>Mixed recent reviews: missed hotel pickups, rear-facing seats, guide hard to hear from the back. Confirm pickup the day before.</td></tr>
 </tbody></table></div>
 <p>Ratings as shown on the booking pages on 2 December 2026 (private and aperitivo tours) and 16 December 2026 (shared tour). All three are listed below with today's prices and dates.</p>
 <p style="display:flex;gap:10px;flex-wrap:wrap">""" + VI("tours/Rome/Tour-of-Rome-in-Golf-Cart-Rome-by-night/d511-439081P3", "night-popolo", "Shared night tour (3 h): see dates") + """</p>
@@ -855,6 +856,7 @@ related=["vespa-tour-rome","see-rome-without-walking","best-golf-cart-tours-rome
 # ------------------------------------------------------------------
 dict(
 slug="is-a-golf-cart-tour-in-rome-worth-it",
+modified="2026-12-30",
 nav="Is it worth it?",
 title="Is a Golf Cart Tour in Rome Worth It? Honest Pros & Cons (2026)",
 desc="Is a golf cart tour in Rome worth the money? Honest pros and cons, who it's best for, who should skip it, and how to get the most from it.",
@@ -896,6 +898,19 @@ body="""
 <li>People whose priority is the inside of museums and churches</li>
 </ul>
 
+<h2>What unhappy reviewers complain about, and how to avoid it</h2>
+<p>In December 2026 we read about 250 low-rated reviews (1–3 stars) of the golf cart tours we list. Most tours get very few: under 2% of their reviews. The same problems come up again and again, and most of them can be avoided before you book.</p>
+<ul>
+<li><b>Missed hotel pickups.</b> The most common complaint: nobody shows up, or the operator says on the day that the hotel is "outside the pickup area". Check that your hotel is in the pickup zone when you book, and confirm the time and place on WhatsApp the day before.</li>
+<li><b>Vague meeting points.</b> "An address in a huge square" is not enough. Ask for the exact spot, or a photo, and the guide's phone number.</li>
+<li><b>Rear-facing seats.</b> Some carts have a back bench that faces backwards, so those guests see little. Ask whether all seats face forward, and who sits where.</li>
+<li><b>Can't hear the guide.</b> From the back seats, a broken microphone or no speakers ruins the tour. Pick a tour that mentions headsets or speakers, or a private cart where you sit close to the guide.</li>
+<li><b>Too fast, too few stops.</b> Some tours just drive past the sights. Check how many stops you actually get out at; on a private tour, say upfront that you want time for photos.</li>
+<li><b>Group split across carts.</b> Give the exact number of people when you book and ask if you'll all ride together.</li>
+<li><b>Cancelled on the day.</b> Marathons, protests and road closures happen. Don't book on your last day in Rome, and choose free cancellation.</li>
+</ul>
+<p>Our ratings and picks already take this into account: the tours at the top of our lists have the fewest of these complaints.</p>
+
 <h2>How to get the most out of it</h2>
 <ul>
 <li>Book a <b>morning</b> tour (9–10am) for lighter traffic and a calmer Trevi Fountain.</li>
@@ -909,7 +924,8 @@ tours="best", tours_title="Our top-rated picks",
 faqs=[
 ("Is a golf cart tour in Rome worth the money?","For first-timers, families, seniors and summer visitors, usually yes: you see 6–8 sights in about 3 hours with almost no walking. Budget travellers who like walking may prefer a walking tour."),
 ("Do golf cart tours go inside the Colosseum?","No. They stop outside for photos and stories; entry tickets are separate."),
-("Are golf cart tours in Rome safe?","Yes. Tours use licensed, street-legal carts with professional driver-guides, and many carts have seatbelts."),
+("Are golf cart tours in Rome safe?","Generally yes with an established operator that has many good reviews. Book online, avoid drivers who offer rides on the street, and check that the tour has free cancellation and a clear meeting point."),
+("What do people complain about on golf cart tours in Rome?","Mostly missed hotel pickups, unclear meeting points, rear-facing seats, not being able to hear the guide from the back, and tours that go too fast. Confirm pickup the day before and ask about seats and headsets when you book."),
 ],
 related=["golf-cart-vs-walking-tour-rome","best-golf-cart-tours-rome","golf-cart-tour-rome-price","one-day-in-rome-by-golf-cart"],
 ),

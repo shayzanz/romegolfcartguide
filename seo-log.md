@@ -2,6 +2,13 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-30: GO #23 (seguito), decisioni di Shay sull'analisi recensioni
+- night-popolo (Luxurbe): tenuto ma in fondo (rank 10), tolto il badge "Cheapest night tour", nota "Mixed reviews: confirm pickup the day before" (EN/ES/DE). Pagina notte: riga "Watch out" in tabella e risposta iniziale aggiornata. Scheda /tour/night-popolo/: avviso onesto (circa 1 recensione su 8 da 1–3 stelle, dicembre 2026).
+- Pagina "worth it" (solo questa, scelta di Shay): sezione "What unhappy reviewers complain about, and how to avoid it" con 7 consigli; FAQ "safe" corretta (prima diceva carrelli tutti autorizzati, non verificato) e nuova FAQ sulle lamentele.
+- Ambiente di lavoro ricreato: pr.js (controllo Playwright) riscritto.
+
+**URL toccati:** /is-a-golf-cart-tour-in-rome-worth-it/, /rome-night-golf-cart-tour/, /tour/night-popolo/, home EN/ES/DE (tours.js).
+
 ## 2026-12-29: GO #23, analisi delle recensioni negative
 - Lette 255 recensioni 1–3 stelle dei tour Viator (endpoint temporaneo, già rimosso). Risultati in seo/review-analysis-2026-12-29.md.
 - Scoperta importante: il tour notturno Luxurbe (night-popolo, aggiunto il 16/12 con badge "Cheapest night tour") ha circa il 12% di recensioni 1–3 stelle (112 da 1 stella), contro meno dell'1,5% degli altri: pickup non effettuati, sedili all'indietro, microfono rotto, veicolo a tre ruote, un incidente.
