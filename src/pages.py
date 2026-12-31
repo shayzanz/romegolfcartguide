@@ -1002,6 +1002,8 @@ body="""
 <p>Sources: <a href="https://www.museivaticani.va/content/museivaticani-mobile/en/info/orari-musei-vaticani.html" rel="nofollow noopener" target="_blank">Vatican Museums closing days</a>, <a href="https://colosseo.it/en/" rel="nofollow noopener" target="_blank">Colosseum archaeological park</a>.</p>
 <p>On these days a golf cart tour is a good plan B: it shows the outside of the Colosseum, St. Peter's Square, the Pantheon and the decorated squares, all reachable whether the museums are open or not. Availability on 25 December and 1 January depends on the operator, so check your date in the booking calendar early.</p>
 
+<p><b>Coming back in spring?</b> See <a href="/easter-in-rome-golf-cart/">Easter in Rome 2027</a>: Holy Week dates, closures and the best days for a tour.</p>
+
 <h2>Tips</h2>
 <ul>
 <li>Book a start time around <b>5–6pm</b>, just after sunset (about 4:40pm in December).</li>
@@ -1213,5 +1215,60 @@ faqs=[
 ("Can I cancel a LivTours golf cart tour?","Yes. Cancellation is free up to 24 hours before the start."),
 ],
 related=["best-golf-cart-tours-rome","biga-tours-rome-golf-cart","private-golf-cart-tour-rome","golf-cart-tour-rome-price"],
+),
+]
+PAGES += [
+dict(
+slug="easter-in-rome-golf-cart",
+nav="Easter 2027",
+modified="2026-12-31",
+title="Easter in Rome 2027: Holy Week Dates, What's Open & Golf Cart Tours",
+desc="Easter in Rome 2027 is on 28 March. Holy Week dates, the Via Crucis at the Colosseum, Vatican Museums closures, and the best days for a golf cart tour.",
+h1="Easter in Rome 2027: dates, closures and how to get around",
+lead="Holy Week 2027 runs from Palm Sunday, 21 March, to Easter Monday, 29 March. Here's what happens when, what closes, and when a golf cart tour makes the most sense.",
+img=VATICAN, img_alt="St. Peter's Basilica in Vatican City",
+answer="Easter Sunday 2027 is on 28 March. Holy Week starts on Palm Sunday, 21 March; on Good Friday, 26 March, the Pope leads the Via Crucis at the Colosseum in the evening, and the Colosseum closes in the afternoon. The Vatican Museums are closed on Easter Sunday and Easter Monday (28–29 March).",
+body="""
+<h2>Holy Week 2027 in Rome: the dates</h2>
+<p>Checked on 31 December 2026. The Vatican usually publishes the exact times of the papal celebrations about four weeks before Easter, so the times below are those of 2026 and may change.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Day</th><th>What happens</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td>Sun 21 March</td><td>Palm Sunday Mass with the Pope</td><td>St. Peter's Square</td></tr>
+<tr><td>Thu 25 March</td><td>Holy Thursday</td><td>St. Peter's Basilica</td></tr>
+<tr><td>Fri 26 March</td><td>Celebration of the Passion (17:00 in 2026), then the Via Crucis by torchlight (21:15 in 2026)</td><td>St. Peter's, then the Colosseum</td></tr>
+<tr><td>Sat 27 March</td><td>Easter Vigil (21:00 in 2026)</td><td>St. Peter's Basilica</td></tr>
+<tr><td>Sun 28 March</td><td>Easter Mass, then the Urbi et Orbi blessing at noon</td><td>St. Peter's Square</td></tr>
+<tr><td>Mon 29 March</td><td>Pasquetta (Easter Monday), a public holiday</td><td>All over Rome</td></tr>
+</tbody></table></div>
+<p>Tickets for the papal Masses inside St. Peter's are free and only come from the Prefecture of the Papal Household. The Via Crucis at the Colosseum and the Easter Mass in the square need no ticket, but you need to arrive early.</p>
+
+<h2>What's open and what's closed</h2>
+<ul>
+<li><b>Vatican Museums and Sistine Chapel:</b> open on Good Friday and Holy Saturday, closed on Easter Sunday (28 March) and Easter Monday (29 March). They're also closed on Friday 19 March.</li>
+<li><b>Colosseum:</b> closes on the afternoon of Good Friday because of the Via Crucis (in 2026 it closed at 1pm). Book the morning if you want to go inside that day.</li>
+<li><b>Streets and squares:</b> always open, but expect road closures and big crowds around St. Peter's on Sunday morning and around the Colosseum on Friday evening.</li>
+</ul>
+
+<h2>When to book a golf cart tour at Easter</h2>
+<ul>
+<li><b>Best days:</b> Monday to Thursday of Holy Week, when the city is lively but traffic still moves.</li>
+<li><b>Easter Monday:</b> a good plan B while the Vatican Museums are closed. A tour shows St. Peter's Square, the Colosseum and the Pantheon from outside.</li>
+<li><b>Avoid:</b> Good Friday evening near the Colosseum and Easter Sunday morning near the Vatican, when roads close for the celebrations.</li>
+<li><b>Book early:</b> late March is the start of the busy season. With free cancellation you can book now and change later.</li>
+<li><b>Pickup:</b> with road closures, confirm the pickup point on WhatsApp the day before (see <a href="/is-a-golf-cart-tour-in-rome-worth-it/">what reviewers complain about</a>).</li>
+</ul>
+
+<h2>The weather in late March</h2>
+<p>Usually mild by day and cool in the evening, often around 15°C in the afternoon and 6°C at night, with some rain. Bring a layer for an evening tour: golf carts have a roof but open sides.</p>
+""",
+tours="best", tours_title="Golf cart tours to compare for Easter week",
+faqs=[
+("When is Easter in Rome in 2027?","Easter Sunday is 28 March 2027. Holy Week runs from Palm Sunday, 21 March, to Easter Monday, 29 March."),
+("Is the Colosseum open on Good Friday 2027?","Only in the morning: it closes in the afternoon because the Pope leads the Via Crucis there in the evening (in 2026 it closed at 1pm)."),
+("Are the Vatican Museums open at Easter 2027?","They're open on Good Friday and Holy Saturday, and closed on Easter Sunday and Easter Monday (28 and 29 March)."),
+("Can you do a golf cart tour at Easter?","Yes. Monday to Thursday of Holy Week and Easter Monday are the easiest days; avoid Good Friday evening near the Colosseum and Easter Sunday morning near the Vatican."),
+],
+related=["best-golf-cart-tours-rome","rome-night-golf-cart-tour","is-a-golf-cart-tour-in-rome-worth-it","golf-cart-tour-rome-price"],
 ),
 ]

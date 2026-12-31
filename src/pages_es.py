@@ -345,6 +345,8 @@ body="""
 <p>Fuentes: <a href="https://www.museivaticani.va/content/museivaticani-mobile/en/info/orari-musei-vaticani.html" rel="nofollow noopener" target="_blank">Museos Vaticanos</a>, <a href="https://colosseo.it/en/" rel="nofollow noopener" target="_blank">Parque arqueológico del Coliseo</a>.</p>
 <p>Esos días un tour en carrito de golf es un buen plan B: veis por fuera el Coliseo, la plaza de San Pedro, el Panteón y las plazas decoradas, estén abiertos o no los museos. La disponibilidad del 25 de diciembre y del 1 de enero depende del operador: comprobad vuestra fecha en el calendario de reservas con tiempo.</p>
 
+<p><b>¿Volvéis en primavera?</b> Mirad <a href="/es/semana-santa-roma-carrito-golf/">Semana Santa en Roma 2027</a>: fechas, cierres y los mejores días para un tour.</p>
+
 <h2>Consejos</h2>
 <ul>
 <li>Reserva para las 17:00–18:00, justo después del atardecer (hacia las 16:40 en diciembre).</li>
@@ -460,5 +462,59 @@ faqs=[
 ("¿Cuál es el tour en Fiat 500 más popular?","El tour en Fiat 500 clásico con paradas para fotos, con 4,9/5 en 982 opiniones (1 de diciembre de 2026)."),
 ],
 related=["tour-vespa-roma","roma-sin-caminar","mejores-tours-carrito-golf-roma","precio-tour-carrito-golf-roma"],
+),
+]
+PAGES += [
+dict(
+slug="semana-santa-roma-carrito-golf", en="easter-in-rome-golf-cart", nav="Semana Santa 2027",
+modified="2026-12-31",
+title="Semana Santa en Roma 2027: fechas, qué abre y tours en carrito de golf",
+desc="Semana Santa 2027 en Roma: del Domingo de Ramos (21 de marzo) al Lunes de Pascua (29 de marzo). Vía Crucis en el Coliseo, cierres de los Museos Vaticanos y los mejores días para un tour.",
+h1="Semana Santa en Roma 2027: fechas, cierres y cómo moverse",
+lead="La Semana Santa de 2027 va del Domingo de Ramos, 21 de marzo, al Lunes de Pascua, 29 de marzo. Qué pasa cada día, qué cierra y cuándo conviene un tour en carrito de golf.",
+img=VATICAN, img_alt="La basílica de San Pedro en el Vaticano",
+answer="En 2027 el Domingo de Pascua es el 28 de marzo. La Semana Santa empieza el Domingo de Ramos, 21 de marzo; el Viernes Santo, 26 de marzo, el Papa preside por la noche el Vía Crucis en el Coliseo, que cierra por la tarde. Los Museos Vaticanos cierran el Domingo y el Lunes de Pascua (28 y 29 de marzo).",
+body="""
+<h2>Semana Santa 2027 en Roma: las fechas</h2>
+<p>Comprobado el 31 de diciembre de 2026. El Vaticano suele publicar los horarios exactos unas cuatro semanas antes de Pascua, así que las horas de abajo son las de 2026 y pueden cambiar.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Día</th><th>Qué pasa</th><th>Dónde</th></tr></thead>
+<tbody>
+<tr><td>Dom 21 de marzo</td><td>Misa del Domingo de Ramos con el Papa</td><td>Plaza de San Pedro</td></tr>
+<tr><td>Jue 25 de marzo</td><td>Jueves Santo</td><td>Basílica de San Pedro</td></tr>
+<tr><td>Vie 26 de marzo</td><td>Celebración de la Pasión (17:00 en 2026) y Vía Crucis con antorchas (21:15 en 2026)</td><td>San Pedro y después el Coliseo</td></tr>
+<tr><td>Sáb 27 de marzo</td><td>Vigilia Pascual (21:00 en 2026)</td><td>Basílica de San Pedro</td></tr>
+<tr><td>Dom 28 de marzo</td><td>Misa de Pascua y bendición Urbi et Orbi a mediodía</td><td>Plaza de San Pedro</td></tr>
+<tr><td>Lun 29 de marzo</td><td>Pasquetta (Lunes de Pascua), festivo</td><td>Toda Roma</td></tr>
+</tbody></table></div>
+<p>Las entradas para las misas papales dentro de San Pedro son gratuitas y solo las da la Prefectura de la Casa Pontificia. Para el Vía Crucis en el Coliseo y la misa de Pascua en la plaza no hace falta entrada, pero hay que llegar pronto.</p>
+
+<h2>Qué abre y qué cierra</h2>
+<ul>
+<li><b>Museos Vaticanos y Capilla Sixtina:</b> abiertos el Viernes y el Sábado Santo, cerrados el Domingo de Pascua (28 de marzo) y el Lunes de Pascua (29 de marzo). También cierran el viernes 19 de marzo.</li>
+<li><b>Coliseo:</b> cierra la tarde del Viernes Santo por el Vía Crucis (en 2026 cerró a las 13:00). Si queréis entrar ese día, reservad por la mañana.</li>
+<li><b>Calles y plazas:</b> siempre abiertas, pero habrá cortes de tráfico y mucha gente en San Pedro el domingo por la mañana y en el Coliseo el viernes por la noche.</li>
+</ul>
+
+<h2>Cuándo reservar un tour en carrito de golf en Semana Santa</h2>
+<ul>
+<li><b>Mejores días:</b> de lunes a jueves de Semana Santa, con ambiente en la ciudad y tráfico todavía fluido.</li>
+<li><b>Lunes de Pascua:</b> un buen plan B con los Museos Vaticanos cerrados. El tour pasa por la plaza de San Pedro, el Coliseo y el Panteón por fuera.</li>
+<li><b>Evitad:</b> el Viernes Santo por la noche cerca del Coliseo y el Domingo de Pascua por la mañana cerca del Vaticano, cuando cortan calles.</li>
+<li><b>Reservad pronto:</b> a finales de marzo empieza la temporada alta. Con cancelación gratuita podéis reservar ya y cambiar después.</li>
+<li><b>Recogida:</b> con calles cortadas, confirmad el punto de recogida por WhatsApp el día antes.</li>
+</ul>
+
+<h2>El tiempo a finales de marzo</h2>
+<p>Suele ser suave de día y fresco por la noche, a menudo unos 15 °C por la tarde y 6 °C de noche, con algo de lluvia. Para un tour de tarde llevad una capa más: los carritos tienen techo pero los lados abiertos.</p>
+""",
+tours="best", tours_title="Tours en carrito de golf para comparar en Semana Santa",
+faqs=[
+("¿Cuándo es la Semana Santa en Roma en 2027?","Del Domingo de Ramos, 21 de marzo, al Lunes de Pascua, 29 de marzo. El Domingo de Pascua es el 28 de marzo de 2027."),
+("¿Está abierto el Coliseo el Viernes Santo de 2027?","Solo por la mañana: cierra por la tarde porque por la noche el Papa preside allí el Vía Crucis (en 2026 cerró a las 13:00)."),
+("¿Abren los Museos Vaticanos en Semana Santa 2027?","Abren el Viernes y el Sábado Santo y cierran el Domingo y el Lunes de Pascua (28 y 29 de marzo)."),
+("¿Se puede hacer un tour en carrito de golf en Semana Santa?","Sí. De lunes a jueves y el Lunes de Pascua son los días más fáciles; evitad el Viernes Santo por la noche cerca del Coliseo y el domingo por la mañana cerca del Vaticano."),
+],
+related=["mejores-tours-carrito-golf-roma","roma-de-noche-carrito-golf","vale-la-pena-tour-carrito-golf-roma","precio-tour-carrito-golf-roma"],
 ),
 ]

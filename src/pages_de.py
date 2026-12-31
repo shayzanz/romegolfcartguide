@@ -1,4 +1,4 @@
-from pages import COLOSSEUM, COLOSSEUM2, COLOSSEUM_NIGHT, PANTHEON, TREVI, NAVONA, TRASTEVERE, GELATO, CRUISE
+from pages import VATICAN, COLOSSEUM, COLOSSEUM2, COLOSSEUM_NIGHT, PANTHEON, TREVI, NAVONA, TRASTEVERE, GELATO, CRUISE
 
 LANG = dict(
   code="de", name="Deutsch", locale="de_DE",
@@ -332,6 +332,8 @@ body="""
 <p>Quellen: <a href="https://www.museivaticani.va/content/museivaticani-mobile/en/info/orari-musei-vaticani.html" rel="nofollow noopener" target="_blank">Vatikanische Museen</a>, <a href="https://colosseo.it/en/" rel="nofollow noopener" target="_blank">Archäologischer Park Kolosseum</a>.</p>
 <p>An diesen Tagen ist eine Golfcart-Tour ein guter Plan B: Kolosseum, Petersplatz, Pantheon und die geschmückten Plätze siehst du von außen, egal ob die Museen offen sind. Ob am 25. Dezember und 1. Januar Touren fahren, hängt vom Anbieter ab: prüfe dein Datum früh im Buchungskalender.</p>
 
+<p><b>Im Frühling wieder in Rom?</b> Siehe <a href="/de/ostern-rom-golfcart/">Ostern in Rom 2027</a>: Termine der Karwoche, Schließungen und die besten Tage für eine Tour.</p>
+
 <h2>Tipps</h2>
 <ul>
 <li>Plane den Start für 17–18 Uhr, kurz nach Sonnenuntergang (im Dezember gegen 16:40 Uhr).</li>
@@ -447,5 +449,59 @@ faqs=[
 ("Welche Fiat-500-Tour ist am beliebtesten?","Die Stadttour im Oldtimer-Fiat 500 mit Fotostopps, 4,9/5 bei 982 Bewertungen (1. Dezember 2026)."),
 ],
 related=["vespa-tour-rom","rom-ohne-laufen","beste-golfcart-touren-rom","golfcart-tour-rom-preise"],
+),
+]
+PAGES += [
+dict(
+slug="ostern-rom-golfcart", en="easter-in-rome-golf-cart", nav="Ostern 2027",
+modified="2026-12-31",
+title="Ostern in Rom 2027: Termine der Karwoche, was geöffnet ist & Golfcart-Touren",
+desc="Ostern 2027 in Rom ist am 28. März. Termine der Karwoche, Kreuzweg am Kolosseum, Schließtage der Vatikanischen Museen und die besten Tage für eine Golfcart-Tour.",
+h1="Ostern in Rom 2027: Termine, Schließungen und wie du dich bewegst",
+lead="Die Karwoche 2027 geht vom Palmsonntag, 21. März, bis Ostermontag, 29. März. Was wann passiert, was schließt und wann sich eine Golfcart-Tour lohnt.",
+img=VATICAN, img_alt="Der Petersdom im Vatikan",
+answer="Ostersonntag 2027 ist der 28. März. Die Karwoche beginnt am Palmsonntag, 21. März; am Karfreitag, 26. März, leitet der Papst abends den Kreuzweg am Kolosseum, das deshalb nachmittags schließt. Die Vatikanischen Museen sind am Ostersonntag und Ostermontag (28. und 29. März) geschlossen.",
+body="""
+<h2>Karwoche 2027 in Rom: die Termine</h2>
+<p>Stand: 31. Dezember 2026. Der Vatikan veröffentlicht die genauen Uhrzeiten meist etwa vier Wochen vor Ostern. Die Zeiten unten sind die von 2026 und können sich ändern.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Tag</th><th>Was passiert</th><th>Wo</th></tr></thead>
+<tbody>
+<tr><td>So 21. März</td><td>Palmsonntagsmesse mit dem Papst</td><td>Petersplatz</td></tr>
+<tr><td>Do 25. März</td><td>Gründonnerstag</td><td>Petersdom</td></tr>
+<tr><td>Fr 26. März</td><td>Feier vom Leiden Christi (2026: 17:00 Uhr), danach Kreuzweg mit Fackeln (2026: 21:15 Uhr)</td><td>Petersdom, dann Kolosseum</td></tr>
+<tr><td>Sa 27. März</td><td>Osternacht (2026: 21:00 Uhr)</td><td>Petersdom</td></tr>
+<tr><td>So 28. März</td><td>Ostermesse, mittags Segen Urbi et Orbi</td><td>Petersplatz</td></tr>
+<tr><td>Mo 29. März</td><td>Pasquetta (Ostermontag), Feiertag</td><td>Ganz Rom</td></tr>
+</tbody></table></div>
+<p>Karten für die Papstmessen im Petersdom sind kostenlos und gibt es nur bei der Präfektur des Päpstlichen Hauses. Für den Kreuzweg am Kolosseum und die Ostermesse auf dem Platz braucht man keine Karte, sollte aber früh da sein.</p>
+
+<h2>Was geöffnet und was geschlossen ist</h2>
+<ul>
+<li><b>Vatikanische Museen und Sixtinische Kapelle:</b> am Karfreitag und Karsamstag geöffnet, am Ostersonntag (28. März) und Ostermontag (29. März) geschlossen. Außerdem geschlossen am Freitag, 19. März.</li>
+<li><b>Kolosseum:</b> schließt am Karfreitagnachmittag wegen des Kreuzwegs (2026 um 13 Uhr). Wer an dem Tag hinein will, bucht den Vormittag.</li>
+<li><b>Straßen und Plätze:</b> immer offen, aber mit Straßensperren und viel Andrang am Sonntagmorgen am Petersplatz und am Freitagabend am Kolosseum.</li>
+</ul>
+
+<h2>Wann eine Golfcart-Tour zu Ostern passt</h2>
+<ul>
+<li><b>Beste Tage:</b> Montag bis Donnerstag der Karwoche, wenn die Stadt belebt ist und der Verkehr noch fließt.</li>
+<li><b>Ostermontag:</b> ein guter Plan B, wenn die Vatikanischen Museen zu sind. Die Tour zeigt Petersplatz, Kolosseum und Pantheon von außen.</li>
+<li><b>Vermeiden:</b> Karfreitagabend am Kolosseum und Ostersonntagmorgen am Vatikan, wenn Straßen gesperrt sind.</li>
+<li><b>Früh buchen:</b> Ende März beginnt die Hauptsaison. Mit kostenloser Stornierung kannst du jetzt buchen und später ändern.</li>
+<li><b>Abholung:</b> wegen der Sperrungen den Treffpunkt am Vortag per WhatsApp bestätigen.</li>
+</ul>
+
+<h2>Das Wetter Ende März</h2>
+<p>Meist mild am Tag und kühl am Abend, oft um 15 °C am Nachmittag und 6 °C nachts, mit etwas Regen. Für eine Abendtour eine Jacke mitnehmen: Golfcarts haben ein Dach, aber offene Seiten.</p>
+""",
+tours="best", tours_title="Golfcart-Touren für die Osterwoche im Vergleich",
+faqs=[
+("Wann ist Ostern in Rom 2027?","Ostersonntag ist der 28. März 2027. Die Karwoche geht vom Palmsonntag, 21. März, bis Ostermontag, 29. März."),
+("Ist das Kolosseum am Karfreitag 2027 geöffnet?","Nur vormittags: Es schließt nachmittags, weil der Papst dort abends den Kreuzweg leitet (2026 schloss es um 13 Uhr)."),
+("Sind die Vatikanischen Museen zu Ostern 2027 geöffnet?","Am Karfreitag und Karsamstag ja, am Ostersonntag und Ostermontag (28. und 29. März) nicht."),
+("Kann man zu Ostern eine Golfcart-Tour machen?","Ja. Montag bis Donnerstag der Karwoche und Ostermontag sind am einfachsten; Karfreitagabend am Kolosseum und Ostersonntagmorgen am Vatikan besser meiden."),
+],
+related=["beste-golfcart-touren-rom","rom-bei-nacht-golfcart","lohnt-sich-golfcart-tour-rom","golfcart-tour-rom-preise"],
 ),
 ]

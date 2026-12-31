@@ -2,6 +2,14 @@
 
 Le voci più recenti stanno in cima.
 
+## 2026-12-31: GO #24, Pasqua 2027 (EN/ES/DE)
+Piano primavera approvato da Shay il 30/12 (contenuti stagionali prima degli hotel).
+- Nuove pagine: /easter-in-rome-golf-cart/, /es/semana-santa-roma-carrito-golf/, /de/ostern-rom-golfcart/ (hreflang collegati). Date della Settimana Santa 2027 (21–29 marzo), orari papali 2026 indicati come tali, Musei Vaticani chiusi 28–29/3 (e 19/3), Colosseo chiuso il pomeriggio del Venerdì Santo, giorni consigliati per il golf cart, meteo, FAQ. Fonti verificate il 31/12 (calendari Vaticano riportati da più siti; ricontrollare su vatican.va a fine febbraio quando escono gli orari 2027).
+- Pagine Natale EN/ES/DE: una riga con link alla pagina di Pasqua.
+- Browser dell'app non disponibile: niente verifica online né ping IndexNow (da fare al prossimo GO per i 6 URL).
+
+**Prossimo GO:** IndexNow per le 3 pagine di Pasqua e le 3 di Natale; crociere Civitavecchia 2027; dopo il 6/1 aggiornare Natale.
+
 ## 2026-12-30: secondo CSV di Search Console (28 giorni al 28/12), seo/gsc/2026-12-30/
 - Pagine: 46 clic, 5.087 impressioni (24/12: 31 clic, 3.268).
 - Natale: ES 10 clic pos. 7.6, EN 8 clic pos. 8.6, DE 6 clic pos. 6.2.
