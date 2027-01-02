@@ -429,9 +429,10 @@ related=["one-day-in-rome-by-golf-cart","private-golf-cart-tour-rome","golf-cart
 # ------------------------------------------------------------------
 dict(
 slug="civitavecchia-cruise-golf-cart-tour-rome",
+modified="2027-01-02",
 nav="Cruise passengers",
-title="Golf Cart Tour of Rome from Civitavecchia Cruise Port (2026)",
-desc="Shore excursion by golf cart: private transfer from Civitavecchia port to Rome, 5 hours by cart and back to the ship on time. Prices from about €790 per group.",
+title="Rome by Golf Cart from Civitavecchia Cruise Port (2027): Private or by Train",
+desc="Cruise day in Rome by golf cart: a private shore excursion from Civitavecchia with transfers, or the €4.60 train plus a short golf cart tour. Timings, costs and when to head back.",
 h1="Rome by golf cart from Civitavecchia cruise port",
 lead="One day in port, the whole of Rome, and no stress about getting back to the ship.",
 img=CRUISE, img_alt="Cruise ship in port",
@@ -452,6 +453,28 @@ body="""
 <li>Private: your group only, at your pace, with lunch stops on request.</li>
 </ul>
 
+<h2>The budget way: train plus a short golf cart tour</h2>
+<p>If you'd rather go on your own, this is the usual route (checked on 2 January 2027):</p>
+<ol>
+<li><b>Free port shuttle</b> from your berth to Largo della Pace, the port exit (about 10–15 minutes; longer on busy days).</li>
+<li><b>Walk to Civitavecchia station</b> (about 20 minutes along the seafront) or take the paid cruise bus (about €6).</li>
+<li><b>Regional train to Roma San Pietro</b>: €4.60 one way, about 45–60 minutes, roughly every 30 minutes. Roma Termini takes longer, about 75–85 minutes.</li>
+<li><b>A short golf cart tour</b> in the center: a 1.5-hour express tour or a 2.5–3-hour classic tour, booked in advance for a start around 11am.</li>
+</ol>
+<p>The honest maths: an 8-hour call leaves about 3–4 hours in Rome once the shuttle, trains and a safe margin are counted. Plan to be back at Roma San Pietro at least 3 hours before all-aboard. If the ship leaves without you, it's your problem, not the tour's: that's the main reason many passengers pay for a private excursion.</p>
+
+<h2>Private excursion or train?</h2>
+<div class="tablewrap"><table>
+<thead><tr><th></th><th>Private shore excursion</th><th>Train + golf cart tour</th></tr></thead>
+<tbody>
+<tr><td>Time in Rome</td><td>About 5 hours by cart</td><td>About 3–4 hours, of which 1.5–3 by cart</td></tr>
+<tr><td>Cost</td><td>From about €790 per group</td><td>€9.20 return train per person plus the tour</td></tr>
+<tr><td>Back to the ship</td><td>Planned around your all-aboard time</td><td>Up to you</td></tr>
+<tr><td>Best for</td><td>Families, groups of 4+, anyone who can't walk far</td><td>Couples and budget travellers</td></tr>
+</tbody></table></div>
+
+<p>A third option is the cruise line's own golf cart excursion. One major line listed it at about $294 per adult for a 9.5–10-hour day in January 2027. It usually costs more per person than a private tour for a group of 4, but the ship waits for you if the excursion runs late.</p>
+
 <h2>What to tell us when you ask</h2>
 <ul>
 <li>Ship name and date in port</li>
@@ -462,7 +485,8 @@ body="""
 """,
 tours="cruise",
 faqs=[
-("How far is Rome from Civitavecchia?","About 80 km. The transfer takes about 1–1.5 hours each way depending on traffic."),
+("How far is Rome from Civitavecchia?","About 70–80 km. By car the transfer takes about 1–1.5 hours each way depending on traffic; the regional train takes about 45–60 minutes to Roma San Pietro."),
+("Can I take the train from Civitavecchia and do a golf cart tour in Rome?","Yes. Take the free port shuttle to Largo della Pace, walk to the station and take the €4.60 regional train to Roma San Pietro (about 45–60 minutes). An 8-hour call leaves time for a 1.5–3-hour golf cart tour if you head back at least 3 hours before all-aboard."),
 ("How much is a golf cart shore excursion from Civitavecchia?","From about €790 per group for a private day with transfers and around 5 hours by cart."),
 ("Will we be back to the ship on time?","Cruise-day operators plan the schedule around your all-aboard time and leave a safety margin."),
 ],

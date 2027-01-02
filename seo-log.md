@@ -2,6 +2,13 @@
 
 Le voci più recenti stanno in cima.
 
+## 2027-01-02: GO #25, crociere da Civitavecchia 2027
+- Pagina cruise EN (mai toccata dopo la creazione; 20 imp., 1 clic, pos. 12.5 nel CSV del 30/12): title 2027 "Private or by Train", meta nuova, sezione "The budget way: train plus a short golf cart tour" (navetta gratuita fino a Largo della Pace, 20 min a piedi o bus ~6 €, treno regionale 4,60 € ~45–60 min per Roma San Pietro ogni ~30 min; 8 ore di scalo = 3–4 ore a Roma; tornare a San Pietro 3 ore prima dell'all-aboard), tabella privato vs treno, riga sulle escursioni golf cart delle compagnie (~$294 a persona, un esempio di gennaio 2027), FAQ treno. Verificato il 2/1 su più guide del porto.
+- Forum: nessuna discussione nuova (Cruise Critic: solo pagine generali del porto).
+- Browser dell'app di nuovo non disponibile: IndexNow ancora da fare (Pasqua x3, Natale x3, cruise).
+
+**Prossimo GO:** IndexNow arretrato; versioni ES/DE della pagina crociere; dopo il 6/1 aggiornare Natale.
+
 ## 2026-12-31: GO #24, Pasqua 2027 (EN/ES/DE)
 Piano primavera approvato da Shay il 30/12 (contenuti stagionali prima degli hotel).
 - Nuove pagine: /easter-in-rome-golf-cart/, /es/semana-santa-roma-carrito-golf/, /de/ostern-rom-golfcart/ (hreflang collegati). Date della Settimana Santa 2027 (21–29 marzo), orari papali 2026 indicati come tali, Musei Vaticani chiusi 28–29/3 (e 19/3), Colosseo chiuso il pomeriggio del Venerdì Santo, giorni consigliati per il golf cart, meteo, FAQ. Fonti verificate il 31/12 (calendari Vaticano riportati da più siti; ricontrollare su vatican.va a fine febbraio quando escono gli orari 2027).
